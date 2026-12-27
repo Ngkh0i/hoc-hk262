@@ -1,0 +1,36 @@
+/* SP1007 · Bảng đọc hồ sơ theo cột. */
+#read-layout .noi-bai .sp1007-bang{
+ width:100%;max-width:100%;margin:.85em 0;border-collapse:collapse;font:inherit;
+ color:var(--ink);line-height:1.55;font-variant-numeric:tabular-nums;text-align:left;
+ overflow-wrap:break-word;table-layout:fixed
+}
+#read-layout .noi-bai .sp1007-bang caption{
+ text-align:left;color:var(--muted);font-weight:620;line-height:1.45;
+ margin-bottom:.5em;break-after:avoid
+}
+#read-layout .noi-bai .sp1007-bang :is(td,th){
+ padding:.62em .75em;text-align:left;vertical-align:top;border:0;
+ border-bottom:1px solid var(--edge);color:var(--ink);background:var(--leaf);
+ white-space:normal;line-height:1.55;overflow-wrap:anywhere
+}
+#read-layout .noi-bai .sp1007-bang th{font-weight:620}
+#read-layout .noi-bai .sp1007-bang th:first-child{width:27%}
+#read-layout .noi-bai .sp1007-bang:has(th:nth-child(3)) th:first-child{width:24%}
+#read-layout .noi-bai .sp1007-bang thead th{background:var(--observation-wash);color:var(--observation);border-top:1px solid var(--edge)}
+#read-layout .noi-bai .sp1007-bang tr.sp1007-dang-xet>*{background:var(--mechanism-wash)}
+#read-layout .noi-bai .sp1007-bang tr.sp1007-dang-xet th{color:var(--mechanism);box-shadow:inset 3px 0 currentColor}
+#read-layout .noi-bai[data-extra^="SP1007/"] .nb-view p strong{font-weight:660}
+@media print{
+ #read-layout .noi-bai .sp1007-bang tr{break-inside:avoid}
+ #read-layout .noi-bai[data-extra^="SP1007/"] .nb-control{display:none}
+}
+
+/* Ưu tiên cột có tình tiết. Các cột số điều và mốc tiền dùng ít chỗ hơn. */
+#read-layout .noi-bai[data-extra="SP1007/5.9"] .sp1007-bang thead th:first-child{width:51%}
+#read-layout .noi-bai[data-extra="SP1007/5.9"] .sp1007-bang thead th:last-child{width:20%}
+#read-layout .noi-bai:is([data-extra="SP1007/4.1"],[data-extra="SP1007/5.8"]) .sp1007-bang thead th:first-child{width:35%}
+#read-layout .noi-bai[data-extra="SP1007/4.1"] .sp1007-bang thead th:nth-child(2){width:24%}
+#read-layout .noi-bai[data-extra="SP1007/5.8"] .sp1007-bang thead th:nth-child(2){width:20%}
+#read-layout .noi-bai[data-extra="SP1007/3.7"] .sp1007-bang thead th:nth-child(2){width:43%}
+#read-layout .noi-bai[data-extra="SP1007/5.7"] .sp1007-bang thead th:first-child{width:36%}
+

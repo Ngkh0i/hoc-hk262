@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="516" viewBox="0 0 820 516" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Đổi mẫu số, đổi cả thứ tự</title><desc id="desc">A có 5 trong 10 ô được chấm, B có 4 trong 5 ô. Hai cột cho A là 3 và 6, cho B là 4 và 5 U/mg.</desc>
+<rect x="0" y="0" width="820" height="516" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Đổi mẫu số, đổi cả thứ tự</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Mỗi ô biểu diễn 1 mg protein. Ô có chấm là phần đích trong mô hình.</text>
+<circle cx="57" cy="172" r="22" fill="#006860" stroke="none" stroke-width="1.8"/>
+<text x="57" y="180" font-weight="600" font-size="22" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="94" y="153" width="30" height="38" fill="#D8F1E7" rx="5" stroke="#006860" stroke-width="1.5" />
+<circle cx="109" cy="172" r="5.5" fill="#006860" stroke="none" stroke-width="1.8"/>
+<rect x="128" y="153" width="30" height="38" fill="#D8F1E7" rx="5" stroke="#006860" stroke-width="1.5" />
+<circle cx="143" cy="172" r="5.5" fill="#006860" stroke="none" stroke-width="1.8"/>
+<rect x="162" y="153" width="30" height="38" fill="#D8F1E7" rx="5" stroke="#006860" stroke-width="1.5" />
+<circle cx="177" cy="172" r="5.5" fill="#006860" stroke="none" stroke-width="1.8"/>
+<rect x="196" y="153" width="30" height="38" fill="#D8F1E7" rx="5" stroke="#006860" stroke-width="1.5" />
+<circle cx="211" cy="172" r="5.5" fill="#006860" stroke="none" stroke-width="1.8"/>
+<rect x="230" y="153" width="30" height="38" fill="#D8F1E7" rx="5" stroke="#006860" stroke-width="1.5" />
+<circle cx="245" cy="172" r="5.5" fill="#006860" stroke="none" stroke-width="1.8"/>
+<rect x="264" y="153" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<rect x="298" y="153" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<rect x="332" y="153" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<rect x="366" y="153" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<rect x="400" y="153" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<text x="95" y="219" font-weight="600" font-size="18" fill="#19374A" text-anchor="start">5 mg đích trong 10 mg tổng</text>
+<text x="392" y="215" font-weight="600" font-size="21" fill="#006860" text-anchor="middle">30 U</text>
+<rect x="466.0" y="143.5" width="134" height="57" fill="#D8F1E7" rx="9" stroke="none" stroke-width="1.7" />
+<text x="533" y="179.48" font-weight="600" font-size="22" fill="#006860" text-anchor="middle">3 U/mg</text>
+<text x="533" y="229" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">30 / 10</text>
+<rect x="632.0" y="143.5" width="134" height="57" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="1.7" />
+<text x="699" y="179.48" font-weight="600" font-size="22" fill="#006860" text-anchor="middle">6 U/mg</text>
+<text x="699" y="229" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">30 / 5</text>
+<circle cx="57" cy="298" r="22" fill="#245699" stroke="none" stroke-width="1.8"/>
+<text x="57" y="306" font-weight="600" font-size="22" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="94" y="279" width="30" height="38" fill="#E3EDFF" rx="5" stroke="#245699" stroke-width="1.5" />
+<circle cx="109" cy="298" r="5.5" fill="#245699" stroke="none" stroke-width="1.8"/>
+<rect x="128" y="279" width="30" height="38" fill="#E3EDFF" rx="5" stroke="#245699" stroke-width="1.5" />
+<circle cx="143" cy="298" r="5.5" fill="#245699" stroke="none" stroke-width="1.8"/>
+<rect x="162" y="279" width="30" height="38" fill="#E3EDFF" rx="5" stroke="#245699" stroke-width="1.5" />
+<circle cx="177" cy="298" r="5.5" fill="#245699" stroke="none" stroke-width="1.8"/>
+<rect x="196" y="279" width="30" height="38" fill="#E3EDFF" rx="5" stroke="#245699" stroke-width="1.5" />
+<circle cx="211" cy="298" r="5.5" fill="#245699" stroke="none" stroke-width="1.8"/>
+<rect x="230" y="279" width="30" height="38" fill="#EFF1F2" rx="5" stroke="#B7CCCE" stroke-width="1.5" />
+<text x="95" y="345" font-weight="600" font-size="18" fill="#19374A" text-anchor="start">4 mg đích trong 5 mg tổng</text>
+<text x="392" y="341" font-weight="600" font-size="21" fill="#245699" text-anchor="middle">20 U</text>
+<rect x="466.0" y="269.5" width="134" height="57" fill="#E3EDFF" rx="9" stroke="#245699" stroke-width="1.7" />
+<text x="533" y="305.48" font-weight="600" font-size="22" fill="#245699" text-anchor="middle">4 U/mg</text>
+<text x="533" y="355" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">20 / 5</text>
+<rect x="632.0" y="269.5" width="134" height="57" fill="#E3EDFF" rx="9" stroke="none" stroke-width="1.7" />
+<text x="699" y="305.48" font-weight="600" font-size="22" fill="#245699" text-anchor="middle">5 U/mg</text>
+<text x="699" y="355" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">20 / 4</text>
+<text x="533" y="112" font-weight="600" font-size="20" fill="#425F71" text-anchor="middle">Theo tổng</text>
+<text x="700" y="112" font-weight="600" font-size="20" fill="#425F71" text-anchor="middle">Theo đích</text>
+<line x1="44" y1="237" x2="776" y2="237" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<line x1="448" y1="99" x2="448" y2="365" stroke="#B7CCCE" stroke-width="1.4" stroke-linecap="round" />
+<text x="410" y="414" font-weight="600" font-size="23" fill="#6A4086" text-anchor="middle">Theo tổng, B &gt; A. Theo phần đích, A &gt; B.</text>
+<rect x="23" y="461" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="489" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Khối lượng theo ô, hoạt tính theo U. Hai loại đơn vị không cộng với nhau.</text></svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 512" width="960" height="512" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Trong mạch RC, vì sao 3 V và 4 V cho 5 V?</title><desc id="d">Lấy dòng I làm mốc, điện áp R bằng 3 V chỉ sang phải và điện áp C bằng 4 V hướng xuống. Hai hình chiếu tạo tam giác vuông. Bên phải, điện áp tụ đạt đỉnh muộn hơn dòng một phần tư chu kỳ.</desc>
+<rect x="0" y="0" width="960" height="512" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<path d="M86,59L378.64,59" fill="none" stroke="#415769" stroke-width="3.3" />
+<g transform="translate(388 59) rotate(0) scale(1)" >
+<path d="M0 0L-13 -5.46L-13 5.46Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<text x="404" y="66" font-size="23" font-weight="700" fill="#183247" text-anchor="middle" >I</text>
+<path d="M86,124L272.48,124" fill="none" stroke="#164f83" stroke-width="4.8" />
+<g transform="translate(284 124) rotate(0) scale(1)" >
+<path d="M0 0L-16 -6.72L-16 6.72Z" fill="#164f83" stroke="#164f83" stroke-width="1.1" />
+</g>
+<path d="M86,124L86,376.48" fill="none" stroke="#963b20" stroke-width="4.8" />
+<g transform="translate(86 388) rotate(90) scale(1)" >
+<path d="M0 0L-16 -6.72L-16 6.72Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<path d="M284,124L284,388" fill="none" stroke="#94acb9" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M86,388L284,388" fill="none" stroke="#94acb9" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M86,124L277.52,379.36" fill="none" stroke="#65449b" stroke-width="4.6" />
+<g transform="translate(284 388) rotate(53.13010235415598) scale(1)" >
+<path d="M0 0L-15 -6.3L-15 6.3Z" fill="#65449b" stroke="#65449b" stroke-width="1.1" />
+</g>
+<path d="M268 124L268 140L284 140" fill="none" stroke="#415769" stroke-width="2.5" />
+<text x="198" y="106" font-size="24" font-weight="700" fill="#164f83" text-anchor="middle" >U(R) = 3 V</text>
+<text x="163" y="354" font-size="23" font-weight="700" fill="#963b20" text-anchor="middle" >U(C) = 4 V</text>
+<text x="356" y="236" font-size="25" font-weight="700" fill="#65449b" text-anchor="middle" >U = 5 V</text>
+<path d="M332 248L247 248L202 279" fill="none" stroke="#65449b" stroke-width="2.4" />
+<ellipse cx="202" cy="279" rx="4.2" ry="4.2" fill="#65449b" stroke="#fff" stroke-width="1.25" />
+<text x="78" y="151" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >O</text>
+<path d="M445,40L445,402" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<text x="700" y="54" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >So pha trong một chu kỳ</text>
+<path d="M499,241L904.8,241" fill="none" stroke="#415769" stroke-width="2.1" />
+<g transform="translate(912 241) rotate(0) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<path d="M499,366L499,132.2" fill="none" stroke="#415769" stroke-width="2.1" />
+<g transform="translate(499 125) rotate(-90) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<path d="M499 241L502.18 236.19L505.37 231.38L508.55 226.61L511.73 221.87L514.92 217.19L518.1 212.57L521.28 208.03L524.47 203.58L527.65 199.23L530.83 195L534.02 190.89L537.2 186.92L540.38 183.1L543.57 179.44L546.75 175.95L549.93 172.63L553.12 169.5L556.3 166.57L559.48 163.84L562.67 161.33L565.85 159.03L569.03 156.95L572.22 155.11L575.4 153.5L578.58 152.13L581.77 151.01L584.95 150.13L588.13 149.5L591.32 149.13L594.5 149L597.68 149.13L600.87 149.5L604.05 150.13L607.23 151.01L610.42 152.13L613.6 153.5L616.78 155.11L619.97 156.95L623.15 159.03L626.33 161.33L629.52 163.84L632.7 166.57L635.88 169.5L639.07 172.63L642.25 175.95L645.43 179.44L648.62 183.1L651.8 186.92L654.98 190.89L658.17 195L661.35 199.23L664.53 203.58L667.72 208.03L670.9 212.57L674.08 217.19L677.27 221.87L680.45 226.61L683.63 231.38L686.82 236.19L690 241L693.18 245.81L696.37 250.62L699.55 255.39L702.73 260.13L705.92 264.81L709.1 269.43L712.28 273.97L715.47 278.42L718.65 282.77L721.83 287L725.02 291.11L728.2 295.08L731.38 298.9L734.57 302.56L737.75 306.05L740.93 309.37L744.12 312.5L747.3 315.43L750.48 318.16L753.67 320.67L756.85 322.97L760.03 325.05L763.22 326.89L766.4 328.5L769.58 329.87L772.77 330.99L775.95 331.87L779.13 332.5L782.32 332.87L785.5 333L788.68 332.87L791.87 332.5L795.05 331.87L798.23 330.99L801.42 329.87L804.6 328.5L807.78 326.89L810.97 325.05L814.15 322.97L817.33 320.67L820.52 318.16L823.7 315.43L826.88 312.5L830.07 309.37L833.25 306.05L836.43 302.56L839.62 298.9L842.8 295.08L845.98 291.11L849.17 287L852.35 282.77L855.53 278.42L858.72 273.97L861.9 269.43L865.08 264.81L868.27 260.13L871.45 255.39L874.63 250.62L877.82 245.81L881 241" fill="none" stroke="#164f83" stroke-width="3.8" />
+<path d="M594.5,114L594.5,148" fill="none" stroke="#415769" stroke-width="2" stroke-dasharray="4 4"/>
+<ellipse cx="594.5" cy="149" rx="5.4" ry="5.4" fill="#164f83" stroke="none" stroke-width="2" />
+<path d="M499 333L502.18 332.87L505.37 332.5L508.55 331.87L511.73 330.99L514.92 329.87L518.1 328.5L521.28 326.89L524.47 325.05L527.65 322.97L530.83 320.67L534.02 318.16L537.2 315.43L540.38 312.5L543.57 309.37L546.75 306.05L549.93 302.56L553.12 298.9L556.3 295.08L559.48 291.11L562.67 287L565.85 282.77L569.03 278.42L572.22 273.97L575.4 269.43L578.58 264.81L581.77 260.13L584.95 255.39L588.13 250.62L591.32 245.81L594.5 241L597.68 236.19L600.87 231.38L604.05 226.61L607.23 221.87L610.42 217.19L613.6 212.57L616.78 208.03L619.97 203.58L623.15 199.23L626.33 195L629.52 190.89L632.7 186.92L635.88 183.1L639.07 179.44L642.25 175.95L645.43 172.63L648.62 169.5L651.8 166.57L654.98 163.84L658.17 161.33L661.35 159.03L664.53 156.95L667.72 155.11L670.9 153.5L674.08 152.13L677.27 151.01L680.45 150.13L683.63 149.5L686.82 149.13L690 149L693.18 149.13L696.37 149.5L699.55 150.13L702.73 151.01L705.92 152.13L709.1 153.5L712.28 155.11L715.47 156.95L718.65 159.03L721.83 161.33L725.02 163.84L728.2 166.57L731.38 169.5L734.57 172.63L737.75 175.95L740.93 179.44L744.12 183.1L747.3 186.92L750.48 190.89L753.67 195L756.85 199.23L760.03 203.58L763.22 208.03L766.4 212.57L769.58 217.19L772.77 221.87L775.95 226.61L779.13 231.38L782.32 236.19L785.5 241L788.68 245.81L791.87 250.62L795.05 255.39L798.23 260.13L801.42 264.81L804.6 269.43L807.78 273.97L810.97 278.42L814.15 282.77L817.33 287L820.52 291.11L823.7 295.08L826.88 298.9L830.07 302.56L833.25 306.05L836.43 309.37L839.62 312.5L842.8 315.43L845.98 318.16L849.17 320.67L852.35 322.97L855.53 325.05L858.72 326.89L861.9 328.5L865.08 329.87L868.27 330.99L871.45 331.87L874.63 332.5L877.82 332.87L881 333" fill="none" stroke="#963b20" stroke-width="3.8" stroke-dasharray="9 5"/>
+<path d="M690,114L690,148" fill="none" stroke="#415769" stroke-width="2" stroke-dasharray="4 4"/>
+<ellipse cx="690" cy="149" rx="5.4" ry="5.4" fill="#963b20" stroke="none" stroke-width="2" />
+<path d="M603.14,104L681.36,104" fill="none" stroke="#006b66" stroke-width="2.6" />
+<g transform="translate(690 104) rotate(0) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<g transform="translate(594.5 104) rotate(180) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<text x="642.25" y="92" font-size="22" font-weight="650" fill="#006b66" text-anchor="middle" >T/4</text>
+<text x="900" y="270" font-size="22" font-weight="650" fill="#183247" text-anchor="middle" >t</text>
+<path d="M555,382L598,382" fill="none" stroke="#164f83" stroke-width="3.3" />
+<text x="612" y="390" font-size="23" font-weight="700" fill="#164f83" text-anchor="start" >I</text>
+<path d="M703,382L746,382" fill="none" stroke="#963b20" stroke-width="3.5" stroke-dasharray="8 5"/>
+<text x="761" y="390" font-size="23" font-weight="700" fill="#963b20" text-anchor="start" >U(C)</text>
+<path d="M36,446L924,446" fill="none" stroke="#c9d8da" stroke-width="2" />
+<text x="480" y="483" font-size="25" font-weight="600" fill="#65449b" text-anchor="middle" >Điện áp hiệu dụng  U = √(3² + 4²) V = 5 V</text>
+</svg>

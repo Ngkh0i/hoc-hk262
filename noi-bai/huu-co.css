@@ -1,0 +1,55 @@
+/* Hình đọc số và ví dụ ngắn của CH2111. Dùng cùng màu giấy của sách. */
+.noi-bai.nb-hc,.hc-lens {
+ --hc-text:var(--ink,#362a24);
+ --hc-muted:var(--muted,#694f41);
+ --hc-a:var(--mechanism,#285952);
+ --hc-b:var(--observation,#485779);
+ --hc-c:var(--accent,#86401f);
+ --hc-paper:var(--leaf,#fffbf5);
+}
+.nb-hc :is(sub,sup){line-height:0}
+.nb-hc .hc-picture{
+ width:min(100%,31rem);max-width:100%;height:auto;display:block;margin:.95rem auto;
+ font-family:"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow:visible
+}
+.nb-hc .hc-picture text{font-family:"Segoe UI",system-ui,sans-serif;letter-spacing:normal}
+.nb-hc .hc-rows{
+ border-collapse:collapse;width:100%;table-layout:fixed;margin:1rem 0;font-size:.97em;
+ text-align:left;line-height:1.53;border-block:1px solid var(--line,#d9c4b1)
+}
+.nb-hc .hc-rows :is(td,th){
+ padding:.6rem .55rem;text-align:left;vertical-align:top;border-block-end:1px solid var(--line,#d9c4b1);
+ color:var(--hc-text);word-break:normal;overflow-wrap:anywhere;white-space:normal
+}
+.nb-hc .hc-rows th:first-child{width:30%;padding-inline-start:.18rem}
+.nb-hc .hc-rows th{font-weight:610;color:var(--hc-a)}
+.nb-hc .hc-rows thead th{font-size:.97em;font-weight:660;background:transparent;color:var(--hc-muted)}
+.nb-hc .hc-ref{font-size:.88em;color:var(--hc-muted);margin:.77rem 0 0;line-height:1.5}
+.nb-hc .hc-math{font-variant-numeric:tabular-nums;line-height:1.75}
+.nb-hc .hc-ph{
+ margin:1.25rem auto 1rem;width:min(100%,31rem);
+ padding:.65rem 0 .75rem;border-block:1px solid var(--line,#d9c4b1)
+}
+.nb-hc .hc-ph .hc-picture{margin:.1rem auto}
+.nb-hc .hc-slider{display:grid;place-items:center;gap:0;color:var(--hc-c);font-weight:640}
+.nb-hc .hc-slider input[type=range]{
+ box-sizing:border-box;width:calc(77.33% + 1rem);height:2.5rem;min-height:2.5rem;cursor:pointer;
+ padding:0;margin:0;accent-color:var(--hc-c);background:transparent;border:0;box-shadow:none
+}
+.nb-hc .hc-slider input[type=range]:focus-visible{outline-offset:2px;outline:2px solid var(--hc-c)}
+.nb-hc .hc-ph .hc-math{text-align:center;margin:.15rem 0 0}
+.nb-hc details{margin:.85rem 0 .2rem}
+.nb-hc details summary{font-weight:620;color:var(--hc-a)}
+.nb-hc details p{margin:.55rem 0}
+@media(max-width:450px){
+ .nb-hc .hc-rows :is(td,th){padding:.53rem .22rem}
+ .nb-hc .hc-rows th:first-child{width:34%;padding-inline-start:0}
+}
+@media print{
+ .noi-bai.nb-hc{
+  --hc-text:#30261f;--hc-muted:#584638;--hc-a:#104b42;--hc-b:#304b80;--hc-c:#854324;--hc-paper:white
+ }
+ .nb-hc .hc-slider{display:none}
+ .nb-hc :is(.hc-picture,.hc-ph,.hc-rows tr){break-inside:avoid}
+ .nb-hc .hc-picture{max-width:12cm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

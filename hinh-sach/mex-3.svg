@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 537" width="960" height="537" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Nhiệt độ chảy đầu tiên và mốc có thể thấy bằng mắt</title><desc id="d">Giản đồ hai cấu tử giả định có điểm eutectic tại phần mol B bằng 0,40 và 60 °C. Với cùng ngưỡng quan sát 10% lỏng, mẫu 98% B có khoảng chảy quan sát hẹp hơn mẫu 92% B.</desc>
+<rect x="0" y="0" width="960" height="537" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<text x="238" y="45" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >98% mol B</text>
+<rect x="82" y="272" width="300" height="80" rx="0" fill="#f1f6f8" stroke="none" stroke-width="0" />
+<path d="M82 160L202 272L382 112L382 272L82 272Z" fill="#e5f4ef" stroke="none" stroke-width="0" />
+<path d="M82,352L82,86.64" fill="none" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(82 78) rotate(-90) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#183247" stroke="#183247" stroke-width="1.1" />
+</g>
+<path d="M82,352L395.36,352" fill="none" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(404 352) rotate(0) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#183247" stroke="#183247" stroke-width="1.1" />
+</g>
+<text x="47" y="89" font-size="22" font-weight="600" fill="#183247" text-anchor="middle" >°C</text>
+<path d="M77,272L382,272" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="68" y="279" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >60</text>
+<path d="M77,192L382,192" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="68" y="199" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >80</text>
+<path d="M77,112L382,112" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="68" y="119" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >100</text>
+<path d="M82,272L382,272" fill="none" stroke="#164f83" stroke-width="2.6" />
+<path d="M82 160L202 272L382 112" fill="none" stroke="#006b66" stroke-width="4" />
+<path d="M376,117.33333333333337L376,352" fill="none" stroke="#963b20" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M376,117.33333333333337L421,117.33333333333337" fill="none" stroke="#b22739" stroke-width="2.5" stroke-dasharray="3 5"/>
+<ellipse cx="376" cy="117.33333333333337" rx="5" ry="5" fill="#b22739" stroke="#fffdf8" stroke-width="1.5" />
+<path d="M414,117.33333333333337L428,117.33333333333337" fill="none" stroke="#b22739" stroke-width="3.2" />
+<path d="M376,165.33333333333337L421,165.33333333333337" fill="none" stroke="#b22739" stroke-width="2.5" stroke-dasharray="3 5"/>
+<ellipse cx="376" cy="165.33333333333337" rx="5" ry="5" fill="#b22739" stroke="#fffdf8" stroke-width="1.5" />
+<path d="M414,165.33333333333337L428,165.33333333333337" fill="none" stroke="#b22739" stroke-width="3.2" />
+<path d="M421,117.33333333333337L421,165.33333333333337" fill="none" stroke="#b22739" stroke-width="3.2" />
+<text x="217" y="145" font-size="23" font-weight="650" fill="#006b66" text-anchor="middle" >Lỏng</text>
+<text x="211" y="324" font-size="22" font-weight="600" fill="#415769" text-anchor="middle" >Rắn A + rắn B</text>
+<ellipse cx="202" cy="272" rx="7" ry="7" fill="#65449b" stroke="#fff" stroke-width="1.5" />
+<text x="202" y="251" font-size="23" font-weight="700" fill="#65449b" text-anchor="middle" >E</text>
+<text x="82" y="386" font-size="22" font-weight="700" fill="#183247" text-anchor="middle" >A</text>
+<text x="382" y="386" font-size="22" font-weight="700" fill="#183247" text-anchor="middle" >B</text>
+<text x="232" y="386" font-size="21" font-weight="600" fill="#415769" text-anchor="middle" >Phần mol B</text>
+<text x="238" y="433" font-size="25" font-weight="700" fill="#b22739" text-anchor="middle" >86,7 đến 98,7 °C</text>
+<text x="715" y="45" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >92% mol B</text>
+<rect x="559" y="272" width="300" height="80" rx="0" fill="#f1f6f8" stroke="none" stroke-width="0" />
+<path d="M559 160L679 272L859 112L859 272L559 272Z" fill="#e5f4ef" stroke="none" stroke-width="0" />
+<path d="M559,352L559,86.64" fill="none" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(559 78) rotate(-90) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#183247" stroke="#183247" stroke-width="1.1" />
+</g>
+<path d="M559,352L872.36,352" fill="none" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(881 352) rotate(0) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#183247" stroke="#183247" stroke-width="1.1" />
+</g>
+<text x="524" y="89" font-size="22" font-weight="600" fill="#183247" text-anchor="middle" >°C</text>
+<path d="M554,272L859,272" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="545" y="279" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >60</text>
+<path d="M554,192L859,192" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="545" y="199" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >80</text>
+<path d="M554,112L859,112" fill="none" stroke="#94acb9" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="545" y="119" font-size="21" font-weight="600" fill="#415769" text-anchor="end" >100</text>
+<path d="M559,272L859,272" fill="none" stroke="#164f83" stroke-width="2.6" />
+<path d="M559 160L679 272L859 112" fill="none" stroke="#006b66" stroke-width="4" />
+<path d="M835,133.33333333333331L835,352" fill="none" stroke="#963b20" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M835,133.33333333333331L898,133.33333333333331" fill="none" stroke="#b22739" stroke-width="2.5" stroke-dasharray="3 5"/>
+<ellipse cx="835" cy="133.33333333333331" rx="5" ry="5" fill="#b22739" stroke="#fffdf8" stroke-width="1.5" />
+<path d="M891,133.33333333333331L905,133.33333333333331" fill="none" stroke="#b22739" stroke-width="3.2" />
+<path d="M835,272L898,272" fill="none" stroke="#b22739" stroke-width="2.5" stroke-dasharray="3 5"/>
+<ellipse cx="835" cy="272" rx="5" ry="5" fill="#b22739" stroke="#fffdf8" stroke-width="1.5" />
+<path d="M891,272L905,272" fill="none" stroke="#b22739" stroke-width="3.2" />
+<path d="M898,133.33333333333331L898,272" fill="none" stroke="#b22739" stroke-width="3.2" />
+<text x="694" y="145" font-size="23" font-weight="650" fill="#006b66" text-anchor="middle" >Lỏng</text>
+<text x="688" y="324" font-size="22" font-weight="600" fill="#415769" text-anchor="middle" >Rắn A + rắn B</text>
+<ellipse cx="679" cy="272" rx="7" ry="7" fill="#65449b" stroke="#fff" stroke-width="1.5" />
+<text x="679" y="251" font-size="23" font-weight="700" fill="#65449b" text-anchor="middle" >E</text>
+<text x="559" y="386" font-size="22" font-weight="700" fill="#183247" text-anchor="middle" >A</text>
+<text x="859" y="386" font-size="22" font-weight="700" fill="#183247" text-anchor="middle" >B</text>
+<text x="709" y="386" font-size="21" font-weight="600" fill="#415769" text-anchor="middle" >Phần mol B</text>
+<text x="715" y="433" font-size="25" font-weight="700" fill="#b22739" text-anchor="middle" >60,0 đến 94,7 °C</text>
+<path d="M480,24L480,437" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<path d="M36,458L924,458" fill="none" stroke="#c9d8da" stroke-width="2" />
+<text x="480" y="495" font-size="22" font-weight="600" fill="#183247" text-anchor="middle" >Mô hình giả định  ·  Nhận ra pha lỏng khi đạt 10% theo số mol.</text>
+<text x="480" y="523" font-size="22" font-weight="550" fill="#415769" text-anchor="middle" >E là điểm eutectic. Ngoặc đỏ chỉ khoảng chảy quan sát.</text>
+</svg>

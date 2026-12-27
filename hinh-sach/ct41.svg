@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="Segoe UI, Arial, sans-serif"><defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#252e39"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="19" width="6" height="49" rx="3" stroke="none" stroke-width="1" fill="#006962"/><text x="42" y="40" text-anchor="start" font-size="24" fill="#006962" font-weight="700">Hydrogen của aldehyde có phải là hydrogen α?</text><text x="42" y="66" text-anchor="start" font-size="17" fill="#556574" font-weight="400">Cam chỉ carbonyl. Hai vùng tím là hai carbon α của acetone. H trên CHO được tô xanh.</text><path d="M440 102 L440 364" stroke="#e0e6e9" stroke-width="1.5" stroke-linecap="round" fill="none"/><text x="220" y="112" text-anchor="middle" font-size="21" fill="#20598c" font-weight="650">Acetone</text><g transform="translate(8 124)">
+<!-- END OF HEADER -->
+<path class='bond-1 atom-1 atom-2' d='M 199.0,45.4 L 224.2,45.4 L 224.2,119.4 L 199.0,119.4 Z' style='fill:#FFCA88;fill-rule:evenodd;fill-opacity:1;stroke:#FFCA88;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<ellipse cx='147.4' cy='156.5' rx='14.8' ry='14.8' class='atom-0'  style='fill:#D1C5FE;fill-rule:evenodd;stroke:#D1C5FE;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='211.6' cy='119.4' rx='14.8' ry='14.8' class='atom-1'  style='fill:#FFCA88;fill-rule:evenodd;stroke:#FFCA88;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='211.6' cy='45.5' rx='14.8' ry='15.2' class='atom-2'  style='fill:#FFCA88;fill-rule:evenodd;stroke:#FFCA88;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='275.8' cy='156.5' rx='14.8' ry='14.8' class='atom-3'  style='fill:#D1C5FE;fill-rule:evenodd;stroke:#D1C5FE;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 147.4,156.5 L 211.6,119.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 217.2,122.7 L 217.2,58.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 206.0,122.7 L 206.0,58.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 211.6,119.4 L 275.8,156.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 208.4,121.3 L 211.6,119.4 L 214.8,121.3' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 202.0 45.4
+Q 202.0 40.4, 204.5 37.6
+Q 206.9 34.8, 211.6 34.8
+Q 216.3 34.8, 218.7 37.6
+Q 221.2 40.4, 221.2 45.4
+Q 221.2 50.5, 218.7 53.4
+Q 216.2 56.3, 211.6 56.3
+Q 207.0 56.3, 204.5 53.4
+Q 202.0 50.6, 202.0 45.4
+M 211.6 53.9
+Q 214.8 53.9, 216.5 51.8
+Q 218.3 49.6, 218.3 45.4
+Q 218.3 41.3, 216.5 39.2
+Q 214.8 37.1, 211.6 37.1
+Q 208.4 37.1, 206.7 39.2
+Q 204.9 41.3, 204.9 45.4
+Q 204.9 49.7, 206.7 51.8
+Q 208.4 53.9, 211.6 53.9
+' fill='#000000'/>
+</g><text x="220" y="355" text-anchor="middle" font-size="18" fill="#252e39" font-weight="600">Hai nhóm methyl tương đương</text><text x="660" y="112" text-anchor="middle" font-size="21" fill="#5e458a" font-weight="650">Benzaldehyde</text><g transform="translate(448 124)">
+<!-- END OF HEADER -->
+<path class='bond-1 atom-1 atom-2' d='M 310.8,38.1 L 330.3,49.4 L 297.3,106.5 L 277.8,95.3 Z' style='fill:#FFCA88;fill-rule:evenodd;fill-opacity:1;stroke:#FFCA88;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<ellipse cx='320.5' cy='158.1' rx='13.2' ry='13.2' class='atom-0'  style='fill:#97E1D8;fill-rule:evenodd;stroke:#97E1D8;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='287.5' cy='100.9' rx='13.2' ry='13.2' class='atom-1'  style='fill:#FFCA88;fill-rule:evenodd;stroke:#FFCA88;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='320.5' cy='43.9' rx='13.2' ry='13.6' class='atom-2'  style='fill:#FFCA88;fill-rule:evenodd;stroke:#FFCA88;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 313.9,146.6 L 287.5,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 290.4,105.9 L 317.9,58.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 281.8,100.9 L 309.4,53.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 287.5,100.9 L 221.5,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 221.5,100.9 L 188.5,43.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 210.1,100.9 L 182.8,53.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 188.5,43.7 L 122.5,43.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 122.5,43.7 L 89.5,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 128.2,53.6 L 100.9,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 89.5,100.9 L 122.5,158.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 122.5,158.1 L 188.5,158.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 128.2,148.2 L 182.8,148.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-3' d='M 188.5,158.1 L 221.5,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 288.8,103.2 L 287.5,100.9 L 284.2,100.9' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 190.1,46.6 L 188.5,43.7 L 185.2,43.7' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 125.8,43.7 L 122.5,43.7 L 120.8,46.6' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 91.1,98.0 L 89.5,100.9 L 91.1,103.8' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 120.8,155.2 L 122.5,158.1 L 125.8,158.1' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 185.2,158.1 L 188.5,158.1 L 190.1,155.2' style='fill:none;stroke:#000000;stroke-width:3.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 313.2 148.7
+L 315.8 148.7
+L 315.8 156.7
+L 325.3 156.7
+L 325.3 148.7
+L 327.8 148.7
+L 327.8 167.4
+L 325.3 167.4
+L 325.3 158.8
+L 315.8 158.8
+L 315.8 167.4
+L 313.2 167.4
+L 313.2 148.7
+' fill='#000000'/>
+<path class='atom-2' d='M 311.9 43.8
+Q 311.9 39.3, 314.2 36.8
+Q 316.4 34.3, 320.5 34.3
+Q 324.7 34.3, 326.9 36.8
+Q 329.1 39.3, 329.1 43.8
+Q 329.1 48.3, 326.9 50.9
+Q 324.6 53.5, 320.5 53.5
+Q 316.4 53.5, 314.2 50.9
+Q 311.9 48.4, 311.9 43.8
+M 320.5 51.4
+Q 323.4 51.4, 324.9 49.5
+Q 326.5 47.5, 326.5 43.8
+Q 326.5 40.1, 324.9 38.3
+Q 323.4 36.4, 320.5 36.4
+Q 317.7 36.4, 316.1 38.2
+Q 314.6 40.1, 314.6 43.8
+Q 314.6 47.6, 316.1 49.5
+Q 317.7 51.4, 320.5 51.4
+' fill='#000000'/>
+</g><text x="660" y="355" text-anchor="middle" font-size="18" fill="#252e39" font-weight="600">Ph–CHO · có H aldehyde, không có Hα</text><path d="M24 394 L856 394" stroke="#ccd6d9" stroke-width="1.3" stroke-linecap="round" fill="none"/><text x="24" y="423" text-anchor="start" font-size="17" fill="#556574" font-weight="500">Đầu mút carbon ở acetone ngầm có ba H. Carbon vòng gắn với nhóm formyl không mang H.</text></svg>

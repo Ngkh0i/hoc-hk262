@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" fill="none">
+<title>Sổ ghi chú HK262</title>
+<g transform="rotate(-9 70 72)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 21Q21 12 33 12H92Q100 12 101 22V36L114 17Q121 8 131 16Q140 22 134 34L102 85V121Q101 131 91 131H29Q19 130 20 120L20 112Q5 110 14 96Q6 86 14 77Q6 68 14 58Q6 48 14 39Q5 28 22 21Z" fill="#fffaf1" stroke="#fffaf1" stroke-width="8"/>
+<g stroke="#493733" stroke-width="3.2">
+<rect x="22" y="17" width="76" height="110" rx="7" fill="#6a9b90"/>
+<rect x="26" y="20" width="68" height="103" rx="5" fill="#fff0ca"/>
+<path d="M30 116H93M28 120H90" stroke="#bf965d" stroke-width="1.4"/>
+<path d="M31 15H88Q94 15 94 21V105Q94 111 88 111H24V22Q24 15 31 15Z" fill="#f8d899"/>
+<path d="M36 16V110" stroke-width="1.4" stroke="#be8050"/>
+<rect x="44" y="28" width="40" height="24" rx="3" fill="#fff7da" stroke-width="2.3"/>
+<path d="M53 37H76M58 44H70" stroke-width="2"/>
+<path d="M26 31C9 25 10 41 26 37M26 50C9 44 10 60 26 56M26 69C9 63 10 79 26 75M26 88C9 82 10 98 26 94" fill="#b7d0c1"/>
+<path d="M44 112V132L51 126L58 132V112Z" fill="#c25e47"/>
+<path d="M52 91Q42 75 63 66Q66 86 52 91Z" fill="#8eb396" stroke-width="2.4"/>
+<path d="M46 100Q51 90 57 80" stroke-width="2.2"/>
+<g transform="rotate(32 90 75)">
+<path d="M80 13Q80 7 85 7H93Q98 7 98 13V94L89 117L80 94Z" fill="#e69760"/>
+<path d="M80 15V12Q80 7 85 7H93Q98 7 98 12V15Z" fill="#cf6864"/>
+<path d="M80 15H98V25H80Z" fill="#9fcabd" stroke-width="2.4"/>
+<path d="M85 27V92H94V27" fill="#ffd775" stroke-width="1.7"/>
+<path d="M80 94L89 117L98 94Q95 90 92 94Q89 90 86 94Q83 90 80 94Z" fill="#fff1c9" stroke-width="2.5"/>
+<path d="M86 108H92L89 116Z" fill="#493733" stroke-width="2"/>
+</g></g></g>
+<path d="M117 96L120 105L129 108L120 111L117 120L114 111L105 108L114 105Z" fill="#efb350" stroke="#fffaf1" stroke-width="3" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,43 @@
+main.cap{width:min(95% - .8rem,81rem);padding-top:.85rem;padding-bottom:3rem}
+.cap [hidden]{display:none!important}
+.cap>nav,.doi-hinh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1rem,2.1vw,2.35rem)}
+.cap>nav{grid-template-columns:minmax(0,1.55fr) minmax(13rem,1fr) minmax(9rem,.74fr) auto;align-items:end;gap:.45rem .95rem;padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.cap>nav .field{margin:0}
+.cap>nav .pen-tools{align-self:end;justify-content:space-between}
+.cap>nav .pen-tools button{padding-inline:1rem}
+.cap #so{min-width:4.6rem;text-align:center;font-variant-numeric:tabular-nums}
+.cap article{max-width:none!important;scroll-margin-top:3.5rem}
+.cap article:focus{outline:0}
+.cap h1{max-width:38ch;margin:0;font-size:clamp(1.7rem,2.75vw,2.5rem)}
+.cap .ask{max-width:66rem;font-size:clamp(1.2rem,1.8vw,1.36rem);margin:.65rem 0 1.1rem;line-height:1.48}
+.cap .head{margin-bottom:.4rem}
+.doi-hinh section{min-width:0;border-top:3px solid var(--accent);padding-block:.65rem}
+.doi-hinh section:nth-child(2){border-top-color:#3d7773}
+.doi-hinh .mk-viz{margin:.65rem 0;display:flex;flex-direction:column}
+.doi-hinh .mk-pic{order:-1;margin:0 0 .7rem;background:#fffefa;display:grid;align-items:center;justify-items:center;height:var(--ah);border:1px solid var(--line);padding:.5rem;overflow:auto}
+.doi-hinh .mk-pic svg{width:100%!important;height:100%;max-height:calc(var(--ah) - 1rem);max-width:100%;margin:auto}
+.doi-hinh .mk-alt{font-size:.9rem}
+.doi-hinh h2{font-size:clamp(1.2rem,1.69vw,1.45rem);margin-bottom:0;min-height:1.3em}
+.thao{display:flex;justify-content:space-between;align-items:center;font-weight:500;gap:.4rem .75rem;flex-wrap:wrap;font-size:.9rem;margin-top:.37rem}
+.thao a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2rem}
+.thao button{padding:.25rem .6rem;min-height:2.16rem}
+.an-hinh .mk-pic svg{visibility:hidden}
+.an-hinh .mk-pic{position:relative;background:repeating-linear-gradient(0deg,transparent,transparent 27px,var(--line) 27px,var(--line) 28px)}
+.an-hinh .mk-pic::after{content:"Hình đã che";position:absolute;top:calc(50% - 1.15rem);background:var(--paper);color:var(--muted);padding:.5rem .9rem;border-radius:.45rem;border:1px solid var(--line)}
+.cap .loi{max-width:56rem;border-block:1px solid var(--line);margin:1.1rem auto;padding-block:1.3rem}
+.cap article>.note{max-width:56rem;margin:auto}
+.loi h2{font-size:1.56rem}
+.loi label{display:block}
+.loi textarea{font:inherit;line-height:1.58;border:1px solid var(--line);background:var(--night-leaf,#fffaf5);color:inherit;border-radius:.36rem;resize:vertical;width:100%;padding:.65rem .8rem;margin:.4rem auto;display:block}
+.status-cap{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.status-cap button{flex:none}
+#mo{background:var(--tint);border:1px solid var(--line);padding:.78rem 1rem;border-radius:.35rem;margin:1rem 0}
+#mo summary{font-weight:650;color:var(--accent)}
+#mo p{margin:.8rem 0 .2rem}#tiep{margin-left:auto}
+#ketqua{margin:.5rem 0 0}
+#bai-in{display:none;white-space:pre-wrap;overflow-wrap:anywhere}
+#het{margin:2rem auto;text-align:center}
+@media(min-width:47rem) and (max-height:905px){.cap>nav{margin-bottom:.68rem;padding-bottom:.68rem}.cap .mk-pic{height:min(var(--ah),max(15rem,41vh))}.cap .mk-pic svg{max-height:calc(min(var(--ah),max(15rem,41vh)) - 1rem)}.cap .head img{width:54px;height:54px}.cap .ask{margin-bottom:.8rem;font-size:1.19rem}.cap h1{font-size:2.08rem}}
+@media(max-width:68rem){.cap>nav{grid-template-columns:minmax(0,1fr) minmax(9rem,.7fr) auto}.nhom-cap{grid-column:1/-1}.doi-hinh .thao{font-size:.85rem}.cap .head img{width:52px;height:52px}}
+@media(max-width:46rem){.masthead-inner nav a[href="cach-ke.html"],.masthead-inner nav a[href="../ban-do.html"]{display:none}.cap .head>div{min-width:0}.doi-hinh{display:block}.doi-hinh section{margin-top:1rem}.cap>nav{display:flex;flex-wrap:wrap;gap:.6rem 1rem}.cap>nav .field,.cap>nav .pen-tools{width:100%}main.cap{width:calc(100% - 1.6rem)}.doi-hinh .mk-pic{height:auto;padding:.15rem}.doi-hinh .mk-pic svg{height:auto;max-height:560px}.cap #tiep{flex-basis:100%}.cap .ask{font-size:1.14rem}.cap .head img{width:38px;height:38px}.cap>nav .field{font-size:.8rem}.cap>nav .mon-cap{width:calc(55% - .5rem)}.cap>nav .kq-cap{width:calc(45% - .5rem)}}
+@media print{.cap nav,.thao,.status-cap,.tu-cham,#ketqua,.loi textarea,.loi label,.cap .head img{display:none!important}.doi-hinh{display:grid!important}.doi-hinh section{break-inside:avoid}.doi-hinh .mk-pic{height:auto;background:white;overflow:visible}.doi-hinh .mk-pic svg{max-height:76mm}.cap .loi{padding:3mm 0}.cap .head h1{font-size:18pt}.cap .ask{font-size:12pt}.cap .loi #bai-in{display:block;min-height:22mm;border-bottom:1px dotted gray}.cap p{font-size:10pt}.cap main,.cap{width:100%!important}.cap article{max-width:none!important}}

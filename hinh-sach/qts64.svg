@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Chọn phần tự làm trong một đơn 500 khay</title>
+<desc id="desc">Mỗi thanh gồm phần tự làm và mua ngoài. Chỉ thanh giữa có phần tự làm vượt ngưỡng 343 khay và tiết kiệm ròng dương.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Tự làm bao nhiêu khay thì bù nổi tiền khuôn?</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Đơn 500 khay, tự làm tiết kiệm 14 nghìn/khay trước phí khuôn 4,8 triệu đồng.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="25" y="113" width="19" height="19" rx="3" fill="#006962" stroke="none"/>
+<text x="53" y="129" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Tự làm</text>
+<rect x="156" y="113" width="19" height="19" rx="3" fill="#5e458a" stroke="none"/>
+<text x="184" y="129" font-size="19" fill="#5e458a" font-weight="650" text-anchor="start">Mua ngoài</text>
+<text x="553.57" y="129" font-size="19" fill="#a63c1b" font-weight="700" text-anchor="middle">Ngưỡng 343 khay</text>
+<text x="865" y="129" font-size="19" fill="#252e39" font-weight="650" text-anchor="end">Tiết kiệm</text>
+<text x="27" y="206" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Máy đủ 320</text>
+<rect x="214" y="166" width="495" height="68" rx="4" fill="#f1edff" stroke="#5e458a" stroke-width="2"/>
+<rect x="214" y="166" width="316.8" height="68" rx="3" fill="#006962" stroke="none"/>
+<text x="347.056" y="209" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">320</text>
+<text x="619.9" y="209" font-size="24" fill="#5e458a" font-weight="700" text-anchor="middle">180</text>
+<text x="856" y="199" font-size="25" fill="#a63c1b" font-weight="700" text-anchor="end">−320</text>
+<text x="856" y="224" font-size="18" fill="#556574" font-weight="550" text-anchor="end">nghìn đ</text>
+<text x="27" y="313" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Máy đủ 380</text>
+<rect x="214" y="273" width="495" height="68" rx="4" fill="#f1edff" stroke="#5e458a" stroke-width="2"/>
+<rect x="214" y="273" width="376.2" height="68" rx="3" fill="#006962" stroke="none"/>
+<text x="372.004" y="316" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">380</text>
+<text x="649.6" y="316" font-size="24" fill="#5e458a" font-weight="700" text-anchor="middle">120</text>
+<text x="856" y="306" font-size="25" fill="#006962" font-weight="700" text-anchor="end">+520</text>
+<text x="856" y="331" font-size="18" fill="#556574" font-weight="550" text-anchor="end">nghìn đ</text>
+<text x="27" y="420" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Phải mua ≥ 200</text>
+<rect x="214" y="380" width="495" height="68" rx="4" fill="#f1edff" stroke="#5e458a" stroke-width="2"/>
+<rect x="214" y="380" width="297" height="68" rx="3" fill="#006962" stroke="none"/>
+<text x="338.74" y="423" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">300</text>
+<text x="610" y="423" font-size="24" fill="#5e458a" font-weight="700" text-anchor="middle">200</text>
+<text x="856" y="413" font-size="25" fill="#a63c1b" font-weight="700" text-anchor="end">−600</text>
+<text x="856" y="438" font-size="18" fill="#556574" font-weight="550" text-anchor="end">nghìn đ</text>
+<rect x="550.57" y="146" width="6" height="319" fill="#ffffff" stroke="none"/>
+<line x1="553.57" y1="145" x2="553.57" y2="467" stroke="#a63c1b" stroke-width="3.8" stroke-dasharray="8 7" stroke-linecap="round"/>
+<line x1="24" y1="484" x2="876" y2="484" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="450" y="516" font-size="21" fill="#006962" font-weight="650" text-anchor="middle">So với mua cả 500 khay, chỉ phương án ở giữa tiết kiệm tiền.</text></svg>

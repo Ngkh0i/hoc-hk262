@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="539" viewBox="0 0 820 539" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Bao nhiêu điểm phạt cho một lần bỏ sót?</title><desc id="desc">Hai đường điểm phạt A và B giao nhau tại k bằng 3,6 và 126 điểm. Tại k bằng 1, B thấp hơn. Tại k bằng 5, A thấp hơn.</desc>
+<rect x="0" y="0" width="820" height="539" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Bao nhiêu điểm phạt cho một lần bỏ sót?</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Trục dọc tính tổng điểm phải chịu. Điểm càng thấp càng tốt.</text>
+<line x1="97" y1="407.0" x2="733" y2="407.0" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<text x="81" y="413.0" font-weight="600" font-size="18" fill="#425F71" text-anchor="end">0</text>
+<line x1="97" y1="335.0" x2="733" y2="335.0" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<text x="81" y="341.0" font-weight="600" font-size="18" fill="#425F71" text-anchor="end">50</text>
+<line x1="97" y1="263.0" x2="733" y2="263.0" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<text x="81" y="269.0" font-weight="600" font-size="18" fill="#425F71" text-anchor="end">100</text>
+<line x1="97" y1="191.0" x2="733" y2="191.0" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<text x="81" y="197.0" font-weight="600" font-size="18" fill="#425F71" text-anchor="end">150</text>
+<line x1="97" y1="119.0" x2="733" y2="119.0" stroke="#EAF2F2" stroke-width="2" stroke-linecap="round" />
+<text x="81" y="125.0" font-weight="600" font-size="18" fill="#425F71" text-anchor="end">200</text>
+<line x1="97" y1="113" x2="97" y2="407" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<line x1="97" y1="407" x2="733" y2="407" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<line x1="97" y1="407" x2="97" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="97" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">0</text>
+<line x1="203" y1="407" x2="203" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="203" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">1</text>
+<line x1="309" y1="407" x2="309" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="309" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">2</text>
+<line x1="415" y1="407" x2="415" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="415" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">3</text>
+<line x1="521" y1="407" x2="521" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="521" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">4</text>
+<line x1="627" y1="407" x2="627" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="627" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">5</text>
+<line x1="733" y1="407" x2="733" y2="414" stroke="#425F71" stroke-width="2" stroke-linecap="round" />
+<text x="733" y="436" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">6</text>
+<line x1="478.6" y1="225.56" x2="478.6" y2="407" stroke="#6A4086" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="97" y1="277.4" x2="733" y2="191.0" stroke="#006860" stroke-width="3.4" stroke-linecap="round" />
+<text x="755" y="198.0" font-weight="600" font-size="22" fill="#006860" text-anchor="middle">A</text>
+<circle cx="97" cy="277.4" r="7" fill="#006860" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="203" cy="263.0" r="7" fill="#006860" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="627" cy="205.4" r="7" fill="#006860" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="97" y1="381.08" x2="733" y2="121.88" stroke="#A53D18" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="10 6"/>
+<text x="755" y="128.88" font-weight="600" font-size="22" fill="#A53D18" text-anchor="middle">B</text>
+<rect x="91" y="375.08" width="12" height="12" fill="#FFFFFF" rx="0" stroke="#A53D18" stroke-width="2.8" />
+<rect x="197" y="331.88" width="12" height="12" fill="#FFFFFF" rx="0" stroke="#A53D18" stroke-width="2.8" />
+<rect x="621" y="159.08" width="12" height="12" fill="#FFFFFF" rx="0" stroke="#A53D18" stroke-width="2.8" />
+<circle cx="478.6" cy="225.56" r="8" fill="#FFFFFF" stroke="#6A4086" stroke-width="3.4"/>
+<text x="478.6" y="203.56" font-weight="600" font-size="18" fill="#6A4086" text-anchor="middle">126</text>
+<rect x="423.1" y="349.0" width="111" height="38" fill="#F1E6FA" rx="9" stroke="#6A4086" stroke-width="1.7" />
+<text x="478.6" y="374.46" font-weight="600" font-size="19" fill="#6A4086" text-anchor="middle">k = 3,6</text>
+<rect x="121" y="94" width="177" height="84" fill="#FFFFFF" rx="7" stroke="none" stroke-width="1" />
+<text x="133" y="129" font-weight="600" font-size="21" fill="#006860" text-anchor="start">A   90 + 10k</text>
+<text x="133" y="166" font-weight="600" font-size="21" fill="#A53D18" text-anchor="start">B   18 + 30k</text>
+<text x="410" y="466" font-weight="600" font-size="19" fill="#425F71" text-anchor="middle">Mức phạt k cho mỗi lần bỏ sót</text>
+<rect x="23" y="484" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="512" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">B có ít điểm phạt hơn bên trái giao điểm. Qua giao điểm, A có lợi hơn.</text></svg>

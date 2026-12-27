@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 475" width="960" height="475" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Điểm không khi hai vạch trùng nhau</title><desc id="d">Hình cắt gần hai mặt đo khép sát. Đường chuẩn trên ống cố định nối thẳng với vạch 0 của ống quay.</desc>
+<rect x="0" y="0" width="960" height="475" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<rect x="34" y="149" width="44" height="140" rx="7" fill="url(#steel)" stroke="#183247" stroke-width="3" />
+<rect x="78" y="176" width="72" height="86" rx="4" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<rect x="150" y="176" width="137" height="86" rx="4" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<path d="M150,179L150,259" fill="none" stroke="#963b20" stroke-width="4" />
+<rect x="268" y="144" width="302" height="150" rx="4" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<path d="M277,148L277,288" fill="none" stroke="#94acb9" stroke-width="2" />
+<path d="M286,148L286,288" fill="none" stroke="#94acb9" stroke-width="2" />
+<path d="M295,148L295,288" fill="none" stroke="#94acb9" stroke-width="2" />
+<path d="M304,148L304,288" fill="none" stroke="#94acb9" stroke-width="2" />
+<path d="M321,219L498,219" fill="none" stroke="#006b66" stroke-width="4.5" />
+<path d="M485 110l118 -40H769V368H603l-118 -40Z" fill="url(#rim)" stroke="#183247" stroke-width="3.2" />
+<path d="M603,71L603,367" fill="none" stroke="#415769" stroke-width="2.1" />
+<rect x="754" y="71" width="152" height="296" rx="7" fill="url(#rim)" stroke="#183247" stroke-width="3.2" />
+<path d="M758,87.91666666666667L902,87.91666666666667" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,84.91666666666667L902,84.91666666666667" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,99.83333333333333L902,99.83333333333333" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,96.83333333333333L902,96.83333333333333" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,111.75L902,111.75" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,108.75L902,108.75" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,123.66666666666666L902,123.66666666666666" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,120.66666666666666L902,120.66666666666666" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,135.58333333333334L902,135.58333333333334" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,132.58333333333334L902,132.58333333333334" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,147.5L902,147.5" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,144.5L902,144.5" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,159.41666666666669L902,159.41666666666669" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,156.41666666666669L902,156.41666666666669" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,171.33333333333331L902,171.33333333333331" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,168.33333333333331L902,168.33333333333331" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,183.25L902,183.25" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,180.25L902,180.25" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,195.16666666666669L902,195.16666666666669" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,192.16666666666669L902,192.16666666666669" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,207.08333333333334L902,207.08333333333334" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,204.08333333333334L902,204.08333333333334" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,219L902,219" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,216L902,216" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,230.91666666666666L902,230.91666666666666" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,227.91666666666666L902,227.91666666666666" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,242.83333333333334L902,242.83333333333334" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,239.83333333333334L902,239.83333333333334" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,254.75L902,254.75" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,251.75L902,251.75" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,266.66666666666663L902,266.66666666666663" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,263.66666666666663L902,263.66666666666663" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,278.58333333333337L902,278.58333333333337" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,275.58333333333337L902,275.58333333333337" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,290.5L902,290.5" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,287.5L902,287.5" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,302.41666666666663L902,302.41666666666663" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,299.41666666666663L902,299.41666666666663" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,314.33333333333337L902,314.33333333333337" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,311.33333333333337L902,311.33333333333337" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,326.25L902,326.25" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,323.25L902,323.25" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,338.1666666666667L902,338.1666666666667" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,335.1666666666667L902,335.1666666666667" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M758,350.0833333333333L902,350.0833333333333" fill="none" stroke="#415769" stroke-width="2.3" />
+<path d="M758,347.0833333333333L902,347.0833333333333" fill="none" stroke="#fff" stroke-width="1.1" />
+<path d="M486,327L547,327" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,309L579,309" fill="none" stroke="#183247" stroke-width="3.8" />
+<text x="641" y="318" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >45</text>
+<path d="M486,291L547,291" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,273L547,273" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,255L547,255" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,237L547,237" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,219L579,219" fill="none" stroke="#006b66" stroke-width="5" />
+<text x="641" y="228" font-size="26" font-weight="700" fill="#006b66" text-anchor="middle" >0</text>
+<path d="M486,201L547,201" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,183L547,183" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,165L547,165" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,147L547,147" fill="none" stroke="#183247" stroke-width="2.5" />
+<path d="M486,129L579,129" fill="none" stroke="#183247" stroke-width="3.8" />
+<text x="641" y="138" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >5</text>
+<path d="M486,111L547,111" fill="none" stroke="#183247" stroke-width="2.5" />
+<text x="150" y="62" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Hai mặt khép</text>
+<path d="M150 76L150 171" fill="none" stroke="#963b20" stroke-width="2.4" />
+<text x="313" y="99" font-size="22" font-weight="600" fill="#006b66" text-anchor="start" >Đường chuẩn</text>
+<path d="M370 113L370 219" fill="none" stroke="#006b66" stroke-width="2.4" />
+<ellipse cx="370" cy="219" rx="4.2" ry="4.2" fill="#006b66" stroke="#fff" stroke-width="1.25" />
+<text x="691" y="45" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Ống quay  ·  50 vạch</text>
+<text x="340" y="346" font-size="23" font-weight="700" fill="#006b66" text-anchor="middle" >Trùng vạch 0</text>
+<path d="M415 335L451 311L485 219" fill="none" stroke="#006b66" stroke-width="2.4" />
+<ellipse cx="485" cy="219" rx="4.2" ry="4.2" fill="#006b66" stroke="#fff" stroke-width="1.25" />
+<path d="M39,391L921,391" fill="none" stroke="#94acb9" stroke-width="1.8" />
+<text x="210" y="439" font-size="23" font-weight="600" fill="#183247" text-anchor="end" >Lệch khi khép</text>
+<text x="233" y="439" font-size="25" font-weight="700" fill="#963b20" text-anchor="start" >0,00 mm</text>
+<path d="M444,431L502.64,431" fill="none" stroke="#415769" stroke-width="3" />
+<g transform="translate(512 431) rotate(0) scale(1)" >
+<path d="M0 0L-13 -5.46L-13 5.46Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<text x="692" y="439" font-size="23" font-weight="600" fill="#183247" text-anchor="end" >Hiệu chỉnh</text>
+<text x="716" y="439" font-size="25" font-weight="700" fill="#006b66" text-anchor="start" >0,00 mm</text>
+</svg>

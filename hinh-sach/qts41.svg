@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Điểm giao trên đồ thị ưu tiên QFD</title>
+<desc id="desc">Đường xanh có chấm tròn tăng nhanh hơn nét đứt tím. Hai đường cắt nhau tại trọng số 3 và điểm 39.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Khi nào hai đặc tính kỹ thuật đổi thứ tự ưu tiên?</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Độ quan trọng của độ bền giữ ở 4. Chỉ thay trọng số w của nhu cầu dễ mang.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="31" y="125" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Điểm QFD</text>
+<line x1="226" y1="118" x2="272" y2="118" stroke="#006962" stroke-width="4" stroke-linecap="round"/>
+<circle cx="249" cy="118" r="8" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<text x="283" y="125" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Khối lượng  ·  9w + 12</text>
+<line x1="555" y1="118" x2="601" y2="118" stroke="#5e458a" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round"/>
+<rect x="571" y="111" width="14" height="14" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="125" font-size="19" fill="#5e458a" font-weight="650" text-anchor="start">Bền gáy  ·  w + 36</text>
+<line x1="145" y1="149" x2="145" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="145" y1="453" x2="145" y2="459" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="145" y="482" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">1</text>
+<line x1="309" y1="149" x2="309" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="309" y1="453" x2="309" y2="459" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="309" y="482" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">2</text>
+<line x1="473" y1="149" x2="473" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="473" y1="453" x2="473" y2="459" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="473" y="482" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">3</text>
+<line x1="637" y1="149" x2="637" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="637" y1="453" x2="637" y2="459" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="637" y="482" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">4</text>
+<line x1="801" y1="149" x2="801" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="801" y1="453" x2="801" y2="459" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="801" y="482" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">5</text>
+<line x1="89" y1="453" x2="856" y2="453" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="453" x2="89" y2="453" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="459" font-size="18" fill="#556574" font-weight="550" text-anchor="end">15</text>
+<line x1="89" y1="390" x2="856" y2="390" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="390" x2="89" y2="390" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="396" font-size="18" fill="#556574" font-weight="550" text-anchor="end">24</text>
+<line x1="89" y1="327" x2="856" y2="327" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="327" x2="89" y2="327" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="333" font-size="18" fill="#556574" font-weight="550" text-anchor="end">33</text>
+<line x1="89" y1="264" x2="856" y2="264" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="264" x2="89" y2="264" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="270" font-size="18" fill="#556574" font-weight="550" text-anchor="end">42</text>
+<line x1="89" y1="201" x2="856" y2="201" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="201" x2="89" y2="201" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="207" font-size="18" fill="#556574" font-weight="550" text-anchor="end">51</text>
+<line x1="89" y1="159" x2="856" y2="159" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="83" y1="159" x2="89" y2="159" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="165" font-size="18" fill="#556574" font-weight="550" text-anchor="end">57</text>
+<line x1="89" y1="149" x2="89" y2="453" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="89" y1="453" x2="856" y2="453" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<polygon points="145,411 473,285 145,299" fill="#f1edff" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="473,285 801,159 801,271" fill="#dff2ed" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145" y1="411" x2="801" y2="159" stroke="#006962" stroke-width="4.8" stroke-linecap="round"/>
+<line x1="145" y1="299" x2="801" y2="271" stroke="#5e458a" stroke-width="4.5" stroke-dasharray="11 7" stroke-linecap="round"/>
+<circle cx="145" cy="411" r="9" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<rect x="136" y="290" width="18" height="18" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="309" cy="348" r="9" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<rect x="300" y="283" width="18" height="18" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="637" cy="222" r="9" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<rect x="628" y="269" width="18" height="18" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="801" cy="159" r="9" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<rect x="792" y="262" width="18" height="18" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<line x1="473" y1="285" x2="473" y2="453" stroke="#a63c1b" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
+<circle cx="473" cy="285" r="11" fill="#ffffff" stroke="#a63c1b" stroke-width="3"/>
+<circle cx="473" cy="285" r="5.5" fill="#a63c1b" stroke="none"/>
+<text x="260" y="211" font-size="21" fill="#5e458a" font-weight="700" text-anchor="middle">Ưu tiên độ bền gáy</text>
+<text x="674" y="359" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">Ưu tiên giảm</text>
+<text x="674" y="387" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">khối lượng</text>
+<polyline points="473,265 473,174 502,174" fill="none" stroke="#a63c1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="513" y="180" font-size="19" fill="#a63c1b" font-weight="700" text-anchor="start">Cùng 39 điểm</text>
+<text x="470" y="524" font-size="20" fill="#252e39" font-weight="650" text-anchor="middle">Trọng số w của nhu cầu dễ mang</text></svg>

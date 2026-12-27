@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="524" viewBox="0 0 820 524" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Lần theo hai kiểu bất đồng</title><desc id="desc">Bốn ô TP 70, FP 20, FN 10, TN 100. Hai ô lệch được viền cam, tổng hai hàng là 90 và 110, tổng hai cột là 80 và 120.</desc>
+<rect x="0" y="0" width="820" height="524" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Lần theo hai kiểu bất đồng</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">200 thẻ. Hàng là kết quả của bộ đọc, cột là nhãn chuẩn.</text>
+<text x="289" y="122" font-weight="600" font-size="21" fill="#425F71" text-anchor="middle">Có sao</text>
+<text x="489" y="122" font-weight="600" font-size="21" fill="#425F71" text-anchor="middle">Không sao</text>
+<text x="697" y="122" font-weight="600" font-size="21" fill="#425F71" text-anchor="middle">Cộng hàng</text>
+<text x="97" y="193" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Báo có</text>
+<rect x="195" y="138" width="188" height="96" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="2" />
+<text x="289" y="188" font-weight="600" font-size="31" fill="#006860" text-anchor="middle">70</text>
+<text x="289" y="217" font-weight="600" font-size="18" fill="#006860" text-anchor="middle">TP · khớp</text>
+<rect x="395" y="138" width="188" height="96" fill="#FCE5DB" rx="9" stroke="#A53D18" stroke-width="2" />
+<text x="489" y="188" font-weight="600" font-size="31" fill="#A53D18" text-anchor="middle">20</text>
+<text x="489" y="217" font-weight="600" font-size="18" fill="#A53D18" text-anchor="middle">FP · lệch</text>
+<text x="697" y="195" font-weight="600" font-size="27" fill="#425F71" text-anchor="middle">90</text>
+<text x="97" y="309" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Báo không</text>
+<rect x="195" y="254" width="188" height="96" fill="#FCE5DB" rx="9" stroke="#A53D18" stroke-width="2" />
+<text x="289" y="304" font-weight="600" font-size="31" fill="#A53D18" text-anchor="middle">10</text>
+<text x="289" y="333" font-weight="600" font-size="18" fill="#A53D18" text-anchor="middle">FN · lệch</text>
+<rect x="395" y="254" width="188" height="96" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="2" />
+<text x="489" y="304" font-weight="600" font-size="31" fill="#006860" text-anchor="middle">100</text>
+<text x="489" y="333" font-weight="600" font-size="18" fill="#006860" text-anchor="middle">TN · khớp</text>
+<text x="697" y="311" font-weight="600" font-size="27" fill="#425F71" text-anchor="middle">110</text>
+<line x1="29" y1="371" x2="779" y2="371" stroke="#B7CCCE" stroke-width="2.3" stroke-linecap="round" />
+<line x1="605" y1="103" x2="605" y2="425" stroke="#B7CCCE" stroke-width="2.3" stroke-linecap="round" />
+<text x="97" y="418" font-weight="600" font-size="20" fill="#425F71" text-anchor="middle">Cộng cột</text>
+<text x="289" y="418" font-weight="600" font-size="26" fill="#19374A" text-anchor="middle">80</text>
+<text x="489" y="418" font-weight="600" font-size="26" fill="#19374A" text-anchor="middle">120</text>
+<text x="697" y="418" font-weight="600" font-size="26" fill="#19374A" text-anchor="middle">200</text>
+<rect x="23" y="469" width="774" height="42" fill="#FCE5DB" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="497" font-weight="600" font-size="19" fill="#A53D18" text-anchor="middle">Hai ô lệch có tổng 30 và hiệu 10. Cộng hai ô khớp được 170.</text></svg>

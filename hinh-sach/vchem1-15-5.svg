@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 481" width="960" height="481" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Một mức chứa và nhiều mức đọc</title><desc id="d">Bình định mức một vạch bên trái, pipet bầu và pipet chia độ ở giữa, buret có khóa bên phải. Vạch đỏ đánh dấu mức trên cổ bình và pipet bầu.</desc>
+<rect x="0" y="0" width="960" height="481" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(138 374) rotate(0) scale(0.96)" >
+<ellipse cx="0" cy="1" rx="86" ry="8" fill="#dfeaed" stroke="none" stroke-width="0" />
+<path d="M-17 -285V-167C-19 -125 -119 -79 -74 -7Q-61 5 59 -3Q81 -4 81 -50C81 -97 17 -130 17 -167V-285Z" fill="url(#glass)" stroke="#183247" stroke-width="3.6" />
+<path d="M-10 -216Q0 -211 10 -216V-167C10 -118 79 -94 74 -42Q74 -13 56 -10H-53 Q-74 -12 -74 -45C-76 -98 -10 -119 -10 -167Z" fill="url(#aqua)" stroke="#006b66" stroke-width="1.8" />
+<path d="M-24,-214L24,-214" fill="none" stroke="#963b20" stroke-width="4" />
+<path d="M-39 -94Q-62 -69 -61 -46" fill="none" stroke="#fff" stroke-width="8" />
+<rect x="-24" y="-288" width="48" height="11" rx="5" fill="url(#steel)" stroke="#183247" stroke-width="2.4" />
+<rect x="-19" y="-318" width="38" height="29" rx="4" fill="url(#steel)" stroke="#183247" stroke-width="2.5" />
+<rect x="-27" y="-325" width="54" height="10" rx="4" fill="url(#rim)" stroke="#183247" stroke-width="2.5" />
+</g>
+<text x="77" y="40" font-size="23" font-weight="600" fill="#963b20" text-anchor="start" >Một vạch</text>
+<path d="M156 50L201 50L201 168L157 168" fill="none" stroke="#963b20" stroke-width="2.4" />
+<ellipse cx="157" cy="168" rx="4.2" ry="4.2" fill="#963b20" stroke="#fff" stroke-width="1.25" />
+<path d="M289,31L289,390" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<path d="M681,31L681,390" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<path d="M377 50H401V165Q401 179 414 192Q430 205 430 235Q430 260 408 278L401 286L399 349L393 376H385L379 349L377 286Q347 266 347 235Q347 211 365 191Q377 178 377 165Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M371,121L408,121" fill="none" stroke="#963b20" stroke-width="4" />
+<path d="M532 50H563V320L553 366V377H543V366L532 320Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M562,74L536,74" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,81.5L551,81.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,89L551,89" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,96.5L551,96.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,104L551,104" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,111.5L536,111.5" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,119L551,119" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,126.5L551,126.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,134L551,134" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,141.5L551,141.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,149L536,149" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,156.5L551,156.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,164L551,164" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,171.5L551,171.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,179L551,179" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,186.5L536,186.5" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,194L551,194" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,201.5L551,201.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,209L551,209" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,216.5L551,216.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,224L536,224" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,231.5L551,231.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,239L551,239" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,246.5L551,246.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,254L551,254" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,261.5L536,261.5" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M562,269L551,269" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,276.5L551,276.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,284L551,284" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,291.5L551,291.5" fill="none" stroke="#164f83" stroke-width="1.9" />
+<path d="M562,299L536,299" fill="none" stroke="#164f83" stroke-width="2.7" />
+<path d="M754 41H795V277L783 305V351L778 377H770L766 351V305L754 277Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M793,60L759,60" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="67" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >0</text>
+<path d="M793,68L778,68" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,76L778,76" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,84L778,84" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,92L778,92" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,100L759,100" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="107" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >1</text>
+<path d="M793,108L778,108" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,116L778,116" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,124L778,124" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,132L778,132" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,140L759,140" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="147" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >2</text>
+<path d="M793,148L778,148" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,156L778,156" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,164L778,164" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,172L778,172" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,180L759,180" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="187" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >3</text>
+<path d="M793,188L778,188" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,196L778,196" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,204L778,204" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,212L778,212" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,220L759,220" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="227" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >4</text>
+<path d="M793,228L778,228" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,236L778,236" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,244L778,244" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,252L778,252" fill="none" stroke="#164f83" stroke-width="1.8" />
+<path d="M793,260L759,260" fill="none" stroke="#164f83" stroke-width="3" />
+<text x="811" y="267" font-size="21" font-weight="600" fill="#164f83" text-anchor="start" >5</text>
+<path d="M865,53L865,261.64" fill="none" stroke="#963b20" stroke-width="3.5" />
+<g transform="translate(865 271) rotate(90) scale(1)" >
+<path d="M0 0L-13 -5.46L-13 5.46Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="845" y="30" font-size="21" font-weight="600" fill="#963b20" text-anchor="middle" >mL</text>
+<rect x="734" y="304" width="80" height="18" rx="5" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<rect x="809" y="295" width="16" height="36" rx="4" fill="#006b66" stroke="#183247" stroke-width="3" />
+<text x="138" y="426" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Bình định mức</text>
+<text x="138" y="456" font-size="21" font-weight="600" fill="#963b20" text-anchor="middle" >Một vạch</text>
+<text x="391" y="426" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Pipet bầu</text>
+<text x="569" y="426" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Pipet chia độ</text>
+<text x="790" y="426" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Buret</text>
+</svg>

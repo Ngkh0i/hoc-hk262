@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bàn vẽ · Kho chung HK262</title>
+<script src="../web-assets/giao-dien.js?v=f5cbb5e57523"></script>
+<link rel="stylesheet" href="../web-assets/study.css?v=54bebf52f361">
+<link rel="stylesheet" href="../thi-thu.css?v=d785417b015d">
+<link rel="stylesheet" href="ban-ve.css?v=7bfc14094cc0">
+<script defer src="../hinh-de.js?v=e7c8ca59b976"></script>
+<script defer src="ve-mo-hinh-bai-hoc/assets/net-ve.js?v=1cefb43de4cc"></script>
+<script defer src="mau.js?v=8a1679887165"></script>
+<script defer src="cap-mau.js?v=105144fb2c03"></script>
+<script defer src="ban-ve.js?v=a5acc083b1c4"></script>
+<link rel="icon" type="image/svg+xml" href="../web-assets/so-but.svg"></head><body>
+<a class="jump" href="#chinh">Tới phần chính</a>
+<header class="masthead"><div class="wrap masthead-inner"><a class="brand" href="../index.html">‹ Sổ tay HK262</a>
+<nav aria-label="Điều hướng"><a href="index.html">Bàn vẽ</a><a href="cach-ke.html">Ghi chép hình ảnh</a><a href="../index.html#mo-phong">Mô phỏng</a><a href="../ban-do.html">Bản đồ học liệu</a></nav></div></header>
+<main class="wrap desk" id="chinh" tabindex="-1">
+<aside class="contents" id="dau-muc" aria-label="Chọn mẫu">
+<details open id="muc"><summary>Bàn vẽ <span id="soluong"></span></summary>
+<label class="field">Tìm trong hình và lời dẫn<input id="tim" type="search" placeholder="Ví dụ · carbon, gel, thước"></label>
+<label class="field">Môn hoặc chủ đề<select id="nhom"><option value="">Tất cả các môn</option></select></label>
+<nav aria-label="Danh sách hình" id="danhsach"></nav>
+</details></aside>
+<article id="ban" tabindex="-1">
+<div class="head"><div><p class="eyebrow" id="tag"></p><h1 id="ten"></h1></div><img id="decal" width="64" height="64" alt=""></div>
+<p id="de" class="ask"></p>
+<div id="khunghinh"></div>
+<div class="pen-tools" role="group" aria-label="Kiểu bút">
+<button type="button" data-pen="move" aria-pressed="true">Xem</button>
+<button type="button" data-pen="draw" aria-pressed="false">Bút</button>
+<button type="button" data-pen="line" aria-pressed="false">Thước thẳng</button>
+<label class="picker">Màu <input type="color" id="mau" value="#b22324" aria-label="Màu bút"></label>
+<button type="button" id="lui" disabled>Hoàn tác</button><button type="button" id="tien" disabled>Vẽ lại nét</button><button type="button" id="xoa" disabled>Xóa nét</button>
+</div>
+<div class="level"><label for="opacity">Hiện mẫu</label><input id="opacity" type="range" min="0" max="100" value="100" step="5"><output id="mucdo" for="opacity">100%</output></div>
+<div class="pen-tools modes"><button id="tudung" type="button">Che để tự vẽ</button><button id="sanh" type="button">So nét</button><button id="hien" type="button">Xem đủ hình</button><button type="button" id="zoom" aria-pressed="false">Phóng to</button></div>
+<p class="note" id="trangthai" role="status"></p>
+<details id="goiy"><summary>Đối chiếu cách giải</summary><p id="loigiai"></p></details>
+<div class="around"><button id="truoc" type="button">‹ Hình trước</button><span id="vithu"></span><button id="sau" type="button">Hình sau ›</button></div></article>
+<aside class="help"><section><h2>Khi tự vẽ</h2><p id="mach"></p><a id="baihoc" href="../index.html">Đọc lại tiểu mục</a><a id="luyen" href="../index.html">Luyện theo mục</a><a href="so-hinh.html" id="doc-cap">Đọc hai hình →</a><a id="phim" hidden>Mở mô hình theo pha →</a></section>
+<section><h2>Giữ lại bài</h2><div class="pen-tools"><button type="button" id="luu">Lưu SVG</button><button type="button" id="phieu">Phiếu tự học</button><button type="button" id="in">In</button></div><p class="note">SVG giữ hình và nét bút đang thấy. Phiếu là một bản HTML sạch để tự làm lại, có thể mở khi ngoại tuyến.</p></section>
+<section><h2>Thao tác</h2><p class="note">Dùng chuột, chạm hoặc phím. Khi chọn bút, con trỏ sẽ vào bảng vẽ. Dùng các phím mũi tên để di chuyển và phím cách để đặt hoặc nhấc bút. Giữ Shift để đi bước dài. Esc hủy nét đang vẽ.</p>
+<a href="cach-ke.html#dung-lai">Cách dùng lại mẫu</a><a href="cach-ke.html#nhan-dan">Nhãn dán theo môn</a><a href="cach-ke.html#ghi-chep">Ghi chép từ các phim ngắn</a></section></aside>
+</main></body></html>

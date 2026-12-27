@@ -1,0 +1,152 @@
+/* Ba vị trí dùng cùng sổ. Màn hình, chế độ tối và bản in đều giữ các chú giải. */
+.hh-choose,#hh-phase{display:none}
+.figline .zoom{flex:0 0 auto}
+.figline figcaption{min-width:0;overflow-wrap:anywhere}
+.hh-teach{margin-top:.7rem;padding:.6rem .8rem;border-left:.18rem solid var(--sage);background:var(--moss);line-height:1.45;font-size:.96rem;border-radius:0 .33rem .33rem 0}
+.hh-teach>summary{font-weight:630;color:var(--sage)}
+.hh-teach[open]>summary{margin-bottom:.54rem}
+.hh-teach :is(p+p,details){margin-top:.57rem}
+.hh-example b,.hh-route b{display:block;margin-bottom:.18rem}
+.hh-example{font-variant-numeric:tabular-nums}
+.hh-focus{color:var(--sage);font-weight:630}
+.hh-route{padding-left:1.45rem;margin:.85rem 0}
+.hh-route li+li{margin-top:.58rem}
+.hh-probe{display:flex;gap:.53rem;margin:.69rem 0;flex-wrap:wrap}
+.hh-probe>button{flex:1 1 10rem;text-align:left;line-height:1.4;font-weight:550;padding:.66rem}
+.hh-probe button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--accent)}
+#hh-probe-result:empty{display:none}
+#popup[data-modal=prep] .flow-picture,.hh-sketch{max-width:35.5rem;margin:1rem auto .7rem}
+#popup[data-modal=notes]{width:min(58rem,100%)}
+#hh-menu{width:min(16rem,34vw);margin-left:auto;font-size:.93rem;font-weight:570}
+#popup[data-modal=notes] .section-title{font-size:1.57rem;color:var(--sage);border-color:var(--sage)}
+#pop-body .notefield{padding:.56rem 0 1.15rem;border-bottom:1px solid var(--line);scroll-margin-top:4.5rem}
+#pop-body .notefield h3{font:650 1.14rem/1.32 "Segoe UI",system-ui,sans-serif;margin:.58rem 0 .5rem}
+.hh-free{display:block;font-weight:590;font-size:.944rem;margin-top:.84rem}
+.hh-free textarea{display:block;font:400 1rem/1.42 "Segoe UI",system-ui,sans-serif}
+.hh-sketch .tools{justify-content:center}
+.hh-sketch .tiny{margin-top:.5rem}
+.hh-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.68rem .88rem;margin:.8rem 0}
+.hh-meta,.hh-mat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hh-full{grid-column:1/-1}
+.hh-cell{display:flex;flex-direction:column;justify-content:flex-end;min-width:0;gap:.38rem;overflow-wrap:anywhere}
+.hh-cell b{color:var(--muted);font-size:.925rem;line-height:1.42;font-weight:620}
+.hh-cell span{white-space:pre-wrap;font-variant-numeric:tabular-nums}
+.hh-cell input[type=text],.hh-cell textarea{font-size:1rem;padding:.51rem .58rem;background:var(--paper);margin:0}
+#hh-list{margin:1rem 0 .65rem}
+#hh-list .hh-material{border-top:1px solid var(--line);padding:.48rem .15rem;margin:0}
+.hh-material:last-child{border-bottom:1px solid var(--line)}
+.hh-material summary{padding:.27rem .12rem;overflow-wrap:anywhere}
+.hh-marker{display:inline-grid;place-content:center;background:var(--tint);color:var(--accent);border-radius:100%;margin-right:.56rem;width:1.62rem;height:1.62rem;font-size:.9rem;font-weight:690}
+.hh-data{overflow:visible;border-radius:0}
+.hh-data table{table-layout:fixed}
+.hh-data caption{caption-side:top;text-align:left;color:var(--muted);font-weight:610;padding:.53rem}
+.hh-data tr:first-child th{background:var(--moss);color:var(--sage);font-size:1rem}
+.hh-data tr+tr th{background:var(--leaf);font-weight:500}
+.hh-data :is(td,th){overflow-wrap:anywhere}
+.hh-data tr+tr td:last-child{width:6.25rem}
+.hh-data button{padding:.27rem .16rem}
+.hh-back{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline}
+#tr-main .hh-back button{padding-inline:.14rem}
+#hh-pulses{margin-top:.55rem}
+#tr-dose-note{margin-bottom:.55rem}
+@media(max-width:765px){
+ .hh-choose{display:flex;gap:.44rem;align-items:center;padding:.38rem .55rem}
+ .hh-choose label{font-size:.88rem;font-weight:630;color:var(--muted)}
+ #hh-lesson{flex:1;min-width:0;width:5rem;padding:.35rem .33rem;font-size:.92rem}
+ .hh-choose button{font-size:.875rem}
+ .course-nav,#chapter .goals,#chapter .phases{display:none}
+ #chapter{padding:.44rem .55rem}
+ #chapter .steps{display:grid;grid-template-columns:minmax(0,1fr) 2.4rem 2.4rem;gap:.29rem .38rem}
+ #chapter .steps label{grid-column:1;width:auto}
+ #chapter #hh-phase{display:block;grid-column:1/-1;grid-row:1;justify-self:end;margin:0;font-size:.88rem;max-width:62%;width:auto;padding:.22rem .42rem;min-height:2rem;color:var(--sage);border-color:transparent;background:transparent;text-align:right}
+ #chapter .steps label{grid-row:1;max-width:51%;pointer-events:none}
+ #chapter #seek{grid-column:1;grid-row:2;max-width:100%;min-width:0;width:100%;padding:.33rem .38rem}
+ #chapter .steps .arr{grid-row:2}
+ .opener{padding:.55rem .67rem}
+ .opener .eyebrow{display:none}
+ .cases{margin-top:.4rem}
+ .task{display:flex;flex-direction:column}
+ .task>.board{display:contents}
+ .task>.board>header{order:0;margin:.74rem .63rem 0}
+ .task>.board>figure{order:1;margin:.58rem .6rem 0}
+ .task>.board>.figline{margin-top:.33rem}
+ .task #local-dial{order:2;margin:.65rem .6rem 0}
+ .task #bodydata{order:3;margin:0 .6rem}
+ .task #accessible{order:4;margin:.36rem .6rem .45rem}
+ .task>.guide{order:5;width:100%;padding:.62rem}
+ .task #narrow{order:6;padding:0 .6rem .65rem}
+ .task .instruments{margin-top:.45rem}
+ .task .figline{display:flex;gap:.3rem;align-items:flex-start}
+ .task .figline .zoom{margin:0;padding-top:0}
+ .task .figline figcaption{font-size:.84rem}
+ .task:has(#local-dial:not(:empty)) #response :is(h3,.kicker){display:none}
+ .hh-teach{font-size:.95rem}
+ .hh-meta,.hh-mat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hh-fields{gap:.58rem}
+ .hh-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hh-data tr+tr td:last-child{width:4.5rem}
+ .hh-data tr+tr td button{font-size:.84rem}
+ #hh-menu{font-size:.9rem;padding:.32rem .28rem}
+ #hh-list .hh-material summary{min-height:2.48rem}
+}
+@media(max-width:505px){
+ #popup[data-modal=notes] header{gap:.43rem}
+ #popup[data-modal=notes] #pop-title{font-size:1.14rem;white-space:nowrap}
+ #popup[data-modal=notes] #close{padding:.29rem .41rem}
+ #popup[data-modal=notes] #hh-menu{width:6.6rem;max-width:35%;font-size:.847rem}
+ .hh-actions button{padding-inline:.2rem}
+ .hh-mat-grid .hh-cell:nth-child(7),.hh-mat-grid .hh-cell:nth-child(8){grid-column:1/-1}
+ .hh-cell b{font-size:.875rem}
+ .hh-cell input[type=text],.hh-cell textarea{padding:.52rem .39rem}
+ #pop-body .hh-teach{padding:.59rem .66rem}
+ .hh-fields:not(.hh-meta,.hh-mat-grid){grid-template-columns:1fr}
+ #pop-body .hh-probe button{flex:1 1 100%}
+}
+@media(max-width:359px){
+ .hh-choose label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .hh-meta,.hh-mat-grid{grid-template-columns:1fr}
+ #popup[data-modal=notes] #pop-title{font-size:1rem}
+ #popup[data-modal=notes] #close span{display:none}
+ #popup[data-modal=notes] #hh-menu{width:5.77rem}
+ .hh-actions{display:flex}
+}
+@media print{
+ #printable :is(.hh-cell b,.hh-cell span,.hh-data tr+tr th,.hh-data tr+tr td,.hh-data tr:first-child th){color:#251e18;background:white}
+ #printable :is(.notefield,.log-entry){break-inside:auto}
+ #printable :is(h3,h4,.hh-table-title,.notefield h3+p,.notefield h3+p+p){break-after:avoid}
+ #printable :is(.hh-sketch,.hh-material,.hh-cell,.hh-data tr),#printable .notefield:has(.hh-sketch){break-inside:avoid}
+ #printable .hh-cell{border-bottom:1px solid #b79e8c;justify-content:flex-start}
+ #printable .hh-sketch{max-width:12cm}
+ #printable .hh-data tr+tr td:last-child{width:auto}
+ #printable .hh-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #printable .hh-material{margin-top:.84rem}
+}
+
+/* Mẫu luyện tập trống có lề để in A4. */
+#popup[data-modal=blank]{width:min(54rem,100%)}
+.hh-print-review{margin:.85rem 0 0;overflow:auto;border:1px solid var(--line);background:#ece2d7;max-width:100%;max-height:67vh}
+.hh-print-pages{width:100%;max-width:none;margin:0;font-size:10.5pt;line-height:1.32;color:#21343b;box-sizing:border-box}
+.hh-paper{width:176mm;height:257mm;margin:8mm auto;padding:6mm;background:#fff;box-sizing:border-box;display:flex;flex-direction:column;gap:2.4mm;color:#263338;font-family:"Segoe UI",sans-serif;font-weight:400;border:1px solid #dbd4ca}
+.hh-band,.hh-paper footer{font:600 9pt/1.33 "Segoe UI",sans-serif;color:#245758;letter-spacing:.03em}
+.hh-band{display:flex;justify-content:space-between;border-bottom:1.3pt solid #245758;padding-bottom:2mm}
+.hh-paper footer{border-top:1px solid #9caeb2;padding-top:1.8mm;font-size:8.5pt;letter-spacing:0}
+#pop-body .hh-paper :is(p,h2,h3),#printable .hh-paper :is(p,h2,h3){margin:0;color:#23393e}
+#pop-body .hh-paper h3,#printable .hh-paper h3{font:630 11.5pt/1.3 "Segoe UI",sans-serif;color:#155557;margin-top:2.7mm}
+#pop-body .hh-paper h2,#printable .hh-paper h2{font:650 18pt/1.28 Cambria,serif}
+#pop-body .hh-paper p,#printable .hh-paper p{font-size:9.7pt;line-height:1.38}
+.hh-ident{display:grid;grid-template-columns:1fr 1fr;gap:2mm 5mm}
+.hh-ident span{height:7mm;border-bottom:1px dotted #93a3a5;font-size:9.5pt}
+.hh-paper table{border-collapse:collapse;width:100%;table-layout:fixed}
+.hh-paper :is(th,td){border:1px solid #85999b;background:#fff;padding:1.4mm;font-size:9pt;text-align:left;line-height:1.25}
+.hh-paper th{color:#1b4449;font-weight:650;overflow-wrap:anywhere}
+.hh-paper td{height:8.9mm}
+.hh-paper:first-child th:last-child{width:19%}
+.hh-paper:first-child th:nth-child(7){width:8%}
+.hh-rulelines i{display:block;height:7.75mm;border-bottom:1px dotted #abb7b9}
+.hh-space{min-height:24mm;flex:1;border:1px solid #c6d0d0;border-radius:1mm;background-image:radial-gradient(#c7d3d3 .4pt,transparent .4pt);background-size:5mm 5mm}
+@media print{
+ #printable .hh-print-pages{padding:0;overflow:visible}
+ #printable .hh-paper{margin:0;padding:0;width:100%;border:0;break-after:page;break-inside:avoid}
+ #printable .hh-paper:last-child{break-after:auto}
+ #printable .hh-paper *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

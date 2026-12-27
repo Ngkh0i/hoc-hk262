@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Theo từng cột để tìm lệnh cần phát hôm nay</title>
+<desc id="desc">Tuần hai nhận 18 chiếc từ đơn cũ và 12 chiếc từ nguồn nhanh. Tuần ba nhận 12 chiếc còn lại và 8 chiếc mới. Cuối hai tuần đều còn 5.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Dời đúng đơn cũ trước khi tính lại phần thiếu</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Đơn cũ 30 chiếc bị dời sang tuần 3. Nhà cung cấp đồng ý cho 18 chiếc về sớm ở tuần 2.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="315" y="128" font-size="21" fill="#252e39" font-weight="650" text-anchor="middle">Tuần 1</text>
+<text x="535" y="128" font-size="21" fill="#252e39" font-weight="650" text-anchor="middle">Tuần 2</text>
+<text x="755" y="128" font-size="21" fill="#252e39" font-weight="650" text-anchor="middle">Tuần 3</text>
+<rect x="26" y="145" width="845" height="41" rx="4" fill="#f6f8f9" stroke="none"/>
+<text x="42" y="173" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Đầu tuần</text>
+<text x="315" y="174" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">25</text>
+<text x="535" y="174" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">15</text>
+<text x="755" y="174" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">5</text>
+<rect x="26" y="189" width="845" height="41" rx="4" fill="#f1edff" stroke="none"/>
+<text x="42" y="217" font-size="19" fill="#5e458a" font-weight="650" text-anchor="start">Nhận đơn cũ</text>
+<text x="315" y="218" font-size="21" fill="#556574" font-weight="650" text-anchor="middle">—</text>
+<text x="535" y="218" font-size="21" fill="#5e458a" font-weight="700" text-anchor="middle">+18</text>
+<text x="755" y="218" font-size="21" fill="#5e458a" font-weight="700" text-anchor="middle">+12</text>
+<rect x="26" y="233" width="845" height="41" rx="4" fill="#ffead5" stroke="none"/>
+<text x="42" y="261" font-size="19" fill="#a63c1b" font-weight="650" text-anchor="start">Nhận nhanh</text>
+<text x="315" y="262" font-size="21" fill="#556574" font-weight="650" text-anchor="middle">—</text>
+<text x="535" y="262" font-size="21" fill="#a63c1b" font-weight="700" text-anchor="middle">+12</text>
+<text x="755" y="262" font-size="21" fill="#556574" font-weight="650" text-anchor="middle">—</text>
+<rect x="26" y="277" width="845" height="41" rx="4" fill="#dff2ed" stroke="none"/>
+<text x="42" y="305" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Nhận đơn mới</text>
+<text x="315" y="306" font-size="21" fill="#556574" font-weight="650" text-anchor="middle">—</text>
+<text x="535" y="306" font-size="21" fill="#556574" font-weight="650" text-anchor="middle">—</text>
+<text x="755" y="306" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">+8</text>
+<rect x="26" y="321" width="845" height="41" rx="4" fill="#f6f8f9" stroke="none"/>
+<text x="42" y="349" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Giao khách</text>
+<text x="315" y="350" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">−10</text>
+<text x="535" y="350" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">−40</text>
+<text x="755" y="350" font-size="21" fill="#252e39" font-weight="700" text-anchor="middle">−20</text>
+<rect x="26" y="365" width="845" height="41" rx="4" fill="#dff2ed" stroke="none"/>
+<text x="42" y="393" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Cuối tuần</text>
+<text x="315" y="394" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">15</text>
+<text x="535" y="394" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">5</text>
+<text x="755" y="394" font-size="21" fill="#006962" font-weight="700" text-anchor="middle">5</text>
+<line x1="205" y1="147" x2="205" y2="405" stroke="#c9d6da" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="425" y1="147" x2="425" y2="405" stroke="#c9d6da" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="645" y1="147" x2="645" y2="405" stroke="#c9d6da" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="488" y="191" width="94" height="36" rx="6" fill="none" stroke="#5e458a" stroke-width="2"/>
+<rect x="708" y="191" width="94" height="36" rx="6" fill="none" stroke="#5e458a" stroke-width="2"/>
+<line x1="585" y1="209" x2="705" y2="209" stroke="#5e458a" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+<line x1="315" y1="449" x2="748" y2="449" stroke="#006962" stroke-width="3" stroke-linecap="round"/>
+<polygon points="755,449 741,456.7 741,441.3" fill="#006962" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="315" cy="449" r="6" fill="#006962" stroke="none"/>
+<rect x="413" y="427" width="244" height="41" fill="#ffffff" stroke="none"/>
+<text x="535" y="455" font-size="19" fill="#006962" font-weight="650" text-anchor="middle">2 tuần chờ đơn mới</text>
+<text x="315" y="492" font-size="20" fill="#006962" font-weight="700" text-anchor="middle">Phát lệnh 8</text>
+<text x="755" y="492" font-size="20" fill="#006962" font-weight="700" text-anchor="middle">Nhận 8</text></svg>

@@ -1,0 +1,29 @@
+/* Bảng ngắn trong ví dụ IM1023, giữ nhãn hàng và cột ở khung hẹp. */
+#read-layout .noi-bai table.im1023-bang{display:table;width:100%;max-width:34rem;margin:1em auto;border-collapse:collapse;line-height:1.45;font-size:.95em;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--leaf)}
+#read-layout .im1023-bang caption{text-align:left;color:var(--ink);margin:.25em 0 .48em;font-weight:610;line-height:1.45}
+#read-layout .im1023-bang :is(td,th){white-space:normal;vertical-align:middle;text-align:right;padding:.4em .55em;border:0;border-bottom:1px solid var(--edge);line-height:inherit}
+#read-layout .im1023-bang th:first-child{text-align:left}
+#read-layout .im1023-bang th{font-weight:600;background:transparent}
+#read-layout .im1023-bang thead th{background:var(--mechanism-wash);color:var(--mechanism)}
+#read-layout .im1023-bang td{font-weight:440}
+@media(max-width:30rem){#read-layout .im1023-bang :is(th,td){padding:.4em .25em}}
+@media print{#read-layout .im1023-bang{break-inside:avoid}}
+
+/* Bài vận dụng nằm cùng cột với bài học. Không thêm thanh công cụ. */
+#read-layout .noi-bai .im-lien{margin:1.12em 0 0;padding:1em 0 .36em;border-top:1px dashed var(--edge);font:inherit;line-height:1.7}
+#read-layout .noi-bai .im-lien h5{margin:0 0 .48em;color:var(--ink);font:inherit;font-weight:680;font-size:1.07em;line-height:1.48;letter-spacing:normal}
+#read-layout .im-lien h5 span{display:block;font-size:.76em;font-weight:670;letter-spacing:.065em;text-transform:uppercase;color:var(--mechanism);margin-bottom:.22em}
+#read-layout .noi-bai .im-lien ol{padding-inline-start:1.45em;margin:.75em 0 1em}
+#read-layout .noi-bai .im-lien ol>li{padding-left:.24em;margin:.46em 0;line-height:inherit}
+#read-layout .noi-bai .im-lien ol>li::marker{color:var(--mechanism);font-weight:680;font-variant-numeric:tabular-nums}
+#read-layout .noi-bai .im-lien table.im1023-bang{max-width:100%;font-size:.93em;line-height:1.46;overflow-wrap:normal}
+#read-layout .noi-bai .im-lien .im1023-bang :is(td,th){padding:.45em .44em;overflow-wrap:anywhere}
+#read-layout .im-lien .nb-check{margin-bottom:.2em}
+#read-layout .noi-bai .im-pages{margin-top:.84em;line-height:1.7}
+.im-ref-unit{border-top:1px solid var(--edge);margin-top:1em;padding-top:.25em}
+.im-ref-unit h4{margin:.9em 0 .42em}
+.im-ref-unit ul{padding-left:1.25em}
+.im-ref-unit li{margin:.38em 0;line-height:1.56}
+.im-ref-unit a,#read-layout .noi-bai .im-pages a{text-underline-offset:.18em}
+@media print{.im-lien h5,.im-lien p,.im-ref-unit h4{break-after:avoid}.im-lien figure{break-inside:avoid}}
+

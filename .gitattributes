@@ -1,0 +1,6 @@
+* -text
+*.js diff
+*.css diff
+*.html diff
+*.svg diff
+*.md diff

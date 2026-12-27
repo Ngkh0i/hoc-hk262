@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 514" width="960" height="514" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Bề rộng khe b và chu kỳ d của cách tử</title><desc id="d">Bốn khe rộng b có chu kỳ d. Các tia ban đầu song song theo cùng góc φ, qua thấu kính L đến điểm M trên tiêu diện E. Tia qua tâm O đi thẳng.</desc>
+<rect x="0" y="0" width="960" height="514" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<path d="M204,248L872,248" fill="none" stroke="#415769" stroke-width="2" stroke-dasharray="7 6"/>
+<g transform="translate(535 248) rotate(0) scale(1)" >
+<path d="M0 -189Q33 0 0 189Q-33 0 0 -189Z" fill="url(#glass)" stroke="#164f83" stroke-width="2.7" />
+</g>
+<text x="535" y="41" font-size="24" font-weight="700" fill="#164f83" text-anchor="middle" >L</text>
+<rect x="860" y="67" width="10" height="364" rx="2" fill="url(#steel)" stroke="#415769" stroke-width="2.5" />
+<text x="866" y="43" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >E</text>
+<rect x="201" y="85" width="18" height="70" rx="1" fill="#183247" stroke="#183247" stroke-width="1.5" />
+<rect x="201" y="185" width="18" height="48" rx="1" fill="#183247" stroke="#183247" stroke-width="1.5" />
+<rect x="201" y="263" width="18" height="48" rx="1" fill="#183247" stroke="#183247" stroke-width="1.5" />
+<rect x="201" y="341" width="18" height="48" rx="1" fill="#183247" stroke="#183247" stroke-width="1.5" />
+<rect x="201" y="419" width="18" height="28" rx="1" fill="#183247" stroke="#183247" stroke-width="1.5" />
+<path d="M210 170L535 92L860 170" fill="none" stroke="#006b66" stroke-width="3.1" />
+<g transform="translate(420 119.6) rotate(-13.4957) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<g transform="translate(698 131.12) rotate(13.495733280795813) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<path d="M210 248L535 170L860 170" fill="none" stroke="#006b66" stroke-width="3.1" />
+<g transform="translate(420 197.6) rotate(-13.4957) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<g transform="translate(698 170) rotate(0) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<path d="M210 326L535 248L860 170" fill="none" stroke="#963b20" stroke-width="3.1" />
+<g transform="translate(420 275.6) rotate(-13.4957) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<g transform="translate(698 208.88) rotate(-13.495733280795813) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<path d="M210 404L535 326L860 170" fill="none" stroke="#006b66" stroke-width="3.1" />
+<g transform="translate(420 353.6) rotate(-13.4957) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<g transform="translate(698 247.76) rotate(-25.64100582430528) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#006b66" stroke="#006b66" stroke-width="1.1" />
+</g>
+<path d="M88,155L199,155" fill="none" stroke="#164f83" stroke-width="1.8" stroke-dasharray="4 4"/>
+<path d="M88,185L199,185" fill="none" stroke="#164f83" stroke-width="1.8" stroke-dasharray="4 4"/>
+<path d="M98,161.48L98,178.52" fill="none" stroke="#164f83" stroke-width="2.7" />
+<g transform="translate(98 185) rotate(90) scale(1)" >
+<path d="M0 0L-9 -3.78L-9 3.78Z" fill="#164f83" stroke="#164f83" stroke-width="1.1" />
+</g>
+<g transform="translate(98 155) rotate(270) scale(1)" >
+<path d="M0 0L-9 -3.78L-9 3.78Z" fill="#164f83" stroke="#164f83" stroke-width="1.1" />
+</g>
+<text x="69" y="179" font-size="25" font-weight="700" fill="#164f83" text-anchor="middle" >b</text>
+<path d="M121,233L199,233" fill="none" stroke="#963b20" stroke-width="1.8" stroke-dasharray="4 4"/>
+<path d="M121,311L199,311" fill="none" stroke="#963b20" stroke-width="1.8" stroke-dasharray="4 4"/>
+<path d="M133,241.64L133,302.36" fill="none" stroke="#963b20" stroke-width="2.6" />
+<g transform="translate(133 311) rotate(90) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<g transform="translate(133 233) rotate(270) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="104" y="281" font-size="25" font-weight="700" fill="#963b20" text-anchor="middle" >d</text>
+<ellipse cx="860" cy="170" rx="7" ry="7" fill="#963b20" stroke="#fff" stroke-width="2" />
+<text x="891" y="178" font-size="24" font-weight="700" fill="#963b20" text-anchor="middle" >M</text>
+<ellipse cx="860" cy="248" rx="5" ry="5" fill="#183247" stroke="none" stroke-width="2" />
+<text x="889" y="258" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >F</text>
+<ellipse cx="535" cy="248" rx="6" ry="6" fill="#963b20" stroke="#fff" stroke-width="1.4" />
+<text x="568" y="288" font-size="23" font-weight="700" fill="#183247" text-anchor="middle" >O</text>
+<path d="M655 248 A120 120 0 0 0 651.69 220" fill="none" stroke="#963b20" stroke-width="3.1" />
+<text x="670" y="239" font-size="22" font-weight="700" fill="#963b20" text-anchor="middle" >φ</text>
+<path d="M915,177.2L915,240.8" fill="none" stroke="#963b20" stroke-width="2.5" />
+<g transform="translate(915 248) rotate(90) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<g transform="translate(915 170) rotate(270) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="311" y="70" font-size="22" font-weight="700" fill="#183247" text-anchor="middle" >Cách tử</text>
+<path d="M255 65L229 65L211 98" fill="none" stroke="#183247" stroke-width="2.4" />
+<ellipse cx="211" cy="98" rx="4.2" ry="4.2" fill="#183247" stroke="#fff" stroke-width="1.25" />
+<text x="730" y="412" font-size="23" font-weight="650" fill="#963b20" text-anchor="middle" >FM = OF × tan φ</text>
+<text x="489" y="488" font-size="22" font-weight="600" fill="#415769" text-anchor="middle" >Các tia song song trước kính gặp nhau tại cùng một điểm trên tiêu diện.</text>
+</svg>

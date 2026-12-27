@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 523" width="960" height="523" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Một vạch ghi thể tích có nói lên độ chính xác?</title><desc id="d">Ba dụng cụ a, b, c và hai hình cắt ngang so sánh chênh lệch mức chất lỏng khi thay đổi cùng một thể tích ở hai ống trụ.</desc>
+<rect x="0" y="0" width="960" height="523" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(103 364) rotate(0) scale(0.84)" >
+<path d="M-103 -192 Q-81 -177 -81 -160L-81 -14Q-81 0 -66 1H69Q82 1 82 -14V-192Q9 -185 -103 -192Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-74 -89Q0 -80 75 -89V-16 Q75 -6 64 -6H-64Q-74 -6 -74 -17Z" fill="url(#aqua)" stroke="#006b66" stroke-width="1.8" />
+<ellipse cx="0" cy="-89" rx="74" ry="5" fill="#b1e4ee" stroke="#006b66" stroke-width="2" />
+<path d="M-103 -192Q-2 -202 82 -192M-63 -161V-41" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M65,-38L21,-38" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-57L43,-57" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-76L21,-76" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-95L43,-95" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-114L21,-114" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-133L43,-133" fill="none" stroke="#415769" stroke-width="2.7" />
+<path d="M65,-152L21,-152" fill="none" stroke="#415769" stroke-width="2.7" />
+</g>
+<g transform="translate(302 365) rotate(0) scale(0.98)" >
+<path d="M-25 -227V-151L-93 -21Q-101 0 -79 0H80Q101 0 93 -21L25 -151V-227Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<ellipse cx="0" cy="-227" rx="31" ry="6" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M-57 -74Q0 -66 57 -74L86 -19Q90 -7 75 -7H-75Q-90 -7 -86 -19Z" fill="url(#aqua)" stroke="#006b66" stroke-width="2" />
+<path d="M74,-29L44,-29" fill="none" stroke="#415769" stroke-width="2.6" />
+<path d="M63,-49L47,-49" fill="none" stroke="#415769" stroke-width="2.6" />
+<path d="M51,-71L21,-71" fill="none" stroke="#415769" stroke-width="2.6" />
+<path d="M37,-97L21,-97" fill="none" stroke="#415769" stroke-width="2.6" />
+<path d="M21,-126L-9,-126" fill="none" stroke="#415769" stroke-width="2.6" />
+<path d="M-17,-205L-17,-156" fill="none" stroke="#fff" stroke-width="5" />
+</g>
+<g transform="translate(495 366) rotate(0) scale(1.1)" >
+<rect x="-28" y="-272" width="56" height="262" rx="5" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M-22 -165Q0 -157 22 -165V-18H-22Z" fill="url(#aqua)" stroke="#006b66" stroke-width="1.8" />
+<path d="M-28 -273L-37 -285L36 -285L28 -273" fill="url(#glass)" stroke="#183247" stroke-width="3.3" />
+<rect x="-57" y="-15" width="114" height="17" rx="7" fill="url(#steel)" stroke="#183247" stroke-width="3" />
+<path d="M24,-36L-5,-36" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-44.4L10,-44.4" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-52.8L10,-52.8" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-61.2L10,-61.2" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-69.6L10,-69.6" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-78L-5,-78" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-86.4L10,-86.4" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-94.80000000000001L10,-94.80000000000001" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-103.2L10,-103.2" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-111.60000000000001L10,-111.60000000000001" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-120L-5,-120" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-128.4L10,-128.4" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-136.8L10,-136.8" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-145.2L10,-145.2" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-153.60000000000002L10,-153.60000000000002" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-162L-5,-162" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-170.4L10,-170.4" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-178.8L10,-178.8" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-187.20000000000002L10,-187.20000000000002" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-195.6L10,-195.6" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-204L-5,-204" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-212.4L10,-212.4" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-220.8L10,-220.8" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-229.20000000000002L10,-229.20000000000002" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-237.60000000000002L10,-237.60000000000002" fill="none" stroke="#415769" stroke-width="2" />
+<path d="M24,-246L-5,-246" fill="none" stroke="#415769" stroke-width="2" />
+</g>
+<text x="103" y="415" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Cốc có mỏ</text>
+<text x="302" y="415" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Bình tam giác</text>
+<text x="495" y="415" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Ống đong</text>
+<ellipse cx="103" cy="465" rx="18" ry="18" fill="#006b66" stroke="none" stroke-width="2" />
+<text x="103" y="472" font-size="22" font-weight="700" fill="#fff" text-anchor="middle" >a</text>
+<ellipse cx="302" cy="465" rx="18" ry="18" fill="#006b66" stroke="none" stroke-width="2" />
+<text x="302" y="472" font-size="22" font-weight="700" fill="#fff" text-anchor="middle" >b</text>
+<ellipse cx="495" cy="465" rx="18" ry="18" fill="#006b66" stroke="none" stroke-width="2" />
+<text x="495" y="472" font-size="22" font-weight="700" fill="#fff" text-anchor="middle" >c</text>
+<path d="M599,32L599,484" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<text x="773" y="55" font-size="26" font-weight="700" fill="#164f83" text-anchor="middle" >Cùng một ΔV</text>
+<rect x="644" y="109" width="124" height="258" rx="4" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<rect x="647" y="332" width="118" height="32" rx="1" fill="url(#amber)" stroke="#963b20" stroke-width="2" />
+<path d="M651.2,94L760.8,94" fill="none" stroke="#415769" stroke-width="2" />
+<g transform="translate(768 94) rotate(0) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<g transform="translate(644 94) rotate(180) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<text x="706" y="86" font-size="20" font-weight="600" fill="#415769" text-anchor="middle" >2d</text>
+<path d="M782,339.2L782,356.8" fill="none" stroke="#963b20" stroke-width="2.5" />
+<g transform="translate(782 364) rotate(90) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<g transform="translate(782 332) rotate(270) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="792" y="357" font-size="21" font-weight="700" fill="#963b20" text-anchor="start" >h</text>
+<rect x="824" y="109" width="62" height="258" rx="4" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<rect x="827" y="236" width="56" height="128" rx="1" fill="url(#amber)" stroke="#963b20" stroke-width="2" />
+<path d="M831.2,94L878.8,94" fill="none" stroke="#415769" stroke-width="2" />
+<g transform="translate(886 94) rotate(0) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<g transform="translate(824 94) rotate(180) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#415769" stroke="#415769" stroke-width="1.1" />
+</g>
+<text x="855" y="86" font-size="20" font-weight="600" fill="#415769" text-anchor="middle" >d</text>
+<path d="M900,243.2L900,356.8" fill="none" stroke="#963b20" stroke-width="2.5" />
+<g transform="translate(900 364) rotate(90) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<g transform="translate(900 236) rotate(270) scale(1)" >
+<path d="M0 0L-10 -4.2L-10 4.2Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="910" y="309" font-size="21" font-weight="700" fill="#963b20" text-anchor="start" >4h</text>
+<text x="773" y="420" font-size="27" font-weight="700" fill="#006b66" text-anchor="middle" >Δh = ΔV / A</text>
+<text x="773" y="462" font-size="22" font-weight="500" fill="#415769" text-anchor="middle" >A là diện tích tiết diện</text>
+</svg>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PH1007 · Phòng thí nghiệm Vật lý</title>
+<script src="../../web-assets/giao-dien.js?v=f5cbb5e57523"></script>
+<link rel="stylesheet" href="../../web-assets/study.css?v=54bebf52f361">
+<link rel="stylesheet" href="../../web-assets/ban-doc.css?v=f06c9e01de95">
+<link rel="stylesheet" href="ban-do.css?v=d5507931f4e2">
+<script defer src="nen.js?v=9ebf083c5cc0"></script>
+<script defer src="dung-hinh.js?v=a7773693e681"></script>
+<script defer src="doc-bien.js?v=f780d4c0d267"></script>
+<script defer src="dung-tia.js?v=20bb94ac5ee9"></script>
+<script defer src="bai-1.js?v=478c5d58ecb4"></script>
+<script defer src="bai-2.js?v=c09f0ba925bf"></script>
+<script defer src="bai-3.js?v=f02a3613daee"></script>
+<script defer src="bai-4.js?v=2cb3bd90006f"></script>
+<script defer src="bai-5.js?v=26c81a29a5f8"></script>
+<script defer src="bai-6.js?v=3570b160e3b3"></script>
+<script defer src="bai-7.js?v=966ee3370035"></script>
+<script defer src="bai-8.js?v=61db7c4126ef"></script>
+<script defer src="bai-9.js?v=893f6dd76008"></script>
+<script defer src="bai-10.js?v=99c6c616433c"></script>
+<script defer src="bai-11.js?v=c46c4b3677b1"></script>
+<script defer src="bai-12.js?v=609cdb37153b"></script>
+<script defer src="bai-13.js?v=ac7a568f4119"></script>
+<script defer src="bai-14.js?v=357bfc4a4d2d"></script>
+<script defer src="tuong-tac.js?v=5c30ebf840a0"></script>
+<script defer src="huong-do.js?v=33f60868b459"></script>
+<script defer src="doc-so.js?v=a5a73df5fb83"></script>
+<script defer src="cham.js?v=54079332e21c"></script>
+<script defer src="van-dung.js?v=f56c0d7e86df"></script>
+<script defer src="phong.js?v=817293d3a493"></script>
+<link rel="icon" type="image/svg+xml" href="../../web-assets/so-but.svg"></head>
+<body>
+<a class="skip" id="skip" href="#1">Tới bàn đo</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" id="courseLink" href="../../index.html#PH1007">← PH1007</a>
+    <span class="brandLine">Thí nghiệm Vật lý</span>
+    <nav aria-label="Trong phòng thí nghiệm">
+      <button data-jump="bench">Bàn đo</button>
+      <button data-jump="log">Sổ đo</button>
+      <button data-jump="sketch">Dựng hình</button>
+      <button data-jump="analysis">Tính toán</button>
+      <button data-jump="end">Báo cáo</button>
+    </nav>
+  </div>
+</header>
+<main id="site" class="wrap" tabindex="-1">
+  <noscript>Hãy bật JavaScript để điều khiển dụng cụ trên trang này.</noscript>
+  <div class="narrowMenu">
+    <label for="selector">Chọn bài</label>
+    <select id="selector"></select>
+  </div>
+  <div class="workspace">
+    <aside id="menu" class="side" aria-label="Các bài thí nghiệm">
+      <h2>Danh mục</h2>
+      <div id="progress"></div>
+      <nav id="lessons"></nav>
+      <p class="minor">Bài 13 và 14 là hai phương án A và B của buổi 14. Chọn theo phân công của lớp.</p>
+      <a href="../../index.html#PH1007/1">Ôn xử lý sai số</a>
+      <a href="../../index.html#nguon/PH1007">Nguồn của môn học</a>
+    </aside>
+    <article id="bench" tabindex="-1">
+      <header id="title"></header>
+      <section id="apparatus" aria-label="Mô phỏng">
+        <div id="narrowStep"></div>
+        <div id="flowNotice" class="notice problem" role="status" hidden></div>
+        <div class="toolbar">
+          <span class="eyebrow" id="phase">Sẵn sàng</span>
+          <span class="switches">
+            <label><input id="guides" type="checkbox" checked> Chú dẫn</label>
+            <button type="button" class="half" id="leftHalf" aria-label="Xem nửa trái của hình">Trái</button>
+            <button type="button" class="half" id="rightHalf" aria-label="Xem nửa phải của hình">Phải</button>
+            <button type="button" id="enlarge" aria-pressed="false">Phóng to</button>
+          </span>
+        </div>
+        <div class="figureScroll" id="figureScroll" tabindex="0" aria-label="Hình động, có thể cuộn khi phóng to">
+          <div id="figure"></div>
+        </div>
+        <div class="transport">
+          <button type="button" id="play" class="primary">Chạy</button>
+          <button type="button" id="back" aria-label="Lùi 5% diễn tiến">−5%</button>
+          <input type="range" id="film" aria-label="Diễn tiến mô phỏng" min="0" max="1000" step="1" value="0">
+          <button type="button" id="next" aria-label="Tiến 5% diễn tiến">+5%</button>
+          <button type="button" id="finish">Đến cuối</button>
+          <label class="speed"><span class="sr">Tốc độ phát</span>
+            <select id="speed" aria-label="Tốc độ phát"><option value="0.3">0,3×</option><option value="0.6">0,6×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+          </label>
+        </div>
+        <div id="breakpoints" aria-label="Các mốc chuyển động"></div>
+        <div id="caption"></div>
+        <section id="closeup" class="closeup" aria-label="Đọc trên dụng cụ ảo" tabindex="-1" hidden>
+          <h3 id="scopeTitle"></h3>
+          <p id="scopeNote"></p>
+          <div id="probeView" tabindex="0" role="group" aria-describedby="scopeNote" aria-label="Vùng đọc. Dùng phím mũi tên chọn vạch, Enter để chuyển số."></div>
+          <p class="probeSwipe minor">Vuốt ngang nếu chưa thấy hết thang đo. Chạm một vị trí để chọn.</p>
+          <div class="probeActions">
+            <span id="probeText" class="minor"></span>
+            <div id="probeButton"></div>
+          </div>
+          <div id="probePick"></div>
+        </section>
+        <p class="minor" id="pointerHint"></p>
+        <div class="controls-head">
+          <h2>Điều khiển</h2>
+          <button id="zero" type="button" class="quiet">Đặt lại nút chỉnh</button>
+        </div>
+        <div id="controls"></div>
+        <div id="tip" class="callout"></div>
+        <button id="mobileRun" class="primary" type="button">Chạy phép đo</button>
+      </section>
+      <details class="help">
+        <summary>Điều khiển bằng bàn phím và xem chậm</summary>
+        <p>Nhấn Tab để chọn nút hoặc thước. Dùng phím mũi tên để thay một nấc, Home và End để tới hai đầu. Có thể nhập số rồi nhấn Enter. Dùng dấu phẩy hoặc dấu chấm cho phần thập phân.</p>
+        <p>Chọn tên chặng ngay dưới thanh tua để dừng tại một sự kiện. Khi có hình đọc gần, chạm vào vạch hoặc ô đo. Dùng phím mũi tên, Home và End để di chuyển trong hình, Enter để chọn. Cũng có thể nhập từng số ở mục Số đọc trực tiếp. Chỉ khi bấm kiểm tra và số đọc khớp thì sổ mới thay đổi.</p>
+        <p>Kéo thanh diễn tiến để dừng ở một thời điểm. Dùng hai nút ±5% để quan sát từng chặng. Phát lại giữ nguyên phép đo. Khi chế độ giảm chuyển động của thiết bị đang bật, nút chạy chuyển thẳng đến cuối. Vẫn có thể xem từng cảnh bằng thanh diễn tiến.</p>
+        <p>Các nút Trái và Phải trên màn hình nhỏ giúp đọc từng nửa hình. Hình phóng to có thể cuộn ngang. Tốc độ phát phục vụ quan sát. Thời gian vật lý nằm trên đồng hồ mô phỏng.</p>
+      </details>
+    </article>
+    <div class="coachLane">
+    <aside id="coach" class="side" aria-label="Hướng dẫn và số đọc">
+      <div id="cue"></div>
+      <div id="reading"></div>
+      <div id="pre"></div>
+      <details class="plan"><summary id="planLabel">Các lượt đo</summary><ol id="goals"></ol></details>
+      <div id="related"></div>
+    </aside>
+    </div>
+    <div id="lower">
+      <section id="log" tabindex="-1">
+        <div class="heading"><h2>Sổ đo</h2><div id="logActions"></div></div>
+        <p id="storage" class="minor"></p>
+        <div id="table"></div>
+        <div id="toSketch"></div>
+      </section>
+      <section id="sketch" tabindex="-1">
+        <h2>Dựng lại mô hình</h2>
+        <div id="drawing"></div>
+        <div id="toCalc"></div>
+        <div id="rayPractice"></div>
+      </section>
+      <section id="analysis" tabindex="-1">
+        <h2>Từ số đo đến kết quả</h2>
+        <div id="math"></div>
+        <div id="calcs"></div>
+        <div id="toReport"></div>
+        <div id="practice"></div>
+      </section>
+      <section id="end" tabindex="-1">
+        <h2>Kết luận và báo cáo</h2>
+        <div id="post"></div>
+        <h3>Kết luận ngắn của bạn</h3>
+        <p id="journalHow">Viết hai hoặc ba câu. Nêu kết quả có đơn vị, đối chiếu với một dòng khác trong sổ rồi chỉ ra một giới hạn của mô hình.</p>
+        <label id="journalLabel" for="journal"></label>
+        <textarea id="journal" rows="4" maxlength="3500" aria-describedby="journalHow" placeholder="Từ số đo …, tôi tìm được … Khi so với …, tôi thấy … Kết luận này còn phụ thuộc vào …"></textarea>
+        <div id="summary"></div>
+        <div class="actions">
+          <button class="primary" type="button" id="print">In báo cáo / Lưu PDF</button>
+          <button type="button" id="reset">Làm lại bài này</button>
+        </div>
+        <div id="confirm"></div>
+      </section>
+      <section id="limits"></section>
+      <nav id="following" aria-label="Đọc tiếp"></nav>
+    </div>
+  </div>
+</main>
+<div class="sr" id="live" role="status" aria-live="polite"></div>
+<div id="paper"></div>
+</body>
+</html>
+

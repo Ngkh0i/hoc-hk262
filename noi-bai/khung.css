@@ -1,0 +1,26 @@
+#read-layout .noi-bai .nb-tab{max-width:100%;overflow-x:auto;margin:.95em 0;break-inside:avoid}
+#read-layout .noi-bai .nb-tab table{width:100%;border-collapse:collapse;table-layout:fixed;line-height:1.44;text-align:left;font-family:inherit;font-size:.94em;font-variant-numeric:tabular-nums}
+#read-layout .noi-bai .nb-tab caption{padding:.25em 0 .65em;text-align:left;color:var(--muted)}
+#read-layout .noi-bai .nb-tab :is(th,td){padding:.54em .42em;vertical-align:top;border-bottom:1px solid var(--edge);background:none;color:var(--ink);overflow-wrap:break-word}
+#read-layout .noi-bai .nb-tab th{font-weight:610;color:var(--mechanism)}
+#read-layout .noi-bai .nb-tab thead th{color:var(--ink);background:var(--tint)}
+#read-layout .noi-bai :is(sub,sup){line-height:0}
+#read-layout .noi-bai .nb-draw{padding:.24em .7em;margin:.93em 0 .9em;border-left:3px solid var(--observation);font-size:.96em}
+#read-layout .noi-bai .nb-draw b{color:var(--observation)}
+#read-layout .noi-bai .nb-nod{font-weight:640;color:var(--mechanism)}
+#read-layout .noi-bai .nb-view{min-width:0}
+#read-layout .noi-bai .nb-source{overflow-wrap:anywhere}
+@media screen and (max-width:30rem){
+ #read-layout .noi-bai .nb-tab :is(th,td){padding:.56em .31em}
+ #read-layout .noi-bai .nb-tab table{font-size:.92em}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ #read-layout .nb-view .nb-anim{animation:nb-ink .6s ease-out both}
+ @keyframes nb-ink{from{opacity:.32}to{opacity:1}}
+}
+@media print{
+ #read-layout .noi-bai .nb-tab{overflow:visible;break-inside:auto}
+ #read-layout .noi-bai .nb-tab table{font-size:10.5pt}
+ #read-layout .noi-bai .nb-tab tr{break-inside:avoid}
+ #read-layout .noi-bai details{break-inside:avoid}
+}

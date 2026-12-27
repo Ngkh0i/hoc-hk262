@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="518" viewBox="0 0 820 518" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Hai tên có thể cùng trỏ tới một nút</title><desc id="desc">Phiếu 1 tên A và phiếu 2 tên B có hai mũi tên về nút 101. Phiếu 3 tên A chưa có mã. Cột mã lưu giữ còn bỏ trống.</desc>
+<rect x="0" y="0" width="820" height="518" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Hai tên có thể cùng trỏ tới một nút</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Danh mục minh họa. Tên, nút phân loại và mã lưu giữ là ba trường riêng.</text>
+<text x="34" y="159" font-weight="600" font-size="19" fill="#425F71" text-anchor="start">Phiếu 1</text>
+<rect x="116.0" y="126.0" width="122" height="52" fill="#E3EDFF" rx="9" stroke="#245699" stroke-width="1.7" />
+<text x="177" y="159.14" font-weight="600" font-size="21" fill="#245699" text-anchor="middle">Tên A</text>
+<line x1="245" y1="152" x2="356.3" y2="182.61" stroke="#245699" stroke-width="3" stroke-linecap="round" />
+<path d="M365 185 L355.76 183.63 L353.02 187.07 Z" fill="#245699" stroke="#245699" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="34" y="257" font-weight="600" font-size="19" fill="#425F71" text-anchor="start">Phiếu 2</text>
+<rect x="116.0" y="224.0" width="122" height="52" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="1.7" />
+<text x="177" y="257.14" font-weight="600" font-size="21" fill="#006860" text-anchor="middle">Tên B</text>
+<line x1="245" y1="250" x2="356.3" y2="219.39" stroke="#006860" stroke-width="3" stroke-linecap="round" />
+<path d="M365 217 L353.02 218.37 L355.76 224.9 Z" fill="#006860" stroke="#006860" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="34" y="365" font-weight="600" font-size="19" fill="#425F71" text-anchor="start">Phiếu 3</text>
+<rect x="116.0" y="332.0" width="122" height="52" fill="#E3EDFF" rx="9" stroke="#245699" stroke-width="1.7" />
+<text x="177" y="365.14" font-weight="600" font-size="21" fill="#245699" text-anchor="middle">Tên A</text>
+<line x1="245" y1="358" x2="355.98" y2="358.0" stroke="#425F71" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<path d="M365 358 L354.0 358.0 L354.0 363.17 Z" fill="#425F71" stroke="#425F71" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="372.5" y="147.5" width="205" height="107" fill="#D8F1E7" rx="10" stroke="#006860" stroke-width="1.6" />
+<text x="475" y="193.35" font-weight="650" font-size="21" fill="#006860" text-anchor="middle">Nút 101</text>
+<text x="475" y="223.35" font-weight="480" font-size="20" fill="#19374A" text-anchor="middle">Bậc loài</text>
+<rect x="372.5" y="318.5" width="205" height="79" fill="#EFF1F2" rx="10" stroke="#425F71" stroke-width="1.6" />
+<text x="475" y="365.35" font-weight="650" font-size="21" fill="#425F71" text-anchor="middle">Chưa có mã</text>
+<text x="689" y="118" font-weight="600" font-size="20" fill="#425F71" text-anchor="middle">Mã lưu giữ</text>
+<rect x="627.0" y="131.0" width="126" height="42" fill="#F1E6FA" rx="9" stroke="#6A4086" stroke-width="1.7" />
+<text x="690" y="159.14" font-weight="600" font-size="21" fill="#6A4086" text-anchor="middle">?</text>
+<rect x="627.0" y="229.0" width="126" height="42" fill="#F1E6FA" rx="9" stroke="#6A4086" stroke-width="1.7" />
+<text x="690" y="257.14" font-weight="600" font-size="21" fill="#6A4086" text-anchor="middle">?</text>
+<rect x="627.0" y="337.0" width="126" height="42" fill="#F1E6FA" rx="9" stroke="#6A4086" stroke-width="1.7" />
+<text x="690" y="365.14" font-weight="600" font-size="21" fill="#6A4086" text-anchor="middle">?</text>
+<line x1="600" y1="122" x2="600" y2="403" stroke="#B7CCCE" stroke-width="2" stroke-linecap="round" />
+<text x="389" y="433" font-weight="600" font-size="19" fill="#425F71" text-anchor="middle">Có thể đối chiếu tên sau khi xác nhận nút và bậc.</text>
+<rect x="23" y="463" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="491" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Số tên khác nhau, số loài và số chủng có thể không trùng nhau.</text></svg>

@@ -1,0 +1,10 @@
+/* Bảng ngắn trong ví dụ PH1007, giữ nhãn hàng và cột ở phần đọc. */
+#read-layout .noi-bai table.ph1007-bang{display:table;width:100%;max-width:35rem;margin:1em auto;border-collapse:collapse;line-height:1.45;font-size:.95em;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--leaf)}
+#read-layout .ph1007-bang caption{text-align:left;color:var(--ink);margin:.25em 0 .48em;font-weight:610;line-height:1.45}
+#read-layout .ph1007-bang :is(td,th){white-space:normal;vertical-align:middle;text-align:right;padding:.4em .55em;border:0;border-bottom:1px solid var(--edge);line-height:inherit}
+#read-layout .ph1007-bang th:first-child{text-align:left}
+#read-layout .ph1007-bang th{font-weight:600;background:transparent}
+#read-layout .ph1007-bang thead th{background:var(--mechanism-wash);color:var(--mechanism)}
+#read-layout .ph1007-bang td{font-weight:440}
+
+@media print{#read-layout .ph1007-bang{break-inside:avoid}}

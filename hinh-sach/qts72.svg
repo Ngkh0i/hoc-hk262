@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Đủ cả quý vẫn có thể hụt giữa quý</title>
+<desc id="desc">Ba cặp cột cung và cầu lũy kế lần lượt là 100 và 80, 195 và 225, 300 và 300 bộ. Mức thiếu lớn nhất bằng 30 bộ sau tháng hai.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Tháng nào quyết định lượng hàng phải có từ đầu?</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Không cho nợ giao. Cột chỉ gồm lượng cung hoặc nhu cầu đã cộng dồn đến cuối tháng.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="28" y="127" font-size="20" fill="#252e39" font-weight="650" text-anchor="start">Số bộ</text>
+<rect x="143" y="111" width="20" height="19" rx="3" fill="#006962" stroke="none"/>
+<text x="173" y="128" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Cung lũy kế</text>
+<rect x="343" y="111" width="20" height="19" rx="3" fill="#5e458a" stroke="none"/>
+<text x="373" y="128" font-size="19" fill="#5e458a" font-weight="650" text-anchor="start">Cầu lũy kế</text>
+<line x1="75" y1="426" x2="590" y2="426" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="69" y1="426" x2="75" y2="426" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="61" y="432" font-size="18" fill="#556574" font-weight="550" text-anchor="end">0</text>
+<line x1="75" y1="344" x2="590" y2="344" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="69" y1="344" x2="75" y2="344" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="61" y="350" font-size="18" fill="#556574" font-weight="550" text-anchor="end">100</text>
+<line x1="75" y1="262" x2="590" y2="262" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="69" y1="262" x2="75" y2="262" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="61" y="268" font-size="18" fill="#556574" font-weight="550" text-anchor="end">200</text>
+<line x1="75" y1="180" x2="590" y2="180" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="69" y1="180" x2="75" y2="180" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="61" y="186" font-size="18" fill="#556574" font-weight="550" text-anchor="end">300</text>
+<line x1="75" y1="162" x2="75" y2="426" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="75" y1="426" x2="590" y2="426" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<rect x="106" y="344" width="54" height="82" rx="2" fill="#006962" stroke="none"/>
+<text x="133" y="333" font-size="19" fill="#006962" font-weight="700" text-anchor="middle">100</text>
+<rect x="170" y="360.4" width="54" height="65.6" rx="2" fill="#5e458a" stroke="none"/>
+<text x="197" y="349.4" font-size="19" fill="#5e458a" font-weight="700" text-anchor="middle">80</text>
+<text x="165" y="457" font-size="19" fill="#252e39" font-weight="650" text-anchor="middle">Tháng 1</text>
+<rect x="270" y="266.1" width="54" height="159.9" rx="2" fill="#006962" stroke="none"/>
+<text x="297" y="255.1" font-size="19" fill="#006962" font-weight="700" text-anchor="middle">195</text>
+<rect x="334" y="241.5" width="54" height="184.5" rx="2" fill="#5e458a" stroke="none"/>
+<text x="361" y="230.5" font-size="19" fill="#5e458a" font-weight="700" text-anchor="middle">225</text>
+<text x="329" y="457" font-size="19" fill="#252e39" font-weight="650" text-anchor="middle">Tháng 2</text>
+<rect x="434" y="180" width="54" height="246" rx="2" fill="#006962" stroke="none"/>
+<text x="461" y="169" font-size="19" fill="#006962" font-weight="700" text-anchor="middle">300</text>
+<rect x="498" y="180" width="54" height="246" rx="2" fill="#5e458a" stroke="none"/>
+<text x="525" y="169" font-size="19" fill="#5e458a" font-weight="700" text-anchor="middle">300</text>
+<text x="493" y="457" font-size="19" fill="#252e39" font-weight="650" text-anchor="middle">Tháng 3</text>
+<line x1="614" y1="119" x2="614" y2="456" stroke="#c9d6da" stroke-width="1.6" stroke-linecap="round"/>
+<text x="643" y="137" font-size="21" fill="#006962" font-weight="700" text-anchor="start">Tồn đầu tối thiểu</text>
+<text x="643" y="182" font-size="20" fill="#556574" font-weight="550" text-anchor="start">Đến hết tháng 2</text>
+<rect x="645" y="205" width="162" height="33" rx="3" fill="#dff2ed" stroke="none"/>
+<rect x="807" y="205" width="25" height="33" rx="3" fill="#ffead5" stroke="#a63c1b" stroke-width="2"/>
+<text x="726" y="229" font-size="19" fill="#006962" font-weight="650" text-anchor="middle">Cung 195</text>
+<text x="643" y="280" font-size="19" fill="#556574" font-weight="550" text-anchor="start">Cần giao 225 bộ</text>
+<text x="643" y="317" font-size="24" fill="#a63c1b" font-weight="700" text-anchor="start">Thiếu 30 bộ</text>
+<line x1="645" y1="345" x2="853" y2="345" stroke="#c9d6da" stroke-width="1.6" stroke-linecap="round"/>
+<text x="643" y="383" font-size="20" fill="#556574" font-weight="550" text-anchor="start">Nếu giữ thêm 10</text>
+<text x="643" y="424" font-size="23" fill="#006962" font-weight="700" text-anchor="start">Cần đầu kỳ 40</text>
+<line x1="24" y1="484" x2="876" y2="484" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="450" y="516" font-size="21" fill="#006962" font-weight="650" text-anchor="middle">Cuối quý cung và cầu đều bằng 300. Giữa quý vẫn có thể thiếu hàng.</text></svg>

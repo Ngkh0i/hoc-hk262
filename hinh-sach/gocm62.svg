@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="513" viewBox="0 0 820 513" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Chấm ở giữa hình có nằm tại tâm quả cầu?</title><desc id="desc">Chấm lam và đường viền sao cam cùng ở giữa hình tròn bên trái. Sau khi xoay, chấm vẫn ở tâm nhưng sao cam nằm bên phải quả cầu.</desc>
+<rect x="0" y="0" width="820" height="513" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Chấm ở giữa hình có nằm tại tâm quả cầu?</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Hình chiếu của hai điểm cùng nằm trên một đường nhìn ban đầu.</text>
+<text x="194" y="124" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Nhìn thẳng</text>
+<circle cx="194" cy="257" r="109" fill="#D8F1E7" stroke="#006860" stroke-width="2.4"/>
+<ellipse cx="194" cy="257" rx="106" ry="25" fill="none" stroke="#006860" stroke-width="1.3"/>
+<ellipse cx="194" cy="257" rx="29" ry="107" fill="none" stroke="#006860" stroke-width="1.3"/>
+<path d="M111 235 Q126 184 167 177" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="194" cy="257" r="11" fill="#245699" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M194.0 237.0 L199.29 249.72 L213.02 250.82 L202.56 259.78 L205.76 273.18 L194.0 266.0 L182.24 273.18 L185.44 259.78 L174.98 250.82 L188.71 249.72 Z" fill="none" stroke="#A53D18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="622" y="124" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Quay một phần tư vòng</text>
+<circle cx="622" cy="257" r="109" fill="#D8F1E7" stroke="#006860" stroke-width="2.4"/>
+<ellipse cx="622" cy="257" rx="106" ry="25" fill="none" stroke="#006860" stroke-width="1.3"/>
+<ellipse cx="622" cy="257" rx="29" ry="107" fill="none" stroke="#006860" stroke-width="1.3"/>
+<path d="M539 235 Q554 184 595 177" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="622" cy="257" r="11" fill="#245699" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M731.0 237.0 L736.29 249.72 L750.02 250.82 L739.56 259.78 L742.76 273.18 L731.0 266.0 L719.24 273.18 L722.44 259.78 L711.98 250.82 L725.71 249.72 Z" fill="#FCE5DB" stroke="#A53D18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="636" y1="257" x2="707" y2="257" stroke="#19374A" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 6"/>
+<line x1="344" y1="255" x2="464.34" y2="255.0" stroke="#425F71" stroke-width="3" stroke-linecap="round" />
+<path d="M475 255 L462.0 255.0 L462.0 261.11 Z" fill="#425F71" stroke="#425F71" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="410" y="237" font-weight="600" font-size="19" fill="#425F71" text-anchor="middle">Xoay 90°</text>
+<rect x="65.0" y="394.5" width="292" height="37" fill="#FCE5DB" rx="9" stroke="#A53D18" stroke-width="1.7" />
+<text x="211" y="419.46" font-weight="600" font-size="19" fill="#A53D18" text-anchor="middle">Sao cam ở bề mặt</text>
+<rect x="465.0" y="394.5" width="292" height="37" fill="#E3EDFF" rx="9" stroke="#245699" stroke-width="1.7" />
+<text x="611" y="419.46" font-weight="600" font-size="19" fill="#245699" text-anchor="middle">Chấm lam ở tâm</text>
+<rect x="23" y="458" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="486" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Trên ảnh phẳng, hai điểm khác độ sâu vẫn có thể trùng vị trí.</text></svg>

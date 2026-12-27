@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Đếm lùi hai đường về cùng một lệnh lắp</title>
+<desc id="desc">Nhánh chân và khung chiếm tuần 2 đến 7. Nhánh gỗ và mặt bàn chiếm tuần 4 đến 7. Lắp bàn từ đầu tuần 7 đến đầu tuần 8.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Hai nhánh vật tư gặp nhau ở đầu tuần 7</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Mỗi mốc là đầu tuần. Từ tuần 2 đến tuần 5 có ba tuần chờ, dù nhìn thấy bốn mốc.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="32" y="129" font-size="20" fill="#252e39" font-weight="650" text-anchor="start">Mốc tuần</text>
+<line x1="190" y1="146" x2="190" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-linecap="round"/>
+<text x="190" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">2</text>
+<line x1="298" y1="146" x2="298" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round"/>
+<text x="298" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">3</text>
+<line x1="406" y1="146" x2="406" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round"/>
+<text x="406" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">4</text>
+<line x1="514" y1="146" x2="514" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round"/>
+<text x="514" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">5</text>
+<line x1="622" y1="146" x2="622" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round"/>
+<text x="622" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">6</text>
+<line x1="730" y1="146" x2="730" y2="464" stroke="#c9d6da" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round"/>
+<text x="730" y="130" font-size="22" fill="#556574" font-weight="700" text-anchor="middle">7</text>
+<line x1="838" y1="146" x2="838" y2="464" stroke="#a63c1b" stroke-width="1.8" stroke-linecap="round"/>
+<text x="838" y="130" font-size="22" fill="#a63c1b" font-weight="700" text-anchor="middle">8</text>
+<text x="33" y="199" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Chờ 40 chân</text>
+<rect x="191" y="172" width="322" height="40" rx="4" fill="#006962" stroke="none"/>
+<text x="352" y="199" font-size="19" fill="#ffffff" font-weight="650" text-anchor="middle">3 tuần</text>
+<text x="33" y="257" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Làm 10 khung</text>
+<rect x="515" y="230" width="214" height="40" rx="4" fill="#006962" stroke="none"/>
+<text x="622" y="257" font-size="19" fill="#ffffff" font-weight="650" text-anchor="middle">2 tuần</text>
+<text x="33" y="314" font-size="19" fill="#a63c1b" font-weight="650" text-anchor="start">Lắp 10 bàn</text>
+<rect x="731" y="287" width="106" height="40" rx="4" fill="#a63c1b" stroke="none"/>
+<text x="784" y="314" font-size="19" fill="#ffffff" font-weight="650" text-anchor="middle">1 tuần</text>
+<text x="33" y="372" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Làm 10 mặt</text>
+<rect x="623" y="345" width="106" height="40" rx="4" fill="#5e458a" stroke="none"/>
+<text x="676" y="372" font-size="19" fill="#ffffff" font-weight="650" text-anchor="middle">1 tuần</text>
+<text x="33" y="430" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Chờ 10 tấm gỗ</text>
+<rect x="407" y="403" width="214" height="40" rx="4" fill="#5e458a" stroke="none"/>
+<text x="514" y="430" font-size="19" fill="#ffffff" font-weight="650" text-anchor="middle">2 tuần</text>
+<line x1="514" y1="192" x2="514" y2="225.5" stroke="#006962" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="514,231 507.95,220 520.05,220" fill="#006962" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="423" x2="622" y2="389.5" stroke="#5e458a" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="622,384 628.05,395 615.95,395" fill="#5e458a" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="730" y1="250" x2="730" y2="292.5" stroke="#006962" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="730,298 723.95,287 736.05,287" fill="#006962" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="730" y1="365" x2="730" y2="321.5" stroke="#5e458a" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="730,316 736.05,327 723.95,327" fill="#5e458a" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="730" cy="307" r="9" fill="#ffffff" stroke="#a63c1b" stroke-width="3"/>
+<circle cx="730" cy="307" r="4.5" fill="#a63c1b" stroke="none"/>
+<rect x="210" y="288" width="331" height="35" rx="3" fill="#ffffff" stroke="none"/>
+<text x="220" y="314" font-size="20" fill="#556574" font-weight="550" text-anchor="start">Hai nhánh có thể chạy song song</text>
+<line x1="24" y1="484" x2="876" y2="484" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="450" y="516" font-size="21" fill="#006962" font-weight="650" text-anchor="middle">Phát đơn chân ở tuần 2. Đơn gỗ ở tuần 4 vẫn kịp lúc lắp bàn.</text></svg>

@@ -1,0 +1,29 @@
+/* CH2111. Bảng dữ liệu phải đọc được trên khung hẹp và bản in. */
+#read-layout .noi-bai .ch2111-table{
+ width:100%;max-width:100%;margin:.82em 0;border-collapse:collapse;table-layout:fixed;
+ font:inherit;line-height:1.55;text-align:left;font-variant-numeric:tabular-nums;
+ border-block:1px solid var(--edge)
+}
+#read-layout .noi-bai .ch2111-table caption{
+ text-align:left;margin-bottom:.42em;font-weight:620;color:var(--muted)
+}
+#read-layout .noi-bai .ch2111-table :is(th,td){
+ text-align:left;vertical-align:top;padding:.49em .52em;background:transparent;
+ border:0;border-bottom:1px solid var(--edge);white-space:normal;word-break:normal;overflow-wrap:anywhere
+}
+#read-layout .noi-bai .ch2111-table th{color:var(--mechanism);font-weight:630}
+#read-layout .noi-bai .ch2111-table th:first-child{width:30%;padding-inline-start:.08em}
+#read-layout .noi-bai .ch2111-table tr>*:last-child{padding-inline-end:.08em}
+#read-layout .noi-bai .ch2111-table.ch2111-data th:first-child{width:36%}
+#read-layout .noi-bai .ch2111-table.ch2111-data :is(th,td):not(:first-child){text-align:center}
+@media(max-width:32rem){
+ #read-layout .noi-bai .ch2111-table{font-size:.95em}
+ #read-layout .noi-bai .ch2111-table :is(th,td){padding:.45em .21em}
+ #read-layout .noi-bai .ch2111-table th:first-child{width:34%}
+}
+@media print{
+ #read-layout .noi-bai .ch2111-table tr{break-inside:avoid}
+ #read-layout .noi-bai .ch2111-table caption{break-after:avoid}
+ #read-layout .noi-bai[data-extra^="CH2111/"] .nb-control{display:none}
+ #read-layout .noi-bai[data-extra^="CH2111/"] .nb-view figcaption{break-before:avoid}
+}

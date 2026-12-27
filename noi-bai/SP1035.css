@@ -1,0 +1,15 @@
+/* Chỉ bảng trong ví dụ SP1035. Cột đầu ghi đối tượng, các cột sau ghi chứng cứ. */
+#read-layout .noi-bai .sp1035-table{display:table;table-layout:fixed;width:100%;max-width:100%;margin:1em auto;border-collapse:collapse;border:1px solid var(--edge);color:var(--ink);font:inherit;font-size:.95em;line-height:1.5;overflow:visible}
+#read-layout .noi-bai .sp1035-table caption{caption-side:top;text-align:left;font-weight:650;padding:0 0 .45em;color:var(--ink);line-height:1.45}
+#read-layout .noi-bai .sp1035-table :is(th,td){padding:.56em .62em;border:1px solid var(--edge);color:var(--ink);text-align:left;vertical-align:top;overflow-wrap:anywhere;white-space:normal}
+#read-layout .noi-bai .sp1035-table tr>:first-child{width:26%;font-weight:620}
+#read-layout .noi-bai .sp1035-table thead th{background:var(--observation-wash);font-weight:650}
+#read-layout .noi-bai .sp1035-table tbody th{background:var(--mechanism-wash)}
+@media(max-width:30rem){
+ #read-layout .noi-bai .sp1035-table :is(th,td){padding:.42em .32em}
+ #read-layout .noi-bai .sp1035-table tr>:first-child{width:28%}
+}
+@media print{
+ #read-layout .noi-bai .sp1035-table :is(tr,caption){break-inside:avoid}
+ #read-layout .noi-bai .sp1035-table caption{break-after:avoid}
+}

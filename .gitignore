@@ -1,0 +1,27 @@
+# Chỉ lưu trang tĩnh. Tệp cá nhân và tệp phục vụ biên soạn để ngoài kho.
+*.json
+*.jsonl
+*.hk262
+*.bak
+*.pdf
+*.ppt*
+*.doc*
+*.xls*
+*.zip
+*.rar
+*.7z
+*.exe
+*.lnk
+*.url
+*.log
+*.tmp
+*.env
+.env*
+node_modules/
+ca-nhan/
+tmp/
+tools/
+qa/
+.DS_Store
+Thumbs.db
+desktop.ini

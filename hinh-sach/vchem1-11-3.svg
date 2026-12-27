@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Số đọc bao gồm những phần nào?</title><desc id="d">Ba cân. Cân trái có buồng chắn gió. Hai cân còn lại biểu diễn cùng một cốc lúc rỗng và khi chứa chất, chỉ 42,30 g và 56,80 g.</desc>
+<rect x="0" y="0" width="960" height="515" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(147 350) rotate(0) scale(1)" >
+<ellipse cx="0" cy="10" rx="133" ry="10" fill="#dfeaed" stroke="none" stroke-width="0" />
+<rect x="-115" y="-70" width="230" height="78" rx="10" fill="url(#steel)" stroke="#183247" stroke-width="3.5" />
+<rect x="-97" y="-53" width="135" height="44" rx="5" fill="#e2f4e7" stroke="#183247" stroke-width="2.5" />
+<text x="-30" y="-21" font-size="26" font-weight="650" fill="#183247" text-anchor="middle" >0,00 g</text>
+<ellipse cx="64" cy="-33" rx="12" ry="12" fill="#006b66" stroke="#183247" stroke-width="2" />
+<ellipse cx="91" cy="-33" rx="8" ry="8" fill="#fff" stroke="#183247" stroke-width="2" />
+<rect x="-29" y="-118" width="58" height="48" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="2.8" />
+<path d="M-112 -68V-293H111V-68Z" fill="#d4e7ef" stroke="#183247" stroke-width="3.5" fill-opacity=".49"/>
+<rect x="-120" y="-305" width="240" height="20" rx="3" fill="url(#rim)" stroke="#183247" stroke-width="3.4" />
+<path d="M-85,-283L-85,-73" fill="none" stroke="#87a8bc" stroke-width="2.7" />
+<path d="M88,-281L88,-75" fill="none" stroke="#87a8bc" stroke-width="2.7" />
+<rect x="90" y="-190" width="16" height="67" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="2" />
+<path d="M-66,-161L-28,-259" fill="none" stroke="#fff" stroke-width="8" />
+<path d="M-40,-187L-14,-253" fill="none" stroke="#fff" stroke-width="5" />
+<rect x="-92" y="-116" width="184" height="15" rx="6" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="-116" rx="92" ry="9" fill="url(#steel)" stroke="#183247" stroke-width="2" />
+</g>
+<g transform="translate(471 350) rotate(0) scale(1)" >
+<ellipse cx="0" cy="10" rx="133" ry="10" fill="#dfeaed" stroke="none" stroke-width="0" />
+<rect x="-115" y="-70" width="230" height="78" rx="10" fill="url(#steel)" stroke="#183247" stroke-width="3.5" />
+<rect x="-97" y="-53" width="135" height="44" rx="5" fill="#e2f4e7" stroke="#183247" stroke-width="2.5" />
+<text x="-30" y="-21" font-size="26" font-weight="650" fill="#183247" text-anchor="middle" >42,30 g</text>
+<ellipse cx="64" cy="-33" rx="12" ry="12" fill="#006b66" stroke="#183247" stroke-width="2" />
+<ellipse cx="91" cy="-33" rx="8" ry="8" fill="#fff" stroke="#183247" stroke-width="2" />
+<rect x="-29" y="-118" width="58" height="48" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="2.8" />
+<rect x="-92" y="-116" width="184" height="15" rx="6" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="-116" rx="92" ry="9" fill="url(#steel)" stroke="#183247" stroke-width="2" />
+<g transform="translate(0 -115) rotate(0) scale(0.78)" >
+<path d="M-103 -192 Q-81 -177 -81 -160L-81 -14Q-81 0 -66 1H69Q82 1 82 -14V-192Q9 -185 -103 -192Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-103 -192Q-2 -202 82 -192M-63 -161V-41" fill="none" stroke="#415769" stroke-width="2" />
+</g>
+</g>
+<g transform="translate(792 350) rotate(0) scale(1)" >
+<ellipse cx="0" cy="10" rx="133" ry="10" fill="#dfeaed" stroke="none" stroke-width="0" />
+<rect x="-115" y="-70" width="230" height="78" rx="10" fill="url(#steel)" stroke="#183247" stroke-width="3.5" />
+<rect x="-97" y="-53" width="135" height="44" rx="5" fill="#e2f4e7" stroke="#183247" stroke-width="2.5" />
+<text x="-30" y="-21" font-size="26" font-weight="650" fill="#183247" text-anchor="middle" >56,80 g</text>
+<ellipse cx="64" cy="-33" rx="12" ry="12" fill="#006b66" stroke="#183247" stroke-width="2" />
+<ellipse cx="91" cy="-33" rx="8" ry="8" fill="#fff" stroke="#183247" stroke-width="2" />
+<rect x="-29" y="-118" width="58" height="48" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="2.8" />
+<rect x="-92" y="-116" width="184" height="15" rx="6" fill="url(#rim)" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="-116" rx="92" ry="9" fill="url(#steel)" stroke="#183247" stroke-width="2" />
+<g transform="translate(0 -115) rotate(0) scale(0.78)" >
+<path d="M-103 -192 Q-81 -177 -81 -160L-81 -14Q-81 0 -66 1H69Q82 1 82 -14V-192Q9 -185 -103 -192Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-74 -96Q0 -87 75 -96V-16 Q75 -6 64 -6H-64Q-74 -6 -74 -17Z" fill="url(#aqua)" stroke="#006b66" stroke-width="1.8" />
+<ellipse cx="0" cy="-96" rx="74" ry="5" fill="#b1e4ee" stroke="#006b66" stroke-width="2" />
+<path d="M-103 -192Q-2 -202 82 -192M-63 -161V-41" fill="none" stroke="#415769" stroke-width="2" />
+</g>
+</g>
+<path d="M548,56L707.36,56" fill="none" stroke="#963b20" stroke-width="3" />
+<g transform="translate(716 56) rotate(0) scale(1)" >
+<path d="M0 0L-12 -5.04L-12 5.04Z" fill="#963b20" stroke="#963b20" stroke-width="1.1" />
+</g>
+<text x="631" y="40" font-size="22" font-weight="650" fill="#963b20" text-anchor="middle" >Thêm mẫu</text>
+<path d="M305,35L305,400" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<text x="150" y="408" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Buồng chắn</text>
+<text x="471" y="408" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Cốc rỗng</text>
+<text x="792" y="408" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Cốc và mẫu</text>
+<path d="M36,453L924,453" fill="none" stroke="#c9d8da" stroke-width="2" />
+<text x="480" y="490" font-size="25" font-weight="600" fill="#006b66" text-anchor="middle" >Cùng mốc đĩa trống     56,80 g − 42,30 g = 14,50 g</text>
+</svg>

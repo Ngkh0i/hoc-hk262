@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Phí kho làm đổi mốc đáng nhận chiết khấu</title>
+<desc id="desc">Hai đường tiết kiệm năm cắt trục 0 tại mức giảm 125 và 131,25 đồng mỗi hộp. Dải cam nằm giữa hai mốc này.</desc>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="7" height="58" rx="3" fill="#006962" stroke="none"/>
+<text x="42" y="39" font-size="27" fill="#006962" font-weight="700" text-anchor="start">Bớt 130 đồng mỗi hộp có đủ trả tiền thuê kho?</text>
+<text x="42" y="68" font-size="19" fill="#556574" font-weight="500" text-anchor="start">Nhu cầu năm 2.400 hộp. Tăng lô từ 200 lên 400 làm chi phí đặt và giữ tăng 300 nghìn.</text>
+<line x1="20" y1="90" x2="880" y2="90" stroke="#c9d6da" stroke-width="1.5" stroke-linecap="round"/>
+<text x="29" y="123" font-size="19" fill="#252e39" font-weight="650" text-anchor="start">Tiết kiệm năm (nghìn đồng)</text>
+<line x1="356" y1="116" x2="402" y2="116" stroke="#006962" stroke-width="4" stroke-linecap="round"/>
+<circle cx="379" cy="116" r="8" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<text x="413" y="123" font-size="19" fill="#006962" font-weight="650" text-anchor="start">Kho đủ chỗ</text>
+<line x1="593" y1="116" x2="639" y2="116" stroke="#5e458a" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round"/>
+<rect x="609" y="109" width="14" height="14" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<text x="650" y="123" font-size="19" fill="#5e458a" font-weight="650" text-anchor="start">Thuê thêm 15 nghìn</text>
+<rect x="408" y="145" width="179.375" height="301" fill="#ffead5" stroke="none"/>
+<line x1="121" y1="145" x2="121" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="121" y1="446" x2="121" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="121" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">115</text>
+<line x1="264.5" y1="145" x2="264.5" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="264.5" y1="446" x2="264.5" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="264.5" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">120</text>
+<line x1="408" y1="145" x2="408" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="408" y1="446" x2="408" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="408" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">125</text>
+<line x1="551.5" y1="145" x2="551.5" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="551.5" y1="446" x2="551.5" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="551.5" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">130</text>
+<line x1="695" y1="145" x2="695" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="695" y1="446" x2="695" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="695" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">135</text>
+<line x1="838.5" y1="145" x2="838.5" y2="446" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="838.5" y1="446" x2="838.5" y2="452" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="838.5" y="475" font-size="18" fill="#556574" font-weight="550" text-anchor="middle">140</text>
+<line x1="95" y1="433" x2="856" y2="433" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="89" y1="433" x2="95" y2="433" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="81" y="439" font-size="18" fill="#556574" font-weight="550" text-anchor="end">−40</text>
+<line x1="95" y1="357" x2="856" y2="357" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="89" y1="357" x2="95" y2="357" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="81" y="363" font-size="18" fill="#556574" font-weight="550" text-anchor="end">−20</text>
+<line x1="95" y1="281" x2="856" y2="281" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="89" y1="281" x2="95" y2="281" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="81" y="287" font-size="18" fill="#556574" font-weight="550" text-anchor="end">0</text>
+<line x1="95" y1="205" x2="856" y2="205" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="89" y1="205" x2="95" y2="205" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="81" y="211" font-size="18" fill="#556574" font-weight="550" text-anchor="end">20</text>
+<line x1="95" y1="167" x2="856" y2="167" stroke="#e2e9ed" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="89" y1="167" x2="95" y2="167" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<text x="81" y="173" font-size="18" fill="#556574" font-weight="550" text-anchor="end">30</text>
+<line x1="95" y1="145" x2="95" y2="446" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="95" y1="446" x2="856" y2="446" stroke="#556574" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="96" y1="281" x2="854" y2="281" stroke="#252e39" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="121" y1="372.2" x2="838.5" y2="144.2" stroke="#006962" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="551.5" cy="235.4" r="10" fill="#006962" stroke="#ffffff" stroke-width="2"/>
+<circle cx="408" cy="281" r="9" fill="#ffffff" stroke="#006962" stroke-width="3"/>
+<circle cx="408" cy="281" r="4.5" fill="#006962" stroke="none"/>
+<line x1="121" y1="429.2" x2="838.5" y2="201.2" stroke="#5e458a" stroke-width="4.5" stroke-dasharray="10 7" stroke-linecap="round"/>
+<rect x="542.5" y="283.4" width="18" height="18" rx="1.3" fill="#5e458a" stroke="#ffffff" stroke-width="2"/>
+<circle cx="587.375" cy="281" r="9" fill="#ffffff" stroke="#5e458a" stroke-width="3"/>
+<circle cx="587.375" cy="281" r="4.5" fill="#5e458a" stroke="none"/>
+<line x1="551.5" y1="244.4" x2="551.5" y2="283.4" stroke="#556574" stroke-width="2" stroke-linecap="round"/>
+<rect x="290" y="158" width="114" height="63" rx="4" fill="#ffffff" stroke="none"/>
+<text x="302" y="186" font-size="20" fill="#006962" font-weight="650" text-anchor="start">Đủ chỗ</text>
+<text x="302" y="214" font-size="20" fill="#006962" font-weight="650" text-anchor="start">hòa ở 125</text>
+<polyline points="408,269 408,227 387,227" fill="none" stroke="#006962" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="633" y="327" width="156" height="72" rx="4" fill="#ffffff" stroke="none"/>
+<text x="645" y="354" font-size="20" fill="#5e458a" font-weight="650" text-anchor="start">Thuê thêm</text>
+<text x="645" y="383" font-size="20" fill="#5e458a" font-weight="650" text-anchor="start">hòa ở 131,25</text>
+<polyline points="587.375,293 587.375,357 630,357" fill="none" stroke="#5e458a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="467" y="522" font-size="20" fill="#252e39" font-weight="650" text-anchor="middle">Mức giảm giá cho toàn bộ lô (đồng/hộp)</text></svg>

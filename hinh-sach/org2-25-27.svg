@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 621" width="960" height="621" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Phân biệt chín hình thoi cảnh báo thường gặp</title><desc id="d">Chín ký hiệu nguy hại trong ba hàng, có tên bên dưới. Ở hàng đầu, vòng tròn nằm dưới ngọn lửa của ký hiệu thứ hai.</desc>
+<rect x="0" y="0" width="960" height="621" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(150 78) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<g transform="translate(0 -1) rotate(0) scale(1)" >
+<path d="M-20 24 Q-38 12 -24 -7 L-23 3 Q-14 -7 -18 -24 Q-8 -20 -7 -7 Q3 -17 -2 -37 Q11 -32 13 -12 Q17 -2 23 -14 Q33 9 17 24 L7 25 Q15 14 5 4 Q6 13 1 13 Q-6 8 -4 2 Q-16 10 -10 24Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+</g>
+<path d="M-22,28L22,28" fill="none" stroke="#1a2024" stroke-width="4" />
+</g>
+<text x="150" y="172" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Ngọn lửa</text>
+<g transform="translate(480 78) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<g transform="translate(0 -13) rotate(0) scale(0.77)" >
+<path d="M-20 24 Q-38 12 -24 -7 L-23 3 Q-14 -7 -18 -24 Q-8 -20 -7 -7 Q3 -17 -2 -37 Q11 -32 13 -12 Q17 -2 23 -14 Q33 9 17 24 L7 25 Q15 14 5 4 Q6 13 1 13 Q-6 8 -4 2 Q-16 10 -10 24Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+</g>
+<ellipse cx="0" cy="17" rx="12" ry="12" fill="#fff" stroke="#1a2024" stroke-width="5" />
+<path d="M-23,32L23,32" fill="none" stroke="#1a2024" stroke-width="3.7" />
+</g>
+<text x="480" y="172" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Lửa trên vòng tròn</text>
+<g transform="translate(810 78) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<g transform="translate(0 0) rotate(-28) scale(1)" >
+<rect x="-37" y="-9" width="63" height="18" rx="8" fill="#1a2024" stroke="#1a2024" stroke-width="2" />
+<rect x="20" y="-4" width="13" height="8" rx="1" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M31,-6L31,6" fill="none" stroke="#1a2024" stroke-width="3" />
+<path d="M-36,-8L-36,8" fill="none" stroke="#1a2024" stroke-width="3" />
+</g>
+</g>
+<text x="810" y="172" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Bình khí</text>
+<g transform="translate(150 260) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<ellipse cx="0" cy="-14" rx="18" ry="18" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-7" cy="-14" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="2.5" />
+<ellipse cx="7" cy="-14" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="2.5" />
+<rect x="-10" y="-4" width="20" height="12" rx="1" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M-2 -7L0 -10L2 -7Z" fill="#fff" stroke="#fff" stroke-width="1" />
+<path d="M-6,4L-6,8" fill="none" stroke="#fff" stroke-width="1.4" />
+<path d="M-2,4L-2,8" fill="none" stroke="#fff" stroke-width="1.4" />
+<path d="M2,4L2,8" fill="none" stroke="#fff" stroke-width="1.4" />
+<path d="M6,4L6,8" fill="none" stroke="#fff" stroke-width="1.4" />
+<path d="M22,12L-16,28" fill="none" stroke="#1a2024" stroke-width="5" />
+<ellipse cx="22" cy="10" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="24" cy="14" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-18" cy="27" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-15" cy="30" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<path d="M-22,12L16,28" fill="none" stroke="#1a2024" stroke-width="5" />
+<ellipse cx="-22" cy="10" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-24" cy="14" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="18" cy="27" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="15" cy="30" rx="3.5" ry="3.5" fill="#1a2024" stroke="none" stroke-width="2" />
+</g>
+<text x="150" y="354" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Đầu lâu xương chéo</text>
+<g transform="translate(480 260) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<ellipse cx="0" cy="-21" rx="13" ry="13" fill="#1a2024" stroke="none" stroke-width="2" />
+<path d="M-28 16 Q-26 -4 -10 -4 L10 -4 Q26 -4 28 16 L0 41Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M-5 10L-18 2L-7 15L-16 20L-4 18L-5 30L0 20L6 30L4 18L15 20L8 14L18 2L5 10L0 0Z" fill="#fff" stroke="#fff" stroke-width="1" />
+</g>
+<text x="480" y="354" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Nguy hại sức khỏe</text>
+<g transform="translate(810 260) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<path d="M-6 -31 Q0 -38 6 -31 L3 9 Q0 15 -3 9Z" fill="#1a2024" stroke="#1a2024" stroke-width="2" />
+<ellipse cx="0" cy="25" rx="7" ry="7" fill="#1a2024" stroke="none" stroke-width="2" />
+</g>
+<text x="810" y="354" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Dấu chấm than</text>
+<g transform="translate(150 442) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<g transform="translate(-15 -13) rotate(38) scale(1)" >
+<path d="M-10 -5H8Q15 -5 15 0Q15 5 8 5H-10" fill="none" stroke="#1a2024" stroke-width="2" />
+<rect x="-9" y="-1" width="21" height="5" rx="1" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+</g>
+<path d="M-8.5 -1q-6 10 0 10q6 0 0 -10" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<g transform="translate(15 -13) rotate(-55) scale(1)" >
+<path d="M-10 -5H8Q15 -5 15 0Q15 5 8 5H-10" fill="none" stroke="#1a2024" stroke-width="2" />
+<rect x="-9" y="-1" width="21" height="5" rx="1" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+</g>
+<path d="M8.5 -1q-6 10 0 10q6 0 0 -10" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M-34 14H-14L-6 11L-4 14L-10 17H-1V21H-8L-18 26L-34 21Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M3 17L6 17L9 21L13 17H31V25H3Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+</g>
+<text x="150" y="536" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Ăn mòn</text>
+<g transform="translate(480 442) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<path d="M-20 20L-28 3L-18 7L-16 -19L-9 -8L0 -36L2 -8L24 -24L12 -2L37 1L13 5L23 14L4 10L8 31L-2 14L-7 35L-11 16Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<ellipse cx="-30" cy="-7" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="17" cy="22" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="8" cy="-28" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-37" cy="6" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="-21" cy="28" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+<ellipse cx="31" cy="-8" rx="3" ry="3" fill="#1a2024" stroke="none" stroke-width="2" />
+</g>
+<text x="480" y="536" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Bom nổ</text>
+<g transform="translate(810 442) rotate(0) scale(0.96)" >
+<path d="M0 -63L63 0L0 63L-63 0Z" fill="#fff" stroke="#be2b33" stroke-width="6" />
+<path d="M-9 9L-5 -37L-3 -14L11 -29L-2 -6L0 8L10 11L-18 11Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<path d="M-6,-10L-21,-22" fill="none" stroke="#1a2024" stroke-width="3" />
+<path d="M-28,15L22,15" fill="none" stroke="#1a2024" stroke-width="1.6" />
+<path d="M-9 28Q2 14 19 22L26 17V30L19 26Q5 36 -9 28Z" fill="#1a2024" stroke="#1a2024" stroke-width="1" />
+<ellipse cx="-3" cy="25" rx="1.7" ry="1.7" fill="#fff" stroke="none" stroke-width="2" />
+</g>
+<text x="810" y="536" font-size="24" font-weight="650" fill="#183247" text-anchor="middle" >Môi trường</text>
+<path d="M29,186L931,186" fill="none" stroke="#94acb9" stroke-width="1.3" />
+<path d="M29,368L931,368" fill="none" stroke="#94acb9" stroke-width="1.3" />
+<path d="M36,564L924,564" fill="none" stroke="#c9d8da" stroke-width="2" />
+<text x="480" y="601" font-size="22" font-weight="600" fill="#415769" text-anchor="middle" >Hình phác nhận diện GHS  ·  Dùng nhãn gốc để tra cảnh báo của sản phẩm</text>
+</svg>

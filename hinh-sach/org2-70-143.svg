@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Một cổ, ba cổ và cùng một thân cầu</title><desc id="d">Hai nét vẽ bình đáy tròn. Bình trái có một cổ, bên phải có cổ giữa và hai cổ nghiêng.</desc>
+<rect x="0" y="0" width="960" height="455" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<path d="M480,65L480,363" fill="none" stroke="#c8d7dd" stroke-width="1.8" stroke-dasharray="7 9"/>
+<ellipse cx="237" cy="370" rx="97" ry="7" fill="#dfeaed" stroke="none" stroke-width="0" />
+<g transform="translate(237 256) rotate(0) scale(1.325)" >
+<path d="M-18 -78A80 80 0 1 0 18 -78Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-18 -72V-145H18V-72" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-18 -145l2.88 40h30.24l2.88 -40Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-21.599999999999998" y="-150" width="43.199999999999996" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<path d="M-41 -48Q-65 -30 -63 -8" fill="none" stroke="#fff" stroke-width="8" />
+</g>
+<text x="237" y="422" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Một cổ</text>
+<ellipse cx="712" cy="370" rx="97" ry="7" fill="#dfeaed" stroke="none" stroke-width="0" />
+<g transform="translate(712 256) rotate(0) scale(1.325)" >
+<path d="M-18 -78A80 80 0 1 0 18 -78Z" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-18 -72V-145H18V-72" fill="url(#glass)" stroke="#183247" stroke-width="3.7" />
+<path d="M-18 -145l2.88 40h30.24l2.88 -40Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-21.599999999999998" y="-150" width="43.199999999999996" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<g transform="translate(0 0) rotate(-42) scale(1)" >
+<path d="M-14 -71V-133H14V-71" fill="url(#glass)" stroke="#183247" stroke-width="3.5" />
+<path d="M-15 -137l2.4 35h25.2l2.4 -35Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-18" y="-142" width="36" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+</g>
+<g transform="translate(0 0) rotate(42) scale(1)" >
+<path d="M-14 -71V-133H14V-71" fill="url(#glass)" stroke="#183247" stroke-width="3.5" />
+<path d="M-15 -137l2.4 35h25.2l2.4 -35Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-18" y="-142" width="36" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+</g>
+<path d="M-41 -48Q-65 -30 -63 -8" fill="none" stroke="#fff" stroke-width="8" />
+</g>
+<text x="712" y="422" font-size="26" font-weight="700" fill="#183247" text-anchor="middle" >Ba cổ</text>
+<text x="42" y="101" font-size="23" font-weight="600" fill="#963b20" text-anchor="start" >Khớp mài</text>
+<path d="M160 92L209 92L234 90" fill="none" stroke="#963b20" stroke-width="2.4" />
+<ellipse cx="234" cy="90" rx="4.2" ry="4.2" fill="#963b20" stroke="#fff" stroke-width="1.25" />
+<text x="60" y="230" font-size="23" font-weight="600" fill="#006b66" text-anchor="start" >Thân</text>
+<path d="M123 223L151 223L165 210" fill="none" stroke="#006b66" stroke-width="2.4" />
+<ellipse cx="165" cy="210" rx="4.2" ry="4.2" fill="#006b66" stroke="#fff" stroke-width="1.25" />
+<text x="854" y="45" font-size="23" font-weight="600" fill="#164f83" text-anchor="end" >Ba cửa nối</text>
+<path d="M823 59L815 77L831 122" fill="none" stroke="#164f83" stroke-width="2.4" />
+<ellipse cx="831" cy="122" rx="4.2" ry="4.2" fill="#164f83" stroke="#fff" stroke-width="1.25" />
+<path d="M565 320Q709 442 857 320" fill="none" stroke="#164f83" stroke-width="2.3" stroke-dasharray="7 7"/>
+</svg>

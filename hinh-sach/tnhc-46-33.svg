@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 496" width="960" height="496" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Từ acid salicylic đến aspirin, nhóm OH nào thay đổi?</title><desc id="d">Acid salicylic và anhydride acetic ở bên trái mũi tên. Aspirin và acid acetic ở bên phải. Nhánh carboxyl màu cam đậm giữ nguyên và OH phenol màu xanh lam chuyển thành ester.</desc>
+<rect x="0" y="0" width="960" height="496" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(139 132) rotate(0) scale(1)" >
+<path d="M66 0L33 57.16L-33 57.16L-66 0L-33 -57.16L33 -57.16Z" fill="none" stroke="#183247" stroke-width="4" />
+<path d="M52.800000000000004,0L26.400000000000006,45.72614131981836" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M-26.39999999999999,45.72614131981837L-52.800000000000004,6.466135099498025e-15" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M-26.400000000000023,-45.72614131981835L26.400000000000006,-45.72614131981836" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M66,0L110,0" fill="none" stroke="#963b20" stroke-width="4" />
+<text x="126" y="10" font-size="30" font-weight="650" fill="#963b20" text-anchor="middle" >C</text>
+<path d="M121,-16L121,-52" fill="none" stroke="#963b20" stroke-width="3.2" />
+<path d="M131,-16L131,-52" fill="none" stroke="#963b20" stroke-width="3.2" />
+<text x="126" y="-62" font-size="30" font-weight="650" fill="#963b20" text-anchor="middle" >O</text>
+<path d="M141,0L183,0" fill="none" stroke="#963b20" stroke-width="4" />
+<text x="190" y="10" font-size="30" font-weight="650" fill="#963b20" text-anchor="start" >OH</text>
+<path d="M33,57L59,101" fill="none" stroke="#164f83" stroke-width="4" />
+<text x="55" y="129" font-size="30" font-weight="650" fill="#164f83" text-anchor="start" >OH</text>
+</g>
+<g transform="translate(619 132) rotate(0) scale(1)" >
+<path d="M66 0L33 57.16L-33 57.16L-66 0L-33 -57.16L33 -57.16Z" fill="none" stroke="#183247" stroke-width="4" />
+<path d="M52.800000000000004,0L26.400000000000006,45.72614131981836" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M-26.39999999999999,45.72614131981837L-52.800000000000004,6.466135099498025e-15" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M-26.400000000000023,-45.72614131981835L26.400000000000006,-45.72614131981836" fill="none" stroke="#183247" stroke-width="3.36" />
+<path d="M66,0L110,0" fill="none" stroke="#963b20" stroke-width="4" />
+<text x="126" y="10" font-size="30" font-weight="650" fill="#963b20" text-anchor="middle" >C</text>
+<path d="M121,-16L121,-52" fill="none" stroke="#963b20" stroke-width="3.2" />
+<path d="M131,-16L131,-52" fill="none" stroke="#963b20" stroke-width="3.2" />
+<text x="126" y="-62" font-size="30" font-weight="650" fill="#963b20" text-anchor="middle" >O</text>
+<path d="M141,0L183,0" fill="none" stroke="#963b20" stroke-width="4" />
+<text x="190" y="10" font-size="30" font-weight="650" fill="#963b20" text-anchor="start" >OH</text>
+<path d="M33,57L59,101" fill="none" stroke="#164f83" stroke-width="4" />
+<text x="55" y="129" font-size="30" font-weight="650" fill="#164f83" text-anchor="start" >O</text>
+<path d="M86,119L129,119" fill="none" stroke="#164f83" stroke-width="4" />
+<text x="146" y="129" font-size="30" font-weight="650" fill="#164f83" text-anchor="middle" >C</text>
+<path d="M141,135L141,171" fill="none" stroke="#164f83" stroke-width="3.2" />
+<path d="M151,135L151,171" fill="none" stroke="#164f83" stroke-width="3.2" />
+<text x="146" y="201" font-size="30" font-weight="650" fill="#164f83" text-anchor="middle" >O</text>
+<path d="M164,119L200,119" fill="none" stroke="#164f83" stroke-width="4" />
+<text x="209" y="129" font-size="29" font-weight="650" fill="#164f83" text-anchor="start" >CH₃</text>
+</g>
+<path d="M404,165L518.76,165" fill="none" stroke="#183247" stroke-width="4.2" />
+<g transform="translate(531 165) rotate(0) scale(1)" >
+<path d="M0 0L-17 -7.14L-17 7.14Z" fill="#183247" stroke="#183247" stroke-width="1.1" />
+</g>
+<text x="215" y="32" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Acid salicylic</text>
+<text x="713" y="32" font-size="24" font-weight="700" fill="#183247" text-anchor="middle" >Aspirin</text>
+<text x="163" y="342" font-size="38" font-weight="600" fill="#183247" text-anchor="middle" >+</text>
+<text x="617" y="344" font-size="38" font-weight="600" fill="#183247" text-anchor="middle" >+</text>
+<text x="198" y="404" font-size="25" font-weight="650" fill="#183247" text-anchor="middle" >CH₃–C(=O)–O–C(=O)–CH₃</text>
+<text x="727" y="404" font-size="25" font-weight="650" fill="#183247" text-anchor="middle" >CH₃–C(=O)–OH</text>
+<text x="199" y="450" font-size="23" font-weight="600" fill="#415769" text-anchor="middle" >Anhydride acetic</text>
+<text x="726" y="450" font-size="23" font-weight="600" fill="#415769" text-anchor="middle" >Acid acetic</text>
+<text x="450" y="82" font-size="23" font-weight="700" fill="#963b20" text-anchor="middle" >Carboxyl</text>
+<path d="M232,161L373,161" fill="none" stroke="#963b20" stroke-width="2.4" stroke-dasharray="3 5"/>
+<path d="M719,161L856,161" fill="none" stroke="#963b20" stroke-width="2.4" stroke-dasharray="3 5"/>
+<text x="357" y="286" font-size="23" font-weight="600" fill="#164f83" text-anchor="start" >OH phenol</text>
+<path d="M343 277L308 277L245 261" fill="none" stroke="#164f83" stroke-width="2.4" />
+<ellipse cx="245" cy="261" rx="4.2" ry="4.2" fill="#164f83" stroke="#fff" stroke-width="1.25" />
+<text x="878" y="323" font-size="23" font-weight="600" fill="#164f83" text-anchor="middle" >Ester</text>
+<path d="M843 301L818 282L786 255" fill="none" stroke="#164f83" stroke-width="2.4" />
+<ellipse cx="786" cy="255" rx="4.2" ry="4.2" fill="#164f83" stroke="#fff" stroke-width="1.25" />
+</svg>

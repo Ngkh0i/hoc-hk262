@@ -1,0 +1,35 @@
+.hk262-loading{display:none}
+html[data-opening-lesson] #hk262-first{display:none}
+html[data-opening-lesson] .hk262-loading:not([hidden]){display:flex;align-items:center;justify-content:center;min-height:52vh;color:var(--muted)}
+html[data-opening-lesson] .hk262-loading::before{content:"";width:1.15rem;height:1.15rem;border:.12rem solid var(--line);border-top-color:var(--accent);border-radius:50%;margin-inline-end:.8rem}
+@media(prefers-reduced-motion:no-preference){html[data-opening-lesson] .hk262-loading::before{animation:hk262-wait 1s linear infinite}}
+@keyframes hk262-wait{to{transform:rotate(1turn)}}
+#hk262-retry:not([hidden]){margin:1rem 0;padding:1rem;background:var(--leaf);border-left:3px solid var(--accent)}
+/* Sổ tay HK262 · lịch lưu riêng trong trình duyệt */
+.plan-tools{margin:1.2em 0 .85em}
+.plan-tools .nh-load{display:inline-flex;cursor:pointer;position:relative;overflow:hidden;align-items:center;justify-content:center;margin:0;padding:.52em .95em;font-size:.97em;border:1px solid var(--line);border-radius:.6em;background:var(--paper);color:var(--accent);font-weight:650}
+.plan-tools .nh-load input{position:absolute;cursor:pointer;opacity:0;width:100%;height:100%;inset:0;margin:0}
+.plan-tools .nh-load:hover{background:var(--tint,var(--bio-leaf))}
+.plan-tools .nh-load:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+#plan-feedback:not(:empty){margin:.85rem 0;padding:.64rem .9rem;border-left:3px solid var(--accent);background:var(--tint,var(--bio-leaf))}
+#plan-feedback .simple{margin-inline-start:.5rem}
+#plan-feedback:focus{outline:0}
+.plan-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem 1rem;align-items:start;padding:1.3rem 1.5rem;margin:1.2rem 0 2rem;border:1px solid var(--line);border-radius:1rem;background:var(--bio-leaf,var(--paper))}
+.plan-fields>label{display:flex;flex-direction:column;align-items:stretch;gap:.3rem;font-weight:650;font-size:.97rem;min-width:0;color:var(--ink)}
+.plan-fields :is(select,input){margin:0;width:100%;min-width:0;max-width:100%;height:2.8rem;font:inherit;font-weight:450;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:.45rem;padding:.25rem .62rem}
+.plan-fields .span2{grid-column:span 2}
+.plan-fields>h2,.plan-fields>.flex{grid-column:1/-1;margin:.5rem 0 0}
+.plan-fields>h2{margin-top:0;font-size:1.36rem}
+.plan-fields .mini{font-weight:450}
+.plan-end{margin:2rem 0}
+.plan-end .source{gap:1rem}
+.slotentry [data-plan]{padding:.04em .54em;margin-left:.4em;font-size:.84em}
+.calendar-table,.calendar-table th,.calendar-table td{overflow-wrap:anywhere}
+.calendar-table td:first-of-type{width:34%}
+.art-refer{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;border-left:3px solid var(--accent);padding:.75rem 1rem;margin:.9rem 0 1.5rem;background:var(--tint,var(--bio-leaf))}
+.art-refer a{font-weight:700}
+.art-refer small{font-size:.9em;color:var(--muted)}
+.web-ref-note{color:var(--muted);line-height:1.55;display:block;margin-block:.38em}
+.foot a{display:inline-block}
+@media(max-width:50rem){.plan-fields{grid-template-columns:repeat(2,minmax(0,1fr));padding:1rem;gap:.68rem}.calendar-table td:first-of-type{width:auto}}
+@media print{.plan-fields,#plan-feedback,.plan-tools,.art-refer{display:none!important}.calendar-table{min-width:0!important;width:100%!important}.calendar-table :is(th,td){font-size:10pt!important}}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="496" viewBox="0 0 820 496" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">Ba mốc tư liệu và một mốc chưa biết</title><desc id="desc">Trục thời gian có dấu hỏi trước năm 2012, bản lưu năm 2012, bài báo năm 2018 và mã danh mục năm 2025.</desc>
+<rect x="0" y="0" width="820" height="496" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">Ba mốc tư liệu và một mốc chưa biết</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Theo dõi cùng một dấu hiệu M trong hồ sơ minh họa.</text>
+<rect x="40" y="110" width="176" height="266" fill="#EFF1F2" rx="10" stroke="none" stroke-width="1" />
+<line x1="216" y1="104" x2="216" y2="387" stroke="#425F71" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 6"/>
+<line x1="49" y1="247" x2="771.98" y2="247.0" stroke="#19374A" stroke-width="3" stroke-linecap="round" />
+<path d="M781 247 L770.0 247.0 L770.0 252.17 Z" fill="#19374A" stroke="#19374A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="117" cy="247" r="27" fill="#FFFFFF" stroke="#425F71" stroke-width="1.8"/>
+<text x="117" y="256" font-weight="600" font-size="28" fill="#425F71" text-anchor="middle">?</text>
+<text x="122" y="140" font-weight="600" font-size="19" fill="#425F71" text-anchor="middle">Trước bản lưu</text>
+<text x="122" y="312" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">Chưa xác định</text>
+<text x="122" y="337" font-weight="600" font-size="18" fill="#425F71" text-anchor="middle">lúc xuất hiện</text>
+<line x1="253" y1="195" x2="253" y2="315" stroke="#006860" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="253" cy="247" r="10" fill="#006860" stroke="#FFFFFF" stroke-width="2.5"/>
+<rect x="230.5" y="134.0" width="145" height="42" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="1.7" />
+<text x="303" y="161.46" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Bản lưu</text>
+<text x="303" y="347" font-weight="600" font-size="27" fill="#006860" text-anchor="middle">2012</text>
+<text x="303" y="376" font-weight="600" font-size="18" fill="#19374A" text-anchor="middle">Đã ghi nhận M</text>
+<line x1="253" y1="194" x2="303" y2="176" stroke="#006860" stroke-width="2" stroke-linecap="round" />
+<line x1="253" y1="314" x2="303" y2="322" stroke="#006860" stroke-width="2" stroke-linecap="round" />
+<line x1="457" y1="195" x2="457" y2="315" stroke="#245699" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="457" cy="247" r="10" fill="#245699" stroke="#FFFFFF" stroke-width="2.5"/>
+<rect x="384.5" y="134.0" width="145" height="42" fill="#E3EDFF" rx="9" stroke="#245699" stroke-width="1.7" />
+<text x="457" y="161.46" font-weight="600" font-size="19" fill="#245699" text-anchor="middle">Bài báo</text>
+<text x="457" y="347" font-weight="600" font-size="27" fill="#245699" text-anchor="middle">2018</text>
+<text x="457" y="376" font-weight="600" font-size="18" fill="#19374A" text-anchor="middle">Công bố dữ liệu</text>
+<line x1="695" y1="195" x2="695" y2="315" stroke="#6A4086" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="695" cy="247" r="10" fill="#6A4086" stroke="#FFFFFF" stroke-width="2.5"/>
+<rect x="622.5" y="134.0" width="145" height="42" fill="#F1E6FA" rx="9" stroke="#6A4086" stroke-width="1.7" />
+<text x="695" y="161.46" font-weight="600" font-size="19" fill="#6A4086" text-anchor="middle">Danh mục</text>
+<text x="695" y="347" font-weight="600" font-size="27" fill="#6A4086" text-anchor="middle">2025</text>
+<text x="695" y="376" font-weight="600" font-size="18" fill="#19374A" text-anchor="middle">M được gán mã</text>
+<rect x="23" y="441" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="469" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Ngày ghi nhận sớm nhất trong hồ sơ có thể muộn hơn sự kiện sinh học.</text></svg>

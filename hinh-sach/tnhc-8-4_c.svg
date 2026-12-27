@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title id="t">Nhận phễu chiết qua ba bộ phận</title><desc id="d">Ba phễu có chung nút và khóa. Hình a thân quả lê chứa hai lớp. Hình b thân dài. Hình c có thêm đường thông bên cạnh thân.</desc>
+<rect x="0" y="0" width="960" height="510" rx="0" fill="#fffdf8" stroke="none" stroke-width="0" />
+<defs><linearGradient id="glass"><stop stop-color="#bad9e2"/><stop offset=".07" stop-color="#e5f8f9"/><stop offset=".15" stop-color="white"/><stop offset=".28" stop-color="#edf9fb"/><stop offset=".72" stop-color="#e0f3f7"/><stop offset=".9" stop-color="#f9ffff"/><stop offset="1" stop-color="#a5c9d5"/></linearGradient><linearGradient id="steel"><stop stop-color="#7791a3"/><stop offset=".18" stop-color="#e7eff0"/><stop offset=".33" stop-color="#f8fbfa"/><stop offset=".72" stop-color="#b6c8cf"/><stop offset="1" stop-color="#8294a1"/></linearGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="#9eb4bf"/><stop offset=".16" stop-color="#f3f9fa"/><stop offset=".48" stop-color="#e5edef"/><stop offset="1" stop-color="#bcced6"/></linearGradient><linearGradient id="aqua" x2=".15" y2="1"><stop stop-color="#bceee4"/><stop offset="1" stop-color="#4aaea6"/></linearGradient><linearGradient id="amber" x2=".15" y2="1"><stop stop-color="#f9ddab"/><stop offset="1" stop-color="#e3a052"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#092939"/><stop offset="1" stop-color="#295162"/></linearGradient><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e6ebf1"/><path d="M-2 2 L2 -2M0 7 L7 0 M5 9L9 5" stroke="#538092" stroke-width="1.6"/></pattern></defs>
+<g transform="translate(203 36) rotate(0) scale(1.14)" >
+<path d="M-11 262V335L10 345V262Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M-17 37V62C-81 73 -107 134 -68 196Q-53 221 -11 262V274H11V262Q53 221 68 196C107 134 81 73 17 62V37Z" fill="url(#glass)" stroke="#183247" stroke-width="3.2" />
+<path d="M-75 155Q-81 129 -67 107 H67Q81 129 75 155Z" fill="#e0e4e8" stroke="#415769" stroke-width="2" />
+<path d="M-75 155H75Q72 190 5 259V274H-5V259Q-72 190 -75 155Z" fill="#bde5f7" stroke="#164f83" stroke-width="2" />
+<ellipse cx="0" cy="107" rx="67" ry="5" fill="#f2f4f5" stroke="#415769" stroke-width="1.6" />
+<ellipse cx="0" cy="155" rx="75" ry="5" fill="#b1e4ee" stroke="#164f83" stroke-width="2" />
+<path d="M-19.5 33l3.12 26h32.76l3.12 -26Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-23.4" y="28" width="46.8" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<rect x="-13" y="12" width="26" height="20" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.7" />
+<rect x="-26" y="1" width="52" height="17" rx="4" fill="url(#steel)" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(0 282) rotate(0) scale(1)" >
+<rect x="-40" y="-10" width="76" height="20" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="3" />
+<rect x="31" y="-19" width="14" height="38" rx="3" fill="#006b66" stroke="#183247" stroke-width="3" />
+<rect x="-45" y="-13" width="11" height="26" rx="4" fill="#415769" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="13" ry="13" fill="url(#steel)" stroke="#183247" stroke-width="2.4" />
+<path d="M-7,0L7,0" fill="none" stroke="#183247" stroke-width="2.6" />
+</g>
+</g>
+<g transform="translate(486 36) rotate(0) scale(1.14)" >
+<path d="M-11 262V335L10 345V262Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M-17 37V65Q-55 68 -55 104V224Q-55 244 -11 262V271H11V262Q55 244 55 224V104Q55 68 17 65V37Z" fill="url(#glass)" stroke="#183247" stroke-width="3.2" />
+<rect x="-49" y="115" width="98" height="57" rx="0" fill="#e0e4e8" stroke="none" stroke-width="0" />
+<path d="M-49 172H49V225Q49 240 5 259V273H-5V259Q-49 240 -49 225Z" fill="#bde5f7" stroke="#164f83" stroke-width="1.9" />
+<path d="M-19.5 33l3.12 26h32.76l3.12 -26Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-23.4" y="28" width="46.8" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<rect x="-13" y="12" width="26" height="20" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.7" />
+<rect x="-26" y="1" width="52" height="17" rx="4" fill="url(#steel)" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(0 282) rotate(0) scale(1)" >
+<rect x="-40" y="-10" width="76" height="20" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="3" />
+<rect x="31" y="-19" width="14" height="38" rx="3" fill="#006b66" stroke="#183247" stroke-width="3" />
+<rect x="-45" y="-13" width="11" height="26" rx="4" fill="#415769" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="13" ry="13" fill="url(#steel)" stroke="#183247" stroke-width="2.4" />
+<path d="M-7,0L7,0" fill="none" stroke="#183247" stroke-width="2.6" />
+</g>
+</g>
+<g transform="translate(781 36) rotate(0) scale(1.14)" >
+<path d="M18 52H72Q86 52 86 68V312Q86 326 72 326H7" fill="none" stroke="#183247" stroke-width="16" />
+<path d="M18 52H72Q86 52 86 68V312Q86 326 72 326H7" fill="none" stroke="#e9f6fa" stroke-width="11" />
+<path d="M-11 262V335L10 345V262Z" fill="url(#glass)" stroke="#183247" stroke-width="3" />
+<path d="M-17 37V65Q-55 68 -55 104V224Q-55 244 -11 262V271H11V262Q55 244 55 224V104Q55 68 17 65V37Z" fill="url(#glass)" stroke="#183247" stroke-width="3.2" />
+<path d="M-19.5 33l3.12 26h32.76l3.12 -26Z" fill="url(#hatch)" stroke="#183247" stroke-width="2.8" />
+<rect x="-23.4" y="28" width="46.8" height="9" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.5" />
+<rect x="-13" y="12" width="26" height="20" rx="2" fill="url(#glass)" stroke="#183247" stroke-width="2.7" />
+<rect x="-26" y="1" width="52" height="17" rx="4" fill="url(#steel)" stroke="#183247" stroke-width="2.7" />
+<g transform="translate(0 282) rotate(0) scale(1)" >
+<rect x="-40" y="-10" width="76" height="20" rx="3" fill="url(#steel)" stroke="#183247" stroke-width="3" />
+<rect x="31" y="-19" width="14" height="38" rx="3" fill="#006b66" stroke="#183247" stroke-width="3" />
+<rect x="-45" y="-13" width="11" height="26" rx="4" fill="#415769" stroke="#183247" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="13" ry="13" fill="url(#steel)" stroke="#183247" stroke-width="2.4" />
+<path d="M-7,0L7,0" fill="none" stroke="#183247" stroke-width="2.6" />
+</g>
+</g>
+<text x="68" y="57" font-size="23" font-weight="600" fill="#006b66" text-anchor="start" >Nút</text>
+<path d="M99 66L127 66L198 55" fill="none" stroke="#006b66" stroke-width="2.4" />
+<ellipse cx="198" cy="55" rx="4.2" ry="4.2" fill="#006b66" stroke="#fff" stroke-width="1.25" />
+<text x="39" y="287" font-size="23" font-weight="600" fill="#164f83" text-anchor="start" >Khoang</text>
+<path d="M88 261L160 195" fill="none" stroke="#164f83" stroke-width="2.4" />
+<ellipse cx="160" cy="195" rx="4.2" ry="4.2" fill="#164f83" stroke="#fff" stroke-width="1.25" />
+<text x="354" y="400" font-size="23" font-weight="600" fill="#006b66" text-anchor="start" >Khóa</text>
+<path d="M399 375L422 357L461 357" fill="none" stroke="#006b66" stroke-width="2.4" />
+<ellipse cx="461" cy="357" rx="4.2" ry="4.2" fill="#006b66" stroke="#fff" stroke-width="1.25" />
+<text x="693" y="158" font-size="23" font-weight="600" fill="#164f83" text-anchor="end" >Ống</text>
+<text x="693" y="187.44" font-size="23" font-weight="600" fill="#164f83" text-anchor="end" >phụ</text>
+<path d="M670 199L670 277L879 277" fill="none" stroke="#164f83" stroke-width="2.4" />
+<ellipse cx="879" cy="277" rx="4.2" ry="4.2" fill="#164f83" stroke="#fff" stroke-width="1.25" />
+<text x="203" y="472" font-size="23" font-weight="700" fill="#183247" text-anchor="middle" >a  ·  Thân quả lê</text>
+<text x="486" y="472" font-size="23" font-weight="700" fill="#183247" text-anchor="middle" >b  ·  Thân dài</text>
+<text x="781" y="472" font-size="23" font-weight="700" fill="#183247" text-anchor="middle" >c  ·  Có ống phụ</text>
+</svg>

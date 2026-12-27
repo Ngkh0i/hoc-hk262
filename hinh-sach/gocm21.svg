@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="536" viewBox="0 0 820 536" role="img" aria-labelledby="name desc" font-family="Segoe UI, Arial, sans-serif"><title id="name">18 kiện hàng có ra khỏi kho?</title><desc id="desc">Hai khung kho có phòng Đông giảm từ 50 xuống 32 và phòng Tây tăng từ 50 lên 68. Bên trái chuyển trong kho, bên phải có hàng ra và vào từ ngoài.</desc>
+<rect x="0" y="0" width="820" height="536" fill="#FFFFFF" rx="8" stroke="none" stroke-width="1" />
+<rect x="21" y="17" width="7" height="57" fill="#006860" rx="3" stroke="none" stroke-width="1" />
+<text x="44" y="40" font-weight="700" font-size="27" fill="#19374A" text-anchor="start">18 kiện hàng có ra khỏi kho?</text>
+<text x="44" y="69" font-weight="450" font-size="19" fill="#425F71" text-anchor="start">Hai hồ sơ cùng tồn đầu và tồn cuối. Đường đứt bao quanh toàn kho.</text>
+<text x="210" y="115" font-weight="600" font-size="22" fill="#006860" text-anchor="middle">A · Chuyển nội bộ</text>
+<rect x="45" y="143" width="330" height="220" fill="none" rx="14" stroke="#19374A" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="56.0" y="215.5" width="126" height="113" fill="#E3EDFF" rx="10" stroke="#245699" stroke-width="1.6" />
+<text x="119" y="264.5" font-weight="650" font-size="20" fill="#245699" text-anchor="middle">Đông</text>
+<text x="119" y="293.5" font-weight="480" font-size="19" fill="#19374A" text-anchor="middle">50 → 32</text>
+<rect x="238.0" y="215.5" width="126" height="113" fill="#FCE5DB" rx="10" stroke="#A53D18" stroke-width="1.6" />
+<text x="301" y="264.5" font-weight="650" font-size="20" fill="#A53D18" text-anchor="middle">Tây</text>
+<text x="301" y="293.5" font-weight="480" font-size="19" fill="#19374A" text-anchor="middle">50 → 68</text>
+<path d="M119 213 V180 H301 V207" fill="none" stroke="#006860" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="301" y1="198" x2="301.0" y2="203.98" stroke="#006860" stroke-width="2.7" stroke-linecap="round" />
+<path d="M301 213 L306.17 207.83 L295.83 202.0 Z" fill="#006860" stroke="#006860" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="184.5" y="164.0" width="51" height="32" fill="#D8F1E7" rx="9" stroke="#006860" stroke-width="1.7" />
+<text x="210" y="186.46" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">18</text>
+<text x="210" y="403" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Đầu kỳ 100 · Cuối kỳ 100</text>
+<text x="210" y="442" font-weight="600" font-size="20" fill="#006860" text-anchor="middle">Qua ranh giới kho 0 kiện</text>
+<text x="610" y="115" font-weight="600" font-size="22" fill="#6A4086" text-anchor="middle">B · Hai chuyến riêng</text>
+<rect x="445" y="185" width="330" height="178" fill="none" rx="14" stroke="#19374A" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="456.0" y="215.5" width="126" height="113" fill="#E3EDFF" rx="10" stroke="#245699" stroke-width="1.6" />
+<text x="519" y="264.5" font-weight="650" font-size="20" fill="#245699" text-anchor="middle">Đông</text>
+<text x="519" y="293.5" font-weight="480" font-size="19" fill="#19374A" text-anchor="middle">50 → 32</text>
+<rect x="638.0" y="215.5" width="126" height="113" fill="#FCE5DB" rx="10" stroke="#A53D18" stroke-width="1.6" />
+<text x="701" y="264.5" font-weight="650" font-size="20" fill="#A53D18" text-anchor="middle">Tây</text>
+<text x="701" y="293.5" font-weight="480" font-size="19" fill="#19374A" text-anchor="middle">50 → 68</text>
+<line x1="519" y1="212" x2="519.0" y2="140.02" stroke="#6A4086" stroke-width="3" stroke-linecap="round" />
+<path d="M519 131 L513.83 136.17 L524.17 142.0 Z" fill="#6A4086" stroke="#6A4086" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="701" y1="131" x2="701.0" y2="202.98" stroke="#6A4086" stroke-width="3" stroke-linecap="round" />
+<path d="M701 212 L706.17 206.83 L695.83 201.0 Z" fill="#6A4086" stroke="#6A4086" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="543" y="162" font-weight="600" font-size="18" fill="#6A4086" text-anchor="start">18 ra</text>
+<text x="682" y="162" font-weight="600" font-size="18" fill="#6A4086" text-anchor="end">18 vào</text>
+<text x="610" y="403" font-weight="600" font-size="21" fill="#19374A" text-anchor="middle">Đầu kỳ 100 · Cuối kỳ 100</text>
+<text x="610" y="442" font-weight="600" font-size="20" fill="#6A4086" text-anchor="middle">18 kiện ra, 18 kiện vào</text>
+<rect x="23" y="481" width="774" height="42" fill="#D8F1E7" rx="8" stroke="none" stroke-width="1" />
+<text x="410.0" y="509" font-weight="600" font-size="19" fill="#006860" text-anchor="middle">Hai tổng cuối giống nhau. Muốn biết dòng qua biên, phải đọc mũi tên.</text></svg>
