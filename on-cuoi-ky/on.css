@@ -25,3 +25,9 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px;fo
 .mk-pic svg{max-width:100%;height:auto;display:block}
 .mk-alt{padding:4px 0}.mk-alt summary{font-size:.88rem;font-weight:540}
 .mk-data{width:100%;font-size:.95rem}.mk-data th[scope=row]{text-align:left}
+
+.lawSwitch{border-left:3px solid var(--accent);background:var(--wash);margin:15px 0;padding:13px 18px;border-radius:0 8px 8px 0}
+.lawSwitch .row{justify-content:space-between;gap:10px;flex-wrap:wrap}.lawSwitch .sub{margin:7px 0 5px!important}
+.lawSwitch a,.law-alt{font-weight:650;color:var(--accent);text-underline-offset:4px}
+.smallfresh{padding:9px 10px;border-radius:7px;background:var(--wash);margin-bottom:11px;font-size:.87rem}
+.smallfresh .pdf{font-size:.78rem}.smalltools{font-size:.92rem}.smalltools .pdfs{display:grid;gap:6px}

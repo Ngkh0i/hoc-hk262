@@ -41,7 +41,43 @@ function answered(v){return typeof v==='number'||typeof v==='string'&&v.trim().l
 function hasMark(c,n){
  const s=state(qkey(c,n));return Object.values(s.p||{}).filter(answered).length
 }
-function stamp(c,sz=56){return '<img class="stamp" alt="" width="'+sz+'" height="'+sz+'" src="../web-assets/nhan/'+c+'.svg">'}
+const extended='SP1007-9';
+const originalCode=c=>c===extended?'SP1007':c;
+const showCode=c=>c===extended?'SP1007 · 9 chương':c;
+function lawSwitch(c,tests=false){
+ if(originalCode(c)!=='SP1007')return '';
+ const nine=c===extended;
+ const other=(nine?'SP1007':extended)+(tests?'/de':'');
+ const pages=window.PHAPLUAT240;
+ return '<div class="lawSwitch"><div class="row"><b>'+(nine?'9 chương · Đề cương HK251':'5 chương · Theo bài giảng đã lưu')+'</b>'+go(other,nine?'Đổi sang 5 chương':'Đổi sang 9 chương →')+'</div>'+
+  note(nine?'Đã làm bản 5 chương? Trong từng đề, mở Hiển thị và chọn 12 câu bổ sung. Điểm phần này được lưu riêng trong đề.':'Bản 9 chương bổ sung Hiến pháp, hành chính, bảo hiểm và kinh doanh. Hai bản có 58 câu chung mỗi đề và lưu điểm độc lập.','sub')+
+  pick('pdf/SP1007-9-240.pdf','In riêng 240 câu bổ sung và lời giải · '+pages.n+' tr.','pdf')+'</div>'
+}
+function helpers(c){
+ let ans=isMc()?pick('pdf/'+c+'-tra-nhanh.pdf','Bảng dò 20 đề · 2 tr.','pdf'):'';
+ return '<details class="source smalltools"><summary>Phiếu in'+(isMc()?' và bảng đáp án':'')+'</summary><div class="pdfs">'+
+ pick('pdf/Phieu-'+cour.nq+'-cau.pdf',isMc()?'Phiếu trả lời 70 câu':'Phiếu tự chấm 30 câu','pdf')+ans+'</div></details>'
+}
+function originalChapters(c,ch){
+ if(c!==extended)return pick('../#'+c+'/'+ch.n,'Bài giảng đầy đủ');
+ const ns=[...new Set(ch.ss.filter(s=>s.base).map(s=>s.base.split('.')[0]))];
+ return ns.length?ns.map(n=>pick('../#SP1007/'+n,'Bài giảng gốc · Ch. '+n)).join(''):go(extended+'/de','Luyện đề 9 chương')
+}
+function extraOnly(){return current===extended&&mode==='de'&&id('filter')?.value==='fresh'}
+function freshBar(){
+ if(current!==extended||mode!=='de')return;
+ const k=extraOnly(),el=id('freshInfo');
+ const sel=displaySet.filter(x=>x.q.fresh).map(stats);
+ let score=sel.filter(o=>o.good).length,done=sel.filter(o=>o.done).length;
+ el.hidden=!k;
+ if(k){
+  const groups=window.PHAPLUAT240.groups[testNum-1],t=getTest(testNum);
+  el.innerHTML='<b>Phần bổ sung &nbsp; · &nbsp; '+done+'/12 đã làm'+(t.hot||t.done?' &nbsp; · &nbsp; '+score+' đúng':'')+'</b><br>'+pick('pdf/SP1007-9-240.pdf#page='+groups.de[0],'In đề · tr. '+groups.de.join('–'),'pdf')+' &nbsp; '+pick('pdf/SP1007-9-240.pdf#page='+groups.giai[0],'Giải · tr. '+groups.giai.join('–'),'pdf');
+ }
+ for(const i of ['grade','finish'])id(i).textContent=k?'Chấm 12 câu bổ sung':'Chấm và xem lời giải'
+}
+
+function stamp(c,sz=56){return '<img class="stamp" alt="" width="'+sz+'" height="'+sz+'" src="../web-assets/nhan/'+originalCode(c)+'.svg">'}
 function pdf(c,type,chapter=0,custom=''){
  const d=courses[c].docs[type];if(!d)return '';
  const group=chapter>0?d.groups.find(t=>t[0]===chapter):null;
@@ -64,11 +100,11 @@ function sourceList(c){
  const d=courses[c];return '<details class="source"><summary>Nguồn và hình thức thi</summary>'+note(d.guide)+'<ul>'+d.source.map(([s,u])=>'<li>'+(u?pick(u,s):esc(s))+'</li>').join('')+'</ul></details>'
 }
 function home(){
- const cards=Object.entries(courses).map(([c,d])=>{
+ const cards=Object.entries(courses).filter(([k])=>k!==extended).map(([c,d])=>{
   const count=Array.from({length:d.nt},(_,i)=>hasMark(c,i+1)).reduce((x,y)=>x+y,0);
   const recent=state(tracker(c)),lab=d.format==='lab';
   return '<article class="course"><div class="row"><div class="grow"><span class="eyebrow">'+c+'     ·     '+(lab?'THÍ NGHIỆM':d.format==='mc'?'TRẮC NGHIỆM':'TỰ LUẬN')+'</span><h2>'+go(c,d.name)+'</h2></div>'+stamp(c,62)+'</div>'+
-    note(d.hook,'focus')+'<div class="sub">'+d.nch+(lab?' phần thực hành':' chương')+' &nbsp; · &nbsp; '+d.nss+' tiểu mục'+(lab?'':' &nbsp; · &nbsp; '+d.nt+' đề × '+d.nq+' câu')+'</div>'+
+    (c==='SP1007'?'<p class="focus">5 chương · '+go(extended,'Mở bản 9 chương theo HK251 →','law-alt')+'</p>':note(d.hook,'focus'))+'<div class="sub">'+d.nch+(lab?' phần thực hành':' chương')+' &nbsp; · &nbsp; '+d.nss+' tiểu mục'+(lab?'':' &nbsp; · &nbsp; '+d.nt+' đề × '+d.nq+' câu')+'</div>'+
     '<div class="actions">'+go(c,recent.id?'Đọc tiếp '+recent.id:'Mở sổ ôn','primary')+(lab?'':go(c+'/de',count?'Làm tiếp · '+num(count)+' câu đã ghi':'Luyện đề','outline'))+'</div>'+
     pdfs(c)+'</article>'
  }).join('');
@@ -78,7 +114,7 @@ function home(){
 }
 function lesson(t,c){return '../#'+c+'/'+t.split('.')[0]}
 function titleSide(c,lower){
- return '<div class="sidehead">'+stamp(c,42)+'<div><div class="eyebrow">'+c+'</div><strong>'+esc(cour.name)+'</strong></div></div>'+lower
+ return '<div class="sidehead">'+stamp(c,42)+'<div><div class="eyebrow">'+showCode(c)+'</div><strong>'+esc(cour.name)+'</strong></div></div>'+lower
 }
 window.esc=esc;
 function table(p){
@@ -104,9 +140,9 @@ function sprint(c,b){
 function reading(c,b){
  const lab=isLab(),tr=state(tracker(c));
  const menu=b.map(d=>'<div class="chapterlink" data-c="'+d.n+'"><button class="chapbtn" data-jump="c'+d.n+'">'+esc(d.title.match(/^(Bài |Mở đầu)/)?d.title:d.n+'. '+d.title)+'</button><div class="sublinks">'+d.ss.map(s=>'<button data-jump="s'+s.id+'">'+esc(s.id+'  '+s.title)+'</button>').join('')+'</div></div>').join('');
- const left=titleSide(c,'<div class="actions">'+(lab?'':go(c+'/de','Luyện '+cour.nt+' đề','primary'))+A('../#'+c,'Bài giảng','outline')+'</div>'+pdfs(c,0,true)+'<div id="where" class="sub" role="status">Mục lục</div><button type="button" class="chapbtn quicklink" data-fast="sprint">Ôn gấp theo '+(lab?'buổi':'chương')+' ↑</button><div class="navchap">'+menu+'</div>');
- const right='<header class="chaptertitle"><span class="eyebrow">'+(lab?'SỔ ÔN THÍ NGHIỆM':'SỔ ÔN CUỐI KỲ')+' &nbsp; / &nbsp; '+cour.nss+' TIỂU MỤC</span><h1>'+esc(cour.name)+'</h1>'+note(cour.hint,'lead')+note(cour.guide,'sub')+(lab?note(window.CKNOTE.lab,'sub'):'' )+sourceList(c)+'</header>'+sprint(c,b)+
-  b.map(ch=>'<section class="chapter"><header class="chhead needle" id="c'+ch.n+'" data-id="" data-ch="'+ch.n+'"><div class="eyebrow">'+(lab?'THỰC HÀNH':'CHƯƠNG '+pad(ch.n))+'</div><h2>'+esc(ch.title)+'</h2><div class="actions">'+pick('../#'+c+'/'+ch.n,'Bài giảng đầy đủ')+pdf(c,'so',ch.n,'Bản in')+'</div></header>'+
+ const left=titleSide(c,'<div class="actions">'+(lab?'':go(c+'/de','Luyện '+cour.nt+' đề','primary'))+A('../#'+originalCode(c),'Bài giảng','outline')+'</div>'+pdfs(c,0,true)+'<div id="where" class="sub" role="status">Mục lục</div><button type="button" class="chapbtn quicklink" data-fast="sprint">Ôn gấp theo '+(lab?'buổi':'chương')+' ↑</button><div class="navchap">'+menu+'</div>');
+ const right='<header class="chaptertitle"><span class="eyebrow">'+(lab?'SỔ ÔN THÍ NGHIỆM':'SỔ ÔN CUỐI KỲ')+' &nbsp; / &nbsp; '+cour.nss+' TIỂU MỤC</span><h1>'+esc(cour.name)+'</h1>'+lawSwitch(c)+note(cour.hint,'lead')+note(cour.guide,'sub')+(lab?note(window.CKNOTE.lab,'sub'):'' )+sourceList(c)+'</header>'+sprint(c,b)+
+  b.map(ch=>'<section class="chapter"><header class="chhead needle" id="c'+ch.n+'" data-id="" data-ch="'+ch.n+'"><div class="eyebrow">'+(lab?'THỰC HÀNH':'CHƯƠNG '+pad(ch.n))+'</div><h2>'+esc(ch.title)+'</h2><div class="actions">'+originalChapters(c,ch)+pdf(c,'so',ch.n,'Bản in')+'</div></header>'+
   (lab?labPage(c,ch.lab):'')+ch.ss.map(s=>'<section class="unit needle" id="s'+s.id+'" data-id="'+s.id+'" data-ch="'+ch.n+'"><h3><span>'+s.id+'</span>'+esc(s.title)+'</h3><p class="formula">'+esc(s.key)+'</p><dl>'+s.concept.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl><p><strong>Dấu hiệu phân biệt</strong> &nbsp; '+esc(s.care)+'</p><aside class="recall"><h4>'+esc(s.test[0])+'</h4><details><summary>Xem lời giải ngắn</summary>'+note(s.test[1])+'<p class="sub">Dễ nhầm với nhận định “'+esc(s.sample[0])+'”. '+esc(s.sample[1])+'</p></details></aside></section>').join('')+
   (lab?'':example(ch.example))+'</section>').join('')+
   '<div class="actions">'+(lab?pdf(c,'so'):go(c+'/de','Chuyển sang luyện đề →','primary'))+go('','Chọn môn khác')+'</div>';
@@ -145,8 +181,8 @@ function overview(c,b){
   }
   cards+='</div></section>'
  }
- const menu=titleSide(c,'<div class="actions">'+go(c,'Mở sổ ôn','primary')+A('../#mock/'+c,'40 đề nền','outline')+'</div><h4>In cả tập</h4>'+pdfs(c)+note('Chọn riêng khoảng trang hiển thị ở từng đề khi mở hộp thoại in.','sub')+sourceList(c));
- return '<div class="layout"><aside class="rail">'+menu+'</aside><article class="reader"><div class="chaptertitle"><span class="eyebrow">'+c+' &nbsp; / &nbsp; '+d.nt+' ĐỀ × '+per+' CÂU</span><h1>'+esc(d.label)+'</h1>'+note(d.guide,'lead')+note(isMc()?window.CKNOTE.mc:window.CKNOTE.wr)+note(window.CKNOTE.source,'sub')+'</div>'+cards+'</article></div>'
+ const menu=titleSide(c,'<div class="actions">'+go(c,'Mở sổ ôn','primary')+A('../#mock/'+originalCode(c),'40 đề nền','outline')+'</div><h4>In cả tập</h4>'+pdfs(c)+helpers(c)+note('Chọn riêng khoảng trang hiển thị ở từng đề khi mở hộp thoại in.','sub')+sourceList(c));
+ return '<div class="layout"><aside class="rail">'+menu+'</aside><article class="reader"><div class="chaptertitle"><span class="eyebrow">'+showCode(c)+' &nbsp; / &nbsp; '+d.nt+' ĐỀ × '+per+' CÂU</span><h1>'+esc(d.label)+'</h1>'+lawSwitch(c,true)+note(d.guide,'lead')+note(isMc()?window.CKNOTE.mc:window.CKNOTE.wr)+note(window.CKNOTE.source,'sub')+'</div>'+cards+'</article></div>'
 }
 
 function qItem(rec,pos){
@@ -158,8 +194,8 @@ function qItem(rec,pos){
  '<dl>'+q.sol.map(([l,t])=>'<div><dt>'+esc(l)+'</dt><dd>'+esc(t)+'</dd></div>').join('')+'</dl>'+grade+
  '<div class="crumbs"><span>Ôn lại</span>'+q.refs.map(ref=>pick('./#'+current+'/s/'+ref,ref)).join('')+
  (q.src?'<span>Tình huống gốc &nbsp; '+q.src.map(([m,i])=>'Đề '+pad(m)+' câu '+pad(i)).join(' · ')+'</span>':'')+'</div>';
- return '<section class="question" id="qa'+pos+'" data-idx="'+pos+'"><div class="row"><div><span class="eyebrow">'+(mode==='nhom'?'ĐỀ '+pad(n)+' &nbsp; / &nbsp; ':'')+'CÂU '+pad(j+1)+'</span><span class="tag">'+esc(q.tag)+'</span></div><button data-pin aria-pressed="'+!!chosen+'" aria-label="Đánh dấu câu '+(j+1)+'">'+(chosen?'★ Đã đánh dấu':'☆ Đánh dấu')+'</button></div>'+
- q.p.map(table).join('')+(q.ask?'<p class="ask">'+esc(q.ask)+'</p>':'')+answer+'<details class="solution" '+(s.done?'open':'')+'><summary>'+(isMc()?'Đối chiếu lời giải':'Xem bài mẫu và tự chấm')+'</summary><div class="explain">'+sol+'</div></details></section>'
+ return '<section class="question" id="qa'+pos+'" data-idx="'+pos+'"><div class="row"><div><span class="eyebrow">'+(mode==='nhom'?'ĐỀ '+pad(n)+' &nbsp; / &nbsp; ':'')+'CÂU '+pad(j+1)+'</span><span class="tag">'+(q.fresh?'* Bổ sung · ':'')+esc(q.tag)+'</span></div><button data-pin aria-pressed="'+!!chosen+'" aria-label="Đánh dấu câu '+(j+1)+'">'+(chosen?'★ Đã đánh dấu':'☆ Đánh dấu')+'</button></div>'+
+ q.p.map(table).join('')+(q.ask?'<p class="ask">'+esc(q.ask)+'</p>':'')+answer+'<details class="solution" '+(s.done||q.fresh&&s.hot?'open':'')+'><summary>'+(isMc()?'Đối chiếu lời giải':'Xem bài mẫu và tự chấm')+'</summary><div class="explain">'+sol+'</div></details></section>'
 }
 function paper(c,b,all,n,chap){
  const group=mode==='nhom';questions=all;testNum=n;
@@ -172,14 +208,14 @@ function paper(c,b,all,n,chap){
  const left=titleSide(c,go(c+'/de','← Danh sách đề','back')+
   (group?'<label class="label">Chương cần ôn<select id="chapter">'+b.map(obj=>'<option value="'+obj.n+'" '+(obj.n===chap?'selected':'')+'>'+esc(obj.n+'. '+obj.title)+'</option>').join('')+'</select></label>':'')+
   '<div class="panel"><div id="score"></div><progress id="prog" max="'+displaySet.length+'" value="0"></progress><div id="saved" class="sub" role="status"></div></div>'+
-  '<label class="label">Hiển thị<select id="filter"><option value="all">Tất cả câu</option><option value="missing">Chưa trả lời</option><option value="pin">Đã đánh dấu</option><option value="wrong">'+(isMc()?'Cần làm lại sau khi chấm':'Tự chấm dưới 3 điểm')+'</option></select></label>'+
-  '<div id="grid">'+displaySet.map((v,p)=>'<button data-jump="qa'+p+'" title="Đề '+v.n+', câu '+(v.j+1)+'">'+(group?v.n+'·'+(v.j+1):v.j+1)+'</button>').join('')+'</div>'+
+  '<label class="label">Hiển thị<select id="filter"><option value="all">Tất cả câu</option>'+(c===extended&&!group?'<option value="fresh">12 câu bổ sung</option>':'')+'<option value="missing">Chưa trả lời</option><option value="pin">Đã đánh dấu</option><option value="wrong">'+(isMc()?'Cần làm lại sau khi chấm':'Tự chấm dưới 3 điểm')+'</option></select></label>'+
+  (c===extended&&!group?'<div class="smallfresh" id="freshInfo" hidden></div>':'')+'<div id="grid">'+displaySet.map((v,p)=>'<button data-jump="qa'+p+'" title="Đề '+v.n+', câu '+(v.j+1)+'">'+(group?v.n+'·'+(v.j+1):v.j+1)+'</button>').join('')+'</div>'+
   '<button class="primary full" id="grade">'+(isMc()?'Chấm và xem lời giải':'Mở bài mẫu để tự chấm')+'</button>'+
   '<div class="actions"><button id="saveCopy" class="quiet">Tải bản làm</button><button class="quiet" id="closeAll">Thu lời giải</button></div>'+
   (group?'':pdfs(c,n)));
  const right='<div class="paperhead"><div class="eyebrow">'+esc(cour.label)+' &nbsp; / &nbsp; '+displaySet.length+' CÂU</div><h1>'+title+'</h1>'+
  (group?note(b[chap-1].title,'lead')+note('Đang ôn ngược theo chương từ đề '+pad(n*5-4)+' đến '+pad(n*5)+'. Câu liên chương có thể xuất hiện ở nhiều chương. Câu trả lời và điểm tự chấm được dùng chung với đề gốc.','sub'):note(isMc()?window.CKNOTE.mc:window.CKNOTE.wr,'sub'))+
- '<div id="notice" role="status"></div></div>'+
+ (c===extended&&!group?note('Các câu có dấu * là 12 câu thay mới. Dùng mục Hiển thị bên trái để làm và chấm riêng phần bổ sung.','sub'):'')+'<div id="notice" role="status"></div></div>'+
  displaySet.map(qItem).join('')+'<div id="empty" hidden>Không có câu nào khớp bộ lọc. Đổi sang Tất cả câu để tiếp tục.</div>'+
  '<div class="after"><button id="finish" class="primary">'+(isMc()?'Chấm bài':'Xem hướng dẫn tự chấm')+'</button>'+
  ((!group&&n<cour.nt)?go(c+'/de/'+(n+1),'Đề kế tiếp →'):go(c+'/de','Về danh sách đề'))+'</div>';
@@ -187,7 +223,7 @@ function paper(c,b,all,n,chap){
 }
 function stats(v){
  const {n,j,q}=v,s=getTest(n),done=answered(s.p[j]);
- const checked=isMc()?s.done||fold:typeof s.grade[j]==='number';
+ const checked=isMc()?s.done||fold||(q.fresh&&s.hot):typeof s.grade[j]==='number';
  const good=isMc()?s.p[j]===q.ans:s.grade[j]===3;
  return {done,checked,good,pin:!!s.pin[j],mark:checked?(isMc()?(good?1:0):s.grade[j]):0}
 }
@@ -200,7 +236,7 @@ function summary(applyFilter=false){
  for(const [p,x]of list.entries()){
   const section=id('qa'+p),btn=id('grid').children[p];
   btn.className=(x.checked?(x.good?'good':'retry'):x.done?'done':'')+(x.pin?' pinned':'');
-  if(applyFilter){const ok=f==='all'||(f==='missing'&&!x.done)||(f==='pin'&&x.pin)||(f==='wrong'&&x.checked&&!x.good);
+  if(applyFilter){const ok=f==='all'||(f==='fresh'&&displaySet[p].q.fresh)||(f==='missing'&&!x.done)||(f==='pin'&&x.pin)||(f==='wrong'&&x.checked&&!x.good);
    section.hidden=!ok;btn.hidden=!ok}
   if(!section.hidden)visible++;
   if(isMc()){
@@ -208,7 +244,7 @@ function summary(applyFilter=false){
    if(x.checked)section.querySelectorAll('.choices label').forEach((l,i)=>{l.classList.toggle('right',displaySet[p].q.ans===i);l.classList.toggle('rejected',l.querySelector('input').checked&&i!==displaySet[p].q.ans)})
   }
  }
- id('empty').hidden=visible!==0
+ id('empty').hidden=visible!==0;freshBar()
 }
 function holdChanges(){
   freeze=true;error('Có bản mới từ thẻ hoặc máy khác. Đã tạm dừng ghi để giữ cả hai bản. Tải bản làm nếu cần rồi tải lại trang.');
@@ -227,6 +263,14 @@ function saveOne(n,j){
 }
 function gradeAll(){
  if(freeze)return;
+ if(extraOnly()){
+  getTest(testNum).hot=true;saveOne(testNum);if(freeze)return;
+  summary(true);
+  for(let p=0;p<displaySet.length;p++)if(displaySet[p].q.fresh)id('qa'+p).querySelector('details.solution').open=true;
+  const stats12=displaySet.filter(v=>v.q.fresh).map(stats);
+  id('notice').textContent='Phần bổ sung có '+stats12.filter(o=>o.good).length+'/12 câu đúng, '+stats12.filter(o=>!o.done).length+' câu trống. Điểm cả đề chỉ tính khi bạn chấm đủ bộ.';
+  id('notice').scrollIntoView({block:'start'});return
+ }
  fold=true;
  if(mode==='de'&&isMc()){
   getTest(testNum).done=true;saveOne(testNum);
@@ -238,12 +282,12 @@ function gradeAll(){
  id('notice').scrollIntoView({block:'start'})
 }
 function bindPaper(n,focus){
- id('filter').onchange=()=>{summary(true);const el=host.querySelector('.question:not([hidden])');(el||id('empty')).scrollIntoView({block:'start'})};
+ id('filter').onchange=()=>{id('notice').textContent='';summary(true);const el=host.querySelector('.question:not([hidden])');(el||id('empty')).scrollIntoView({block:'start'})};
  if(id('chapter'))id('chapter').onchange=e=>location.hash=current+'/nhom/'+n+'/'+e.target.value;
  id('grade').onclick=id('finish').onclick=gradeAll;
  id('closeAll').onclick=()=>{host.querySelectorAll('.solution').forEach(x=>x.open=false)};
  id('saveCopy').onclick=()=>{
-  const lst=displaySet.map(v=>{const s=getTest(v.n),hit=s.p[v.j];return 'Đề '+v.n+' · Câu '+(v.j+1)+'\n'+v.q.p.map(p=>p.p+(p.cap?'\n'+p.cap:'')+(p.tbl?'\n'+p.tbl.map(u=>u.join('  |  ')).join('\n'):'')).join('\n')+'\n'+v.q.ask+'\n'+(isMc()?v.q.o.map((x,i)=>'ABCD'[i]+'. '+x).join('\n')+'\n':'')+'Bài làm  '+(answered(hit)?(isMc()?'ABCD'[hit]:hit):'—')+(!isMc()&&s.grade[v.j]!==undefined?'\nTự chấm  '+s.grade[v.j]+'/3':'')});
+  const lst=displaySet.filter(v=>!extraOnly()||v.q.fresh).map(v=>{const s=getTest(v.n),hit=s.p[v.j];return 'Đề '+v.n+' · Câu '+(v.j+1)+'\n'+v.q.p.map(p=>p.p+(p.cap?'\n'+p.cap:'')+(p.tbl?'\n'+p.tbl.map(u=>u.join('  |  ')).join('\n'):'')).join('\n')+'\n'+v.q.ask+'\n'+(isMc()?v.q.o.map((x,i)=>'ABCD'[i]+'. '+x).join('\n')+'\n':'')+'Bài làm  '+(answered(hit)?(isMc()?'ABCD'[hit]:hit):'—')+(!isMc()&&s.grade[v.j]!==undefined?'\nTự chấm  '+s.grade[v.j]+'/3':'')});
   const u=URL.createObjectURL(new Blob(['\uFEFF'+cour.name+' · HK262\n\n'+lst.join('\n\n')],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=u;link.download=current+'-'+mode+'-'+n+(id('chapter')?'-C'+id('chapter').value:'')+'.txt';link.click();setTimeout(()=>URL.revokeObjectURL(u),5000)
  };
  summary(true);
@@ -298,12 +342,12 @@ async function render(){
  try{
   if(!current){document.title='Ôn cuối kỳ · HK262';host.innerHTML=home();return}
   cour=courses[c];
-  document.title=c+' · '+cour.name+' · Ôn cuối kỳ';
-  id('breadcrumb').innerHTML=go(c,c)+'<span>/</span>'+A('../#'+c,'Bài giảng')+(cour.nt?' <span>/</span> '+go(c+'/de','Bộ đề'):'');
+  document.title=originalCode(c)+' · '+cour.name+' · Ôn cuối kỳ';
+  id('breadcrumb').innerHTML=go(c,showCode(c))+'<span>/</span>'+A('../#'+originalCode(c),'Bài giảng')+(cour.nt?' <span>/</span> '+go(c+'/de','Bộ đề'):'');
   const test=cour.nt&&((mode==='de'&&n>=1&&n<=cour.nt)||(mode==='nhom'&&n>=1&&n<=cour.nt/5&&t>=1&&t<=cour.nch));
   host.innerHTML='<p>Đang mở '+esc(c)+'…</p>';
   const [b,all]=await Promise.all([load(c,'book'),test?load(c,'exams'):null]);
-  if(seq!==renderSeq)return;
+  if(seq!==renderSeq)return;window.ONSACH=b;if(all)window.ONDE=all;
   if(test){host.innerHTML=paper(c,b,all,n,t);bindPaper(n,mode==='de'&&t>=1&&t<=cour.nq?t:0)}
   else if(cour.nt&&mode==='de'){host.innerHTML=overview(c,b)}
   else{host.innerHTML=reading(c,b);if(mode==='gap')id('sprint').open=true;observeReader(b,mode==='gap'?'sprint':mode==='s'?'s'+num1:mode==='chuong'?'c'+n:state(tracker(c)).at)}
