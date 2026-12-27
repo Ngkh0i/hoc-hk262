@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Từ nhãn hóa chất đến bản ghi có thể kiểm tra</title><rect width="500" height="128" fill="#fff"/>
+<rect x="20" y="29" width="67" height="82" fill="#e0f0eb" stroke="#086457"/>
+<rect x="38" y="13" width="31" height="16" fill="#fbecdc" stroke="#a74624"/>
+<rect x="28" y="51" width="51" height="37" fill="#ffffff" stroke="#475e68"/>
+<text x="53" y="66" fill="#086457" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">Mã X</text>
+<text x="53" y="80" fill="#1d3436" font-family="Arial,sans-serif" font-size="8.6" font-weight="400" text-anchor="middle">nồng độ</text>
+<line x1="95" y1="64" x2="128" y2="64" stroke="#086457" stroke-width="1.3"/>
+<line x1="128" y1="64" x2="122.546" y2="66.5012" stroke="#086457" stroke-width="1.3"/>
+<line x1="128" y1="64" x2="122.546" y2="61.4988" stroke="#086457" stroke-width="1.3"/>
+<rect x="135" y="16" width="128" height="95" fill="#ffffff" stroke="#475e68"/>
+<text x="199" y="32" fill="#086457" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">Phiếu SDS</text>
+<text x="147" y="48" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">2   Mối nguy</text>
+<text x="147" y="64" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">4   Sơ cứu</text>
+<text x="147" y="80" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">8   Phơi nhiễm</text>
+<text x="147" y="96" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">10  Tương thích</text>
+<line x1="310" y1="14" x2="310" y2="113" stroke="#adc0bd" stroke-width="0.9"/>
+<text x="323" y="26" fill="#086457" font-family="Arial,sans-serif" font-size="10.4" font-weight="700" text-anchor="start">Đúng tài liệu, đúng mẫu</text>
+<text x="323" y="48" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Mã lọ khớp với hồ sơ.</text>
+<text x="323" y="65" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Dạng chất và nồng độ khớp.</text>
+<text x="323" y="82" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Xem biện pháp kiểm soát.</text>
+<text x="323" y="99" fill="#a74624" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Không rõ nhãn thì dừng.</text>
+</svg>

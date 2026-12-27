@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Từ thời gian chắn cổng đến gia tốc</title><rect width="500" height="128" fill="#fff"/>
+<rect x="20" y="82" width="270" height="10" fill="#e0f0eb" stroke="#adc0bd"/>
+<rect x="65" y="54" width="62" height="22" fill="#fbecdc" stroke="#a74624"/>
+<rect x="79" y="32" width="33" height="22" fill="#e0f0eb" stroke="#086457"/>
+<line x1="101" y1="31" x2="101" y2="34.25" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="37.25" x2="101" y2="40.5" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="43.5" x2="101" y2="46.75" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="49.75" x2="101" y2="53" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="56" x2="101" y2="59.25" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="62.25" x2="101" y2="65.5" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="68.5" x2="101" y2="71.75" stroke="#086457" stroke-width="0.8"/>
+<line x1="101" y1="74.75" x2="101" y2="78" stroke="#086457" stroke-width="0.8"/>
+<rect x="91" y="23" width="20" height="8" fill="#086457" stroke="#086457"/>
+<line x1="240" y1="31" x2="240" y2="34.25" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="37.25" x2="240" y2="40.5" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="43.5" x2="240" y2="46.75" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="49.75" x2="240" y2="53" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="56" x2="240" y2="59.25" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="62.25" x2="240" y2="65.5" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="68.5" x2="240" y2="71.75" stroke="#086457" stroke-width="0.8"/>
+<line x1="240" y1="74.75" x2="240" y2="78" stroke="#086457" stroke-width="0.8"/>
+<rect x="230" y="23" width="20" height="8" fill="#086457" stroke="#086457"/>
+<line x1="143" y1="63" x2="207" y2="63" stroke="#086457" stroke-width="1.3"/>
+<line x1="207" y1="63" x2="201.546" y2="65.5012" stroke="#086457" stroke-width="1.3"/>
+<line x1="207" y1="63" x2="201.546" y2="60.4988" stroke="#086457" stroke-width="1.3"/>
+<text x="175" y="56" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="400" text-anchor="middle">v</text>
+<text x="101" y="17" fill="#1d3436" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="middle">Cổng 1</text>
+<text x="240" y="17" fill="#1d3436" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="middle">Cổng 2</text>
+<circle cx="77" cy="79" r="4" fill="#1d3436" stroke="#1d3436"/>
+<circle cx="115" cy="79" r="4" fill="#1d3436" stroke="#1d3436"/>
+<line x1="101" y1="104" x2="240" y2="104" stroke="#2b597d" stroke-width="1.3"/>
+<line x1="240" y1="104" x2="234.546" y2="106.501" stroke="#2b597d" stroke-width="1.3"/>
+<line x1="240" y1="104" x2="234.546" y2="101.499" stroke="#2b597d" stroke-width="1.3"/>
+<line x1="240" y1="104" x2="101" y2="104" stroke="#2b597d" stroke-width="1.3"/>
+<line x1="101" y1="104" x2="106.454" y2="101.499" stroke="#2b597d" stroke-width="1.3"/>
+<line x1="101" y1="104" x2="106.454" y2="106.501" stroke="#2b597d" stroke-width="1.3"/>
+<text x="170" y="119" fill="#1d3436" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="middle">Khoảng giữa hai cổng</text>
+<line x1="310" y1="14" x2="310" y2="113" stroke="#adc0bd" stroke-width="0.9"/>
+<text x="323" y="26" fill="#086457" font-family="Arial,sans-serif" font-size="10.4" font-weight="700" text-anchor="start">Hai độ dài khác nhau</text>
+<text x="323" y="48" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Tấm chắn đi ngang cổng.</text>
+<text x="323" y="65" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">v gần đúng bằng ℓ/τ.</text>
+<text x="323" y="82" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Gia tốc từ hai lần đo v.</text>
+<text x="323" y="99" fill="#a74624" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">ℓ là chiều dài tấm chắn.</text>
+</svg>

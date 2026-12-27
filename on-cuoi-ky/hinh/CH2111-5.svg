@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Ester hóa Fischer và ba đại lượng hay bị đánh đồng</title><rect width="500" height="128" fill="#fff"/>
+<text x="245" y="20" fill="#1d3436" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">Ranh giới giữa phần acyl và phần ethoxy</text>
+<rect x="118" y="38" width="130" height="38" fill="#e0f0eb" stroke="#086457"/>
+<rect x="248" y="38" width="130" height="38" fill="#fbecdc" stroke="#a74624"/>
+<text x="185" y="62" fill="#086457" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">CH₃–C(=O)–</text>
+<text x="311" y="62" fill="#a74624" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">O–CH₂–CH₃</text>
+<line x1="183" y1="76" x2="183" y2="88" stroke="#086457" stroke-width="1.3"/>
+<line x1="315" y1="76" x2="315" y2="88" stroke="#a74624" stroke-width="1.3"/>
+<text x="183" y="100" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Phần acyl</text>
+<text x="315" y="100" fill="#a74624" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Phần từ alcohol</text>
+<text x="248" y="119" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="middle">Một nhóm ester, hai nguồn đóng góp trong mô hình Fischer</text>
+</svg>

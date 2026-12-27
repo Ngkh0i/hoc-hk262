@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Đặt đồng hồ đúng đại lượng cần quan sát</title><rect width="500" height="128" fill="#fff"/>
+<line x1="55" y1="32" x2="99" y2="32" stroke="#1d3436" stroke-width="1.6"/>
+<circle cx="112" cy="32" r="13" fill="#ffffff" stroke="#086457"/>
+<text x="112" y="36" fill="#086457" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<line x1="125" y1="32" x2="171" y2="32" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="171" y1="32" x2="171" y2="101" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="171" y1="101" x2="55" y2="101" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="55" y1="101" x2="55" y2="70" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="55" y1="32" x2="55" y2="62" stroke="#1d3436" stroke-width="1.3"/>
+<line x1="41" y1="62" x2="69" y2="62" stroke="#a74624" stroke-width="2"/>
+<line x1="47" y1="70" x2="63" y2="70" stroke="#a74624" stroke-width="2"/>
+<rect x="161" y="48" width="20" height="37" fill="#e0f0eb" stroke="#086457"/>
+<text x="171" y="70" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">R</text>
+<line x1="171" y1="32" x2="239" y2="32" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="239" y1="32" x2="239" y2="53" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="171" y1="101" x2="239" y2="101" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="239" y1="101" x2="239" y2="79" stroke="#1d3436" stroke-width="1.6"/>
+<circle cx="239" cy="66" r="13" fill="#ffffff" stroke="#086457"/>
+<text x="239" y="70" fill="#086457" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">V</text>
+<circle cx="171" cy="32" r="2.6" fill="#086457" stroke="#086457"/>
+<circle cx="171" cy="101" r="2.6" fill="#086457" stroke="#086457"/>
+<text x="149" y="117" fill="#1d3436" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="middle">Sơ đồ nút để đọc nguyên lý</text>
+<line x1="310" y1="14" x2="310" y2="113" stroke="#adc0bd" stroke-width="0.9"/>
+<text x="323" y="26" fill="#086457" font-family="Arial,sans-serif" font-size="10.4" font-weight="700" text-anchor="start">Mạch minh họa DC</text>
+<text x="323" y="48" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">A đo dòng tổng ở nhánh chính.</text>
+<text x="323" y="65" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">V nối giữa hai đầu R.</text>
+<text x="323" y="82" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">V thực có điện trở hữu hạn.</text>
+<text x="323" y="99" fill="#a74624" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Đọc sơ đồ khi đã ngắt nguồn.</text>
+</svg>

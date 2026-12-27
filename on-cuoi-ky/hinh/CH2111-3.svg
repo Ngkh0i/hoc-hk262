@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Vì sao aspirin vẫn còn nhóm acid nhưng mất OH phenol tự do?</title><rect width="500" height="128" fill="#fff"/>
+<text x="245" y="18" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Theo dõi nhóm OH gắn trực tiếp với vòng</text>
+<line x1="143" y1="70" x2="130" y2="92.5167" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="130" y1="92.5167" x2="104" y2="92.5167" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="104" y1="92.5167" x2="91" y2="70" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="91" y1="70" x2="104" y2="47.4833" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="104" y1="47.4833" x2="130" y2="47.4833" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="130" y1="47.4833" x2="143" y2="70" stroke="#1d3436" stroke-width="1.6"/>
+<circle cx="117" cy="70" r="13" fill="#ffffff" stroke="#475e68"/>
+<line x1="130" y1="47.5" x2="142" y2="30" stroke="#086457" stroke-width="1.3"/>
+<text x="148" y="32" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="start">COOH</text>
+<line x1="143" y1="70" x2="160" y2="70" stroke="#a74624" stroke-width="1.3"/>
+<text x="164" y="74" fill="#a74624" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="start">OH</text>
+<line x1="369" y1="70" x2="356" y2="92.5167" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="356" y1="92.5167" x2="330" y2="92.5167" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="330" y1="92.5167" x2="317" y2="70" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="317" y1="70" x2="330" y2="47.4833" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="330" y1="47.4833" x2="356" y2="47.4833" stroke="#1d3436" stroke-width="1.6"/>
+<line x1="356" y1="47.4833" x2="369" y2="70" stroke="#1d3436" stroke-width="1.6"/>
+<circle cx="343" cy="70" r="13" fill="#ffffff" stroke="#475e68"/>
+<line x1="356" y1="47.5" x2="368" y2="30" stroke="#086457" stroke-width="1.3"/>
+<text x="374" y="32" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="start">COOH</text>
+<line x1="369" y1="70" x2="386" y2="70" stroke="#a74624" stroke-width="1.3"/>
+<text x="390" y="74" fill="#a74624" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="start">O–C(=O)–CH₃</text>
+<line x1="213" y1="69" x2="283" y2="69" stroke="#086457" stroke-width="1.3"/>
+<line x1="283" y1="69" x2="277.546" y2="71.5012" stroke="#086457" stroke-width="1.3"/>
+<line x1="283" y1="69" x2="277.546" y2="66.4988" stroke="#086457" stroke-width="1.3"/>
+<text x="246" y="58" fill="#086457" font-family="Arial,sans-serif" font-size="9" font-weight="400" text-anchor="middle">acetyl hóa</text>
+<text x="117" y="115" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Acid salicylic</text>
+<text x="343" y="115" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Aspirin</text>
+</svg>

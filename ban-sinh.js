@@ -18,7 +18,7 @@ function readerHeader(c){
  if(!nav)return;
  oldTop??=nav.innerHTML;
  const item=(dst,full,short,css='')=>'<a href="#'+esc(dst)+'" class="course-nav-item '+css+'" aria-label="'+esc(full)+'" title="'+esc(full)+'"><span class="nav-full">'+esc(full)+'</span><span aria-hidden="true" class="nav-short">'+esc(short)+'</span></a>';
- nav.innerHTML=c?item(c,tname(c),c,'reader-title')+item('tay/'+c,'Sổ tay môn học','Sổ tay')+item('tra/'+c,'Kho kiến thức','Tra cứu')+item('tien-do/'+c,'Tiến độ ôn tập','Tiến độ'):oldTop;
+ nav.innerHTML=c?item(c,tname(c),c,'reader-title')+item('tay/'+c,'Sổ tay môn học','Sổ tay')+item('tra/'+c,'Kho kiến thức','Tra cứu')+'<a class="course-nav-item" href="on-cuoi-ky/#'+esc(c)+'">Ôn cuối kỳ</a>'+item('tien-do/'+c,'Tiến độ ôn tập','Tiến độ'):oldTop;
  if(name)name.textContent=c?'Hôm nay học gì?':'Sổ tay HK262'
 }
 function detachReader(){

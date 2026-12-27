@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img"><title>Dùng hai mối nối để đọc nhiệt độ</title><rect width="500" height="128" fill="#fff"/>
+<line x1="45" y1="98" x2="275" y2="98" stroke="#475e68" stroke-width="1.3"/>
+<line x1="275" y1="98" x2="269.546" y2="100.501" stroke="#475e68" stroke-width="1.3"/>
+<line x1="275" y1="98" x2="269.546" y2="95.4988" stroke="#475e68" stroke-width="1.3"/>
+<line x1="45" y1="98" x2="45" y2="13" stroke="#475e68" stroke-width="1.3"/>
+<line x1="45" y1="13" x2="47.5012" y2="18.4538" stroke="#475e68" stroke-width="1.3"/>
+<line x1="45" y1="13" x2="42.4988" y2="18.4538" stroke="#475e68" stroke-width="1.3"/>
+<line x1="45" y1="85" x2="249" y2="24" stroke="#086457" stroke-width="2.1"/>
+<circle cx="105" cy="67" r="2.6" fill="#086457" stroke="#086457"/>
+<circle cx="225" cy="31" r="2.6" fill="#086457" stroke="#086457"/>
+<line x1="105" y1="67" x2="105" y2="70.224" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="105" y1="73.2" x2="105" y2="76.424" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="105" y1="79.4" x2="105" y2="82.624" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="105" y1="85.6" x2="105" y2="88.824" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="105" y1="91.8" x2="105" y2="95.024" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="45" y1="67" x2="48.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="51" y1="67" x2="54.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="57" y1="67" x2="60.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="63" y1="67" x2="66.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="69" y1="67" x2="72.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="75" y1="67" x2="78.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="81" y1="67" x2="84.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="87" y1="67" x2="90.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="93" y1="67" x2="96.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="99" y1="67" x2="102.12" y2="67" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="31" x2="225" y2="34.1673" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="37.0909" x2="225" y2="40.2582" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="43.1818" x2="225" y2="46.3491" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="49.2727" x2="225" y2="52.44" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="55.3636" x2="225" y2="58.5309" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="61.4545" x2="225" y2="64.6218" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="67.5455" x2="225" y2="70.7127" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="73.6364" x2="225" y2="76.8036" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="79.7273" x2="225" y2="82.8945" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="85.8182" x2="225" y2="88.9855" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="225" y1="91.9091" x2="225" y2="95.0764" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="45" y1="31" x2="48.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="51" y1="31" x2="54.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="57" y1="31" x2="60.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="63" y1="31" x2="66.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="69" y1="31" x2="72.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="75" y1="31" x2="78.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="81" y1="31" x2="84.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="87" y1="31" x2="90.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="93" y1="31" x2="96.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="99" y1="31" x2="102.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="105" y1="31" x2="108.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="111" y1="31" x2="114.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="117" y1="31" x2="120.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="123" y1="31" x2="126.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="129" y1="31" x2="132.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="135" y1="31" x2="138.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="141" y1="31" x2="144.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="147" y1="31" x2="150.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="153" y1="31" x2="156.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="159" y1="31" x2="162.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="165" y1="31" x2="168.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="171" y1="31" x2="174.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="177" y1="31" x2="180.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="183" y1="31" x2="186.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="189" y1="31" x2="192.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="195" y1="31" x2="198.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="201" y1="31" x2="204.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="207" y1="31" x2="210.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="213" y1="31" x2="216.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<line x1="219" y1="31" x2="222.12" y2="31" stroke="#adc0bd" stroke-width="0.8"/>
+<text x="30" y="89" fill="#a74624" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">b</text>
+<text x="25" y="17" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="400" text-anchor="middle">E</text>
+<text x="275" y="114" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="400" text-anchor="middle">ΔT</text>
+<text x="105" y="111" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="400" text-anchor="middle">10</text>
+<text x="225" y="111" fill="#1d3436" font-family="Arial,sans-serif" font-size="10" font-weight="400" text-anchor="middle">30</text>
+<text x="104" y="27" fill="#086457" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">S = ΔE / Δ(ΔT)</text>
+<line x1="310" y1="14" x2="310" y2="113" stroke="#adc0bd" stroke-width="0.9"/>
+<text x="323" y="26" fill="#086457" font-family="Arial,sans-serif" font-size="10.4" font-weight="700" text-anchor="start">Đảo đường chuẩn</text>
+<text x="323" y="48" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">E = SΔT + b</text>
+<text x="323" y="65" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">ΔT = (E − b)/S</text>
+<text x="323" y="82" fill="#1d3436" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">T đo = T tham chiếu + ΔT</text>
+<text x="323" y="99" fill="#a74624" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" text-anchor="start">Không quên tung độ gốc b.</text>
+</svg>
