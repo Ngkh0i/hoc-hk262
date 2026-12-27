@@ -83,7 +83,7 @@ function pdf(c,type,chapter=0,custom=''){
  const group=chapter>0?d.groups.find(t=>t[0]===chapter):null;
  let t=custom||({so:'Sổ ôn',de:'Tập đề',giai:'Lời giải'})[type];
  t+=group?' · tr. '+group[2]+'–'+group[3]:' · '+d.n+' tr.';
- return pick('pdf/'+c+'-'+type+'.pdf'+(group?'#page='+group[2]:''),t,'pdf')
+ return pick('pdf/'+c+'-'+type+'.pdf'+(type==='giai'?'?v='+window.CKVER:'')+(group?'#page='+group[2]:''),t,'pdf')
 }
 function pdfs(c,chapter=0,study=false){
  return '<div class="pdfs">'+(study||!chapter?pdf(c,'so',chapter):'')+(!study?pdf(c,'de',chapter,chapter?'Đề PDF':'')+pdf(c,'giai',chapter):'')+'</div>'
@@ -235,7 +235,12 @@ function summary(applyFilter=false){
  const f=id('filter').value;let visible=0;
  for(const [p,x]of list.entries()){
   const section=id('qa'+p),btn=id('grid').children[p];
-  btn.className=(x.checked?(x.good?'good':'retry'):x.done?'done':'')+(x.pin?' pinned':'');
+  const mark=x.done?(x.checked?(x.good?'good':'retry'):'done'):(x.checked?'unanswered':'');
+  const item=displaySet[p],stateLabel=!x.done?'Chưa trả lời':!x.checked?'Đã trả lời':isMc()?(x.good?'Đúng':'Sai'):'Tự chấm '+x.mark+' trên 3';
+  const hint='Đề '+item.n+', câu '+(item.j+1)+' · '+stateLabel+(x.pin?' · Đã đánh dấu':'');
+  const cls=mark+(x.pin?' pinned':'')+(btn.classList.contains('active')?' active':'');
+  if(btn.className!==cls)btn.className=cls;
+  if(btn.title!==hint){btn.title=hint;btn.setAttribute('aria-label',hint)}
   if(applyFilter){const ok=f==='all'||(f==='fresh'&&displaySet[p].q.fresh)||(f==='missing'&&!x.done)||(f==='pin'&&x.pin)||(f==='wrong'&&x.checked&&!x.good);
    section.hidden=!ok;btn.hidden=!ok}
   if(!section.hidden)visible++;

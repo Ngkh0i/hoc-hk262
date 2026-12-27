@@ -21,13 +21,26 @@ Chọn môn rồi bấm **Bắt đầu chương 1**. Mục lục bên trái bám
 
 Tổng cộng có 73 chương hoặc bài, 291 tiểu mục và 4.713 câu ôn. Đề thi có dùng lại một phần ngân hàng ôn. Số lượt câu hỏi trong đề và số câu ôn được tính riêng.
 
+## Ôn cuối kỳ
+
+Vào [Ôn cuối kỳ](https://ngkh0i.github.io/hoc-hk262/on-cuoi-ky/), chọn môn rồi mở **Ôn gấp** để thử nhớ từng chương. Bấm vào tiểu mục để xem lại kiến thức và ví dụ. Có thể in sổ ôn của cả tám môn. Những môn có đề bổ sung có tệp đề và lời giải riêng.
+
+- **IM1023, SP1035, SP1007** có thêm 20 đề trắc nghiệm mỗi môn, 70 câu mỗi đề.
+- **CH3469, CH3359, CH3399** có 15 đề luyện viết mỗi môn, 30 câu mỗi đề. Mở bài mẫu sau khi viết, tự chấm từng câu trên 3 điểm.
+- **PH1007, CH2111** có phiếu thí nghiệm về cơ chế, thao tác, lý do, cách tính và sai số.
+
+Tổng số là 105 đề, 5.550 lượt câu hỏi. Trong từng cụm năm đề, có thể ôn theo chương. Một số câu khai thác lại tình huống trong bộ nền. Số lượng và độ dài do người biên soạn chọn để luyện tập. Xem **Nguồn và hình thức thi** ở từng môn và đối chiếu với thông báo của lớp. CH3359 tạm theo hướng luyện viết vì bài giới thiệu chỉ ghi thi viết.
+
+SP1007 có [bản 5 chương](https://ngkh0i.github.io/hoc-hk262/on-cuoi-ky/#SP1007) và [bản 9 chương](https://ngkh0i.github.io/hoc-hk262/on-cuoi-ky/#SP1007-9) theo hai phạm vi tài liệu. Hai bản lưu điểm riêng. Mỗi đề có 58 câu chung và 12 câu thay mới. Chọn **Hiển thị → 12 câu bổ sung** trong đề 9 chương hoặc [in riêng 240 câu và lời giải](https://ngkh0i.github.io/hoc-hk262/on-cuoi-ky/pdf/SP1007-9-240.pdf).
+
 ## Lưu lại để học tiếp
 
 Dùng cùng trình duyệt và cùng hồ sơ khi quay lại. Trang lưu tiến độ, ghi chú và tùy chọn sáng tối bằng bộ nhớ của trình duyệt. Dữ liệu có thể mất khi xóa dữ liệu trang hoặc đóng cửa sổ riêng tư.
 
-- Để đổi máy hoặc sao lưu, vào **Tiến độ → Xuất tiến độ**. Tại trình duyệt mới, dùng **Tiến độ → Nhập từ JSON**.
+- Để đổi máy hoặc sao lưu, vào **Tiến độ → Xuất tiến độ**. Tại trình duyệt mới, dùng **Tiến độ → Nhập từ JSON**. Tệp xuất từ phiên bản này gồm cả phần ôn cuối kỳ. Nếu một đề đã có dữ liệu ở máy nhận, phần nhập ôn cuối kỳ giữ nguyên đề đó. Nên sao lưu cả hai máy trước khi nhập.
 - [Lịch học](https://ngkh0i.github.io/hoc-hk262/#lich) là tùy chọn. Có thể tự xếp buổi và dùng **Xuất lịch** hoặc **Nhập lịch**. Tệp lịch tách riêng khỏi tệp tiến độ.
-- Các tệp cá nhân có thể chứa thông tin riêng. Hãy giữ chúng ở nơi bạn quản lý, không đưa lên kho công khai. Trang không có dịch vụ đồng bộ giữa thiết bị.
+- Các tệp cá nhân có thể chứa thông tin riêng. Hãy giữ chúng ở nơi bạn quản lý, không đưa lên kho công khai.
+- Chủ kho có thể dùng [Sổ học cá nhân](https://ngkh0i.github.io/so-hoc/) và ứng dụng Windows trên máy tin cậy để mở học liệu riêng và đồng bộ qua GitHub. Sau khi ghép nối, chờ nhận dữ liệu rồi mở bài. Trước khi đổi máy, bấm **Sổ riêng → Đồng bộ ngay** và đợi xác nhận. Web công khai vẫn dùng được khi chưa kết nối. Dữ liệu của bản mở từ ổ đĩa và các hồ sơ trình duyệt khác cần chuyển riêng.
 
 ## Nguồn và phạm vi
 

@@ -63,12 +63,82 @@ function nhMayCu(){
  let tone;try{tone=localStorage.getItem('hk262:giao-dien')}catch{}
  return {v:1,at:Date.now(),viTri,rounds,skip:!!saved&&!rounds,size:load('hk262:size'),style:load('hk262:style'),tone}
 }
+// Chỉ lấy các mục ôn cuối kỳ đã biết. Sổ riêng dùng cùng miền và có các khóa khác.
+const hkCuoiKy = (() => {
+ const mon = {"IM1023": [20, 70, [3, 2, 5, 3, 3, 4, 4, 5, 4, 3]], "CH3469": [15, 30, [4, 4, 4, 4, 4, 4, 4, 4, 4]], "SP1035": [20, 70, [5, 5, 5, 5, 5, 6, 5]], "SP1007": [20, 70, [5, 7, 11, 8, 9]], "CH3359": [15, 30, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]], "CH3399": [15, 30, [4, 4, 4, 4, 4, 4, 4, 4, 4]], "PH1007": [0, 0, [4, 3, 2, 2, 2, 2, 2, 3, 2, 3, 2, 2, 2, 2, 2]], "CH2111": [0, 0, [6, 10, 5, 5, 5, 5]], "SP1007-9": [20, 70, [4, 5, 2, 5, 5, 9, 11, 10, 9]]};
+ const scope = new Map();
+ for (const [c,[count,length,chapters]] of Object.entries(mon)) {
+  scope.set('hk262:ck1:chuong:'+c,{c,chapters});
+  for(let n=1;n<=count;n++)scope.set('hk262:ck1:'+c+':'+n,{c,length});
+ }
+ const isMap = v => v!==null && typeof v==='object' && !Array.isArray(v);
+ const index = (v,max) => Number.isInteger(v) && v>=0 && v<max;
+ const isKey = (x,max) => String(Number(x))===x && index(Number(x),max);
+ function valid(k,v){
+  const cfg=scope.get(k);
+  if(!cfg||!isMap(v))return false;
+  const {c,length,chapters}=cfg;
+  if(!length){
+   if(Object.keys(v).length!==2||typeof v.id!=='string'||typeof v.at!=='string')return false;
+   if(!v.id)return /^c[1-9]\d?$/.test(v.at)&&Number(v.at.slice(1))<=chapters.length;
+   if(!/^[1-9]\d?\.[1-9]\d?$/.test(v.id)||v.at!=='s'+v.id)return false;
+   const [ch,num]=v.id.split('.').map(Number);
+   return ch<=chapters.length&&num<=chapters[ch-1]
+  }
+  if(Object.keys(v).some(t=>!['p','grade','pin','done','hot','where','points'].includes(t)))return false;
+  for(const t of ['p','grade','pin']){
+   if(!isMap(v[t]))return false;
+   for(const [id,x]of Object.entries(v[t])){
+    if(!isKey(id,length))return false;
+    if(t==='p'&&(length===70?!index(x,4):typeof x!=='string'||!x.trim()||x.length>6500))return false;
+    if(t==='pin'&&x!==true)return false;
+    if(t==='grade'&&(length!==30||!index(x,4)||!Object.hasOwn(v.p,id)))return false;
+   }
+  }
+  if('where' in v&&!index(v.where,length))return false;
+  if('hot' in v&&(c!=='SP1007-9'||typeof v.hot!=='boolean'))return false;
+  if('done' in v&&typeof v.done!=='boolean')return false;
+  if(length===30&&!!v.done!==(Object.keys(v.grade).length===length))return false;
+  if(v.done){
+   if(!index(v.points,length===30?91:71))return false;
+   if(length===30&&v.points!==Object.values(v.grade).reduce((a,b)=>a+b,0))return false;
+   if(length===70&&v.points>Object.keys(v.p).length)return false;
+  }else if('points' in v)return false;
+  return true
+ }
+ function pack(){
+  const records={},skipped=[];
+  for(const k of scope.keys()){
+   try{
+    const s=localStorage.getItem(k);
+    if(s===null)continue;
+    const v=JSON.parse(s);
+    if(valid(k,v))records[k]=v;else skipped.push(k)
+   }catch{skipped.push(k)}
+  }
+  return {v:1,records,skipped:skipped.length}
+ }
+ function restore(bundle,writes){
+  if(bundle===undefined)return '';
+  if(!isMap(bundle)||bundle.v!==1||!isMap(bundle.records))return 'Đã bỏ qua phần ôn cuối kỳ sai định dạng.';
+  let add=0,keep=0,bad=0;
+  for(const [k,v]of Object.entries(bundle.records)){
+   if(!valid(k,v)){bad++;continue}
+   const raw=localStorage.getItem(k),s=JSON.stringify(v);
+   if(raw===null){writes.push([k,s,null]);add++}
+   else if(raw!==s)keep++
+  }
+  return [add?'Đã nhập '+add+' mục ôn cuối kỳ.':'',keep?'Đã giữ '+keep+' mục ôn cuối kỳ trên máy này vì dữ liệu trong tệp khác với bản đang học. Tệp gốc vẫn chứa bản còn lại.':'',bad?'Bỏ qua '+bad+' mục ôn cuối kỳ sai định dạng.':'',bundle.skipped?'Một số mục ôn cuối kỳ không đọc được lúc xuất.':''].filter(Boolean).join(' ')
+ }
+ return {pack,restore}
+})();
+
 function nhBanSao(){
  const vault=khoHK(),z=vault.scan(),memo=nhMayCu();
- const record={version:'HK262-1',data:state,continue262:memo,books262:vault.pack(z)};
+ const record={version:'HK262-1',data:state,continue262:memo,books262:vault.pack(z),final262:hkCuoiKy.pack()};
  vault.download(record,'Tien-do-HK262.json');
  const t=el('status');
- if(t)t.textContent='Đã tạo tệp cá nhân gồm tiến độ 8 môn'+(memo.rounds?', phiên '+memo.rounds.c+' đang làm':'')+' và '+z.rows.length+' bản ghi sổ.'+(memo.skip?' Phiên đang làm không tương thích. Hãy kết thúc phiên ở máy này.':'')+(z.blocked||z.bad.length?' '+vault.summary(z):'')+' Cất tệp riêng ở nơi bạn có thể tìm lại.'
+ if(t)t.textContent='Đã tạo tệp cá nhân gồm tiến độ 8 môn'+(memo.rounds?', phiên '+memo.rounds.c+' đang làm':'')+' và '+z.rows.length+' bản ghi sổ. Có '+Object.keys(record.final262.records).length+' mục ôn cuối kỳ.'+(record.final262.skipped?' '+record.final262.skipped+' mục ôn cuối kỳ chưa đọc được. Hãy giữ nguyên dữ liệu của trình duyệt.':'')+(memo.skip?' Phiên đang làm không tương thích. Hãy kết thúc phiên ở máy này.':'')+(z.blocked||z.bad.length?' '+vault.summary(z):'')+' Cất tệp riêng ở nơi bạn có thể tìm lại.'
 }
 function nhHopLe(co){
  if(!co||typeof co!=='string')return false;
@@ -109,10 +179,10 @@ function nhSoChuyen(){
  return '<section class="nh-transfer noprint" aria-labelledby="hk-di-chuyen"><div class="nh-transfer-head"><h2 id="hk-di-chuyen">Chuyển tiến độ</h2>'+
  '<div class="nh-transfer-file">'+btn('download','Xuất tiến độ','btn')+
  '<label class="simple nh-load">Nhập từ JSON<input type="file" id="upload" accept=".json,application/json" aria-label="Nhập tiến độ từ JSON"></label></div></div>'+
- '<p class="mini">Sổ tự lưu trong trình duyệt đang dùng. Khi đổi máy hoặc trước khi xóa dữ liệu duyệt web, hãy xuất tệp cho cả 8 môn rồi nhập lại trên máy mới. Lịch học có tệp riêng ở <a href="#lich">Lịch học</a>.</p>'+
+ '<p class="mini">Tệp sao lưu gồm 8 môn và phần <a href="on-cuoi-ky/">Ôn cuối kỳ</a>. Khi đổi máy, có thể nhập tệp hoặc dùng <a href="/so-hoc/">Sổ học cá nhân</a> nếu đã kết nối. Lịch học có tệp riêng ở <a href="#lich">Lịch học</a>.</p>'+
  '<details><summary>Những sổ được lưu cùng tiến độ</summary><p>'+esc(desc)+'</p>'+
  '<p>Trước khi xuất, hãy lưu phần đang viết và đóng các thẻ học khác. Nếu thiếu sổ, mở trang của sổ đó và dùng mục Sao lưu cuối trang. Phiếu HTML tách riêng không nằm trong tệp này.</p>'+
- '<p>Khi nhập, ghi chú và bản nháp được gộp. Kết quả từng câu ưu tiên số lượt luyện, sau đó xét thời gian. Bài đang làm, vị trí đọc và sổ đã ghi ở máy này được giữ nếu có khác biệt. Đồng hồ bài thi vẫn chạy.</p></details>'+
+ '<p>Khi nhập, ghi chú và bản nháp được gộp. Kết quả từng câu ưu tiên số lượt luyện, sau đó xét thời gian. Bài đang làm, vị trí đọc và sổ đã ghi ở máy này được giữ nếu có khác biệt. Với phần ôn cuối kỳ, chỉ nhập đề và vị trí đọc còn trống. Nếu hai bản của một đề khác nhau, máy này giữ nguyên toàn bộ đề. Hãy cất cả hai tệp. Đồng hồ bài thi vẫn chạy.</p></details>'+
  '<div id="status" role="status" tabindex="-1"></div></section>'
 }
 function nhThongBao(text){
@@ -207,14 +277,14 @@ function progress(code){
  if(draft&&!now.text?.includes(draft))now.text=[now.text,draft].filter(Boolean).join('\n')}
  let a=x.notes?.[key];if(typeof a==='string'&&a&&!state.notes[key]?.includes(a))state.notes[key]=[state.notes[key],a].filter(Boolean).join('\n')}
    importRecall(x);mockImport(x);paperImport(x.papers);mergePractice(x);
-   const book=vault.plan(d.books262),writes=book.changes.slice(),resume=nhDocTiep(d,writes);
+   const book=vault.plan(d.books262),writes=book.changes.slice(),resume=nhDocTiep(d,writes),finalMsg=hkCuoiKy.restore(d.final262,writes);
    writes.push([localKey,JSON.stringify(state),addr]);
    vault.commit(writes);
    previous=null;chuyenDuLieu=false;
    if(resume.picked){saved=resume.picked;run=null}
    if(resume.theme)try{window.dispatchEvent(new StorageEvent('storage',{key:'hk262:giao-dien'}))}catch{}
    progress(code);
-   nhThongBao(['Đã nhập dữ liệu phù hợp.',resume.msg.trim(),vault.report(book)].filter(Boolean).join(' '))
+   nhThongBao(['Đã nhập dữ liệu phù hợp.',resume.msg.trim(),finalMsg,vault.report(book)].filter(Boolean).join(' '))
   }catch(err){
    if(previous)state=previous;
    chuyenDuLieu=false;

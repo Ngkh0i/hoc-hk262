@@ -31,3 +31,5 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px;fo
 .lawSwitch a,.law-alt{font-weight:650;color:var(--accent);text-underline-offset:4px}
 .smallfresh{padding:9px 10px;border-radius:7px;background:var(--wash);margin-bottom:11px;font-size:.87rem}
 .smallfresh .pdf{font-size:.78rem}.smalltools{font-size:.92rem}.smalltools .pdfs{display:grid;gap:6px}
+
+#grid .unanswered{background:transparent;border-style:dashed;color:var(--muted)}
